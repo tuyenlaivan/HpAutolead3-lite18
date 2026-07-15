@@ -1,0 +1,4625 @@
+[
+  {
+    "directory": "altlist",
+    "control": {
+      "Package": "com.opa334.altlist",
+      "Name": "AltList",
+      "Depiction": "https://moreinfo.thebigboss.org/moreinfo/depiction.php?file=altlistDp",
+      "Depends": "firmware (>=7.0)",
+      "Description": "A modern AppList alternative",
+      "Maintainer": "opa334",
+      "Author": "opa334",
+      "Section": "System",
+      "Tag": "role::developer",
+      "Architecture": "iphoneos-arm64",
+      "Version": "1.0.11",
+      "Installed-Size": "340"
+    },
+    "files": [
+      {
+        "path": ".symlinks.tsv",
+        "size": 121,
+        "sha256": "11684549D582F7567665FCFF8F52ADF3FB902910B2897AD663E881B5D86A6A84"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/AltList",
+        "size": 239440,
+        "sha256": "4ACE736454EB0A1D290EAB7598367C4E477C7116B3E1B8D05E1FCCACD86E688B"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/ar.lproj/Localizable.strings",
+        "size": 255,
+        "sha256": "D1BB92D13C037ADF23A24B31396A55647D401081C514C7113B3E9380FFFF127D"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/de.lproj/Localizable.strings",
+        "size": 222,
+        "sha256": "84165A3D80D3E5D09CB651559D409911B64FFCBE0BEEF818DE981CDFE900CA5E"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/en.lproj/Localizable.strings",
+        "size": 131,
+        "sha256": "25A0FBBE8A1415F194086E08C233B9AE664EEA079C4EAFA004CC46A77C45F763"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/fr.lproj/Localizable.strings",
+        "size": 249,
+        "sha256": "B39BC4CB1C50A150A495B82C01D52EEFC21CFF9D5E3EA7612FB111F21FDB2C53"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/Headers/ATLApplicationListControllerBase.h",
+        "size": 2707,
+        "sha256": "FBB060D8ADBA3343B5055178E4A949164B822DEEB6B1345DF544C38847C08571"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/Headers/ATLApplicationListMultiSelectionController.h",
+        "size": 362,
+        "sha256": "339B156E26F2EB980B60AA88807ECEB04876C3966FDA8F4F4052A87885DCC6EA"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/Headers/ATLApplicationListSelectionController.h",
+        "size": 173,
+        "sha256": "A91F7E4D0DEBADCA793517BB111C6D1562FC081D8848D18BE922510B4E0B1F66"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/Headers/ATLApplicationListSubcontroller.h",
+        "size": 155,
+        "sha256": "488D3EFE18B5D90BBE3AE6D67EC7A4404BF5D4787CA8CDEAEF5AA009A5C216BE"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/Headers/ATLApplicationListSubcontrollerController.h",
+        "size": 269,
+        "sha256": "2CD774EBBAAF6B28E5A539FD9890B33D4E40678FE5396E29793A59C4AD1DDD05"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/Headers/ATLApplicationSection.h",
+        "size": 1394,
+        "sha256": "7A710A452530B3E80809725030F2A10C1738A9F66901968A6FA6746379FAB8EE"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/Headers/ATLApplicationSelectionCell.h",
+        "size": 95,
+        "sha256": "6FED9EC3F03807CFC106B43AAF57D69262A1E209B6C43F0464D3C44005BF57CC"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/Headers/ATLApplicationSubtitleCell.h",
+        "size": 162,
+        "sha256": "D43709732FFF7FC10184A24E825AB929A0F5CECA37B223211B59974028D79D6F"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/Headers/ATLApplicationSubtitleSwitchCell.h",
+        "size": 147,
+        "sha256": "120EA972356C1B033FFFD06D4D943671C4D30B2AE69DD4CBADE0E67715DD3B33"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/Headers/LSApplicationProxy+AltList.h",
+        "size": 456,
+        "sha256": "15CFF592D3AF42852801A2A4B65E5E9EFE1F762179E0E96499A09989B6237218"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/Info.plist",
+        "size": 399,
+        "sha256": "EE7077326CC59A0F809D053C38C9070B3160D31B73264EE37C3753A1E14CE264"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/it.lproj/Localizable.strings",
+        "size": 181,
+        "sha256": "7EF3B6ABB5E982C36F1F0CC2815A96CD960165438CAF95500EDC8FDF923EA654"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/ja.lproj/Localizable.strings",
+        "size": 227,
+        "sha256": "D034E217C1239B8B836779C9B3817EC90F1EB4BDD7ECB4DAA05618900890C4B6"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/ko.lproj/Localizable.strings",
+        "size": 171,
+        "sha256": "0BD539ABBBEE34091B2C6DFFF44FCE29EFAB5321F4E5A8B9174F5F69C8DB7D61"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/nl.lproj/Localizable.strings",
+        "size": 217,
+        "sha256": "912FC3D9BC7B021E41748AB9F07BBBCAC6DD4B5EDFA1D3F0626B20BF1224C601"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/pl.lproj/Localizable.strings",
+        "size": 231,
+        "sha256": "3051A27BD3BF5C6C89DB27BFE485F5A34CDFFF11E268E6F272F275DB27732915"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/pt.lproj/Localizable.strings",
+        "size": 241,
+        "sha256": "217C3D7CCD488336740EFBA18641F65AB82A718B2412CFEE2140F575A8975689"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/ru.lproj/Localizable.strings",
+        "size": 295,
+        "sha256": "5C7AE3E508180002C7E428743B3BF9C997AF9E0E92C1C7B40C0DD18CBB840E4A"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/sk.lproj/Localizable.strings",
+        "size": 279,
+        "sha256": "434DF2B37800805C2F04108276B80D123953DD3EC0033FB5E5D4330A2FCAB8FC"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/tr.lproj/Localizable.strings",
+        "size": 280,
+        "sha256": "F08E70186C10DBD8157C9E7C375E3D8B2A5D5FE1A4AB5C000DE3D75096849667"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/zh-Hant.lproj/Localizable.strings",
+        "size": 171,
+        "sha256": "C72193721C9CDCE0CAF902AA926DA4AD73FFBF9336EE46858C9F6ADD865CFC52"
+      },
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/zh.lproj/Localizable.strings",
+        "size": 173,
+        "sha256": "28498F70C95A978E60DD0B5C5C4A35561A86971A2E6CA36F81F89A821F8B0AE0"
+      }
+    ],
+    "plists": [
+      {
+        "path": "var/jb/Library/Frameworks/AltList.framework/Info.plist",
+        "value": {
+          "CFBundleShortVersionString": "1.0",
+          "CFBundleIdentifier": "com.opa334.altlist",
+          "CFBundleSignature": "????",
+          "CFBundleInfoDictionaryVersion": "6.0",
+          "CFBundleDevelopmentRegion": "English",
+          "CFBundleExecutable": "AltList",
+          "CFBundlePackageType": "FMWK",
+          "CFBundleVersion": "1",
+          "NSPrincipalClass": "ATLApplicationListControllerBase"
+        }
+      }
+    ]
+  },
+  {
+    "directory": "com.ex.substitute_2.3.1",
+    "control": {
+      "Package": "com.ex.substitute",
+      "Architecture": "iphoneos-arm",
+      "Maintainer": "Sam Bingner",
+      "Pre-Depends": "coreutils-bin, dpkg (>=1.17.11)",
+      "Depends": "firmware (>= 8.0), cy+cpu.arm64, com.saurik.substrate.safemode (>=0.9.6005), uikittools (>=1.1.13-4), darwintools",
+      "Breaks": "com.saurik.substrate.safemode (<<0.9.6004)",
+      "Section": "System",
+      "Priority": "optional",
+      "Description": "Substrate substitute for code substitution",
+      "Author": "comex <comexk+da@gmail.com>",
+      "Name": "Substitute",
+      "Conflicts": "com.ex.libsubstitute, org.coolstar.tweakinject, science.xnu.substitute, mobilesubstrate, ws.hbang.stopcrashingpls (<<1.0.2)",
+      "Replaces": "com.ex.libsubstitute, org.coolstar.tweakinject, mobilesubstrate",
+      "Provides": "com.ex.libsubstitute, mobilesubstrate (= 0.9.7033+dummy)",
+      "Version": "2.3.1",
+      "Installed-Size": "27456"
+    },
+    "files": [
+      {
+        "path": ".symlinks.tsv",
+        "size": 378,
+        "sha256": "4148B0C4AEE64049DECF0AEE6B8D340773440293C0F307B37D31E173E0CB3C46"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/_CodeSignature/CodeResources",
+        "size": 11804,
+        "sha256": "1CB794B2B74CB3562F9F5564DBB46B7D7962EDDAD71C75400D305CA78ECC936F"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/AppIcon20x20@2x.png",
+        "size": 5674,
+        "sha256": "D9A56A3C67C36B70CE5DCA5FC62E20D361659C77267B800F19AA1CA738D36C4B"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/AppIcon20x20@2x~ipad.png",
+        "size": 5674,
+        "sha256": "D9A56A3C67C36B70CE5DCA5FC62E20D361659C77267B800F19AA1CA738D36C4B"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/AppIcon20x20@3x.png",
+        "size": 7979,
+        "sha256": "D5FCD5DB5FB630A4886655A10D72669DCB1A9853837C4D2C796EB41A408B43F8"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/AppIcon20x20~ipad.png",
+        "size": 3692,
+        "sha256": "42D78E4E2FBB7869FD05F70A7BD5F8E265DC1B1D9D6EA749D77A07D6B949FE26"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/AppIcon29x29@2x.png",
+        "size": 7160,
+        "sha256": "6C3A6FD351540A46708C188D411BA070B09982483B4A79AD0C63E37482479CB9"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/AppIcon29x29@2x~ipad.png",
+        "size": 7160,
+        "sha256": "6C3A6FD351540A46708C188D411BA070B09982483B4A79AD0C63E37482479CB9"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/AppIcon29x29@3x.png",
+        "size": 10715,
+        "sha256": "1A98D4C97774F6619CFB7DE4BC04FCB2AA99DFE54E68F169F27D06F3805DC1F1"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/AppIcon29x29~ipad.png",
+        "size": 4148,
+        "sha256": "14CAA057AE898E0CA22B98340D701C4E0ED9DC0F64124C3B2D87E38C2488286C"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/AppIcon40x40@2x.png",
+        "size": 10723,
+        "sha256": "E3A565F114191CC4CC336FF7905ED4A6D429268977C0829898B53F4A22247FBF"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/AppIcon40x40@2x~ipad.png",
+        "size": 10723,
+        "sha256": "E3A565F114191CC4CC336FF7905ED4A6D429268977C0829898B53F4A22247FBF"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/AppIcon40x40~ipad.png",
+        "size": 5674,
+        "sha256": "D9A56A3C67C36B70CE5DCA5FC62E20D361659C77267B800F19AA1CA738D36C4B"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/AppIcon60x60@2x.png",
+        "size": 14393,
+        "sha256": "ACAA10B6F28E4CB4D903057EDB986EC57D987B5A370AD91FE21CD54EB1D4E510"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/AppIcon60x60@3x.png",
+        "size": 21971,
+        "sha256": "5561AD842408526A506263898D649237ED15AD9DAD4D2B71588404588F4D2898"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/AppIcon76x76@2x~ipad.png",
+        "size": 18606,
+        "sha256": "C4F1D4C6F11CF12C398245DD792B8F85E8A92B19E6165D300FC31D2AC577275D"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/AppIcon76x76~ipad.png",
+        "size": 9095,
+        "sha256": "C9703A46659E70AD18CE4118E7E3F34CF2294911FC31325EB5E8A30069E4B312"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/AppIcon83.5x83.5@2x~ipad.png",
+        "size": 21199,
+        "sha256": "AAC6A4149D595F5DE24375B69CC2CCE7F8B9789D64AC1977C637C83830C2F707"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/Assets.car",
+        "size": 156088,
+        "sha256": "F0957F45A5AEFE35972E3C529407A5297C6BF3AE6DE5AC60D5082AEC90E793E4"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/Info.plist",
+        "size": 1892,
+        "sha256": "FCF44649B906535D8D89F388153E02369F6D17227D7E15FA4EC6C34F1B1962D0"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/LaunchImage-1100-Landscape-2436h@3x.png",
+        "size": 80430,
+        "sha256": "C78D446202986EF24982AE0A2EC332DA52C822E1FCC015AF7B433D3B51F61E37"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/LaunchImage-1100-Portrait-2436h@3x.png",
+        "size": 77133,
+        "sha256": "27FAAEB9C4A1370923D12324AFFAF99E9C53D06151CEF5C16A5B7A38B0D3566D"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/LaunchImage-1200-Landscape-1792h@2x.png",
+        "size": 50592,
+        "sha256": "29D11F457FEF93A5B1B252CC081E79B201863560B57E81353166C8E265266849"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/LaunchImage-1200-Landscape-2688h@3x.png",
+        "size": 92415,
+        "sha256": "A84DFA8ED261FC0D9607F4BC1D5DE0A13889900B0C662F6F71CF8589619E2BB7"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/LaunchImage-1200-Portrait-1792h@2x.png",
+        "size": 49486,
+        "sha256": "F203036028B1A22E8B9E8F7FD22F869ABF09046773F1FA42E20BDD2B1C11C804"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/LaunchImage-1200-Portrait-2688h@3x.png",
+        "size": 88486,
+        "sha256": "846524F63AA6D7E9931A8F1B09877D1454D972C5E837773FBE21D50BC1B2E5F7"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/LaunchImage-700-568h@2x.png",
+        "size": 32848,
+        "sha256": "6BB0BF4093C4844C7A013700A985B32FC54CEB57F5758BC00C47E7B2D1C3F4A1"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/LaunchImage-700-Landscape@2x~ipad.png",
+        "size": 91509,
+        "sha256": "D7460F7DA7A6BE834AE3D8C66D299AD7DEA6CCF475D15C7FA795D9CD92AC25D1"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/LaunchImage-700-Landscape~ipad.png",
+        "size": 32417,
+        "sha256": "BA13867EE0983BCFC6F5275FFB4A66C71B74DF531820BEFA87FABEE39EF3761D"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/LaunchImage-700-Portrait@2x~ipad.png",
+        "size": 88928,
+        "sha256": "9E5CAF800E7EFF167D28D7604A7344472B09CEB2FEE9FB3584C37309A5025E68"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/LaunchImage-700-Portrait~ipad.png",
+        "size": 32315,
+        "sha256": "AF04C3E534720F20DB19449BBA0124328956EA40B728DBECBD5965FBB06483D7"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/LaunchImage-700@2x.png",
+        "size": 29148,
+        "sha256": "A36CB7265E5E6ADA0BAFBF2D8A596ED8E07A222205D6ACB4E3F24B5FE675BC2D"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/LaunchImage-800-667h@2x.png",
+        "size": 41118,
+        "sha256": "47F4CA4B930262B3E8A9B0B28D93F61163230725D7B7E9AFD598E192FA6E2056"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/LaunchImage-800-Landscape-736h@3x.png",
+        "size": 89645,
+        "sha256": "37F953AEF6B4A803EF81D051D6021B57DB99A61164498941DA389B0EC6517027"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/LaunchImage-800-Portrait-736h@3x.png",
+        "size": 85963,
+        "sha256": "E78CA0041E952EA0B4857E851343ACB04FD82A2521AD401CD3DB8A8416B5A5B6"
+      },
+      {
+        "path": "Applications/SubstituteSettings.app/SubstituteSettings",
+        "size": 301408,
+        "sha256": "0DED3F25292F952B56F6511CFC638BF313DD7286700482845DEF7D5A18CB83C6"
+      },
+      {
+        "path": "etc/rc.d/substitute-launcher",
+        "size": 2176080,
+        "sha256": "08E6E75851272FFC94242BEAF1766FA3B03DFDE379F83F86860AD073874397C0"
+      },
+      {
+        "path": "Library/PreferenceBundles/SubstitutePrefs.bundle/Icon.png",
+        "size": 3972,
+        "sha256": "06A61E93C02F85E0394C11681F07E5F0A53FDAD9901DA76D9769E3ADD3F746E8"
+      },
+      {
+        "path": "Library/PreferenceBundles/SubstitutePrefs.bundle/Icon@2x.png",
+        "size": 6204,
+        "sha256": "F1ECE0D69849F1196218B7E31563F5A2F353D68457A501E8DFE5B31324980481"
+      },
+      {
+        "path": "Library/PreferenceBundles/SubstitutePrefs.bundle/Icon@3x.png",
+        "size": 8649,
+        "sha256": "11A63DFFB96B2C001184F78042C26A459ACC6F05138DD65BB7E222DDED41D3B6"
+      },
+      {
+        "path": "Library/PreferenceBundles/SubstitutePrefs.bundle/Info.plist",
+        "size": 454,
+        "sha256": "43F1A6087745BCD5B87BCBC26B87D0808B8AAC9A0D416F39569F768402CBCD09"
+      },
+      {
+        "path": "Library/PreferenceBundles/SubstitutePrefs.bundle/SubstitutePrefs",
+        "size": 10076880,
+        "sha256": "0D64F010B68E31FBF6E5AFE995004FD96DD3A2C76105BA24BA839D25B04366CE"
+      },
+      {
+        "path": "Library/PreferenceLoader/Preferences/SubstituteSettings.plist",
+        "size": 188,
+        "sha256": "A8FDAA2ED8762532AF712EA81B761041178D8EE0BE144EB919C723F59E6681A8"
+      },
+      {
+        "path": "usr/bin/sinject",
+        "size": 4256576,
+        "sha256": "4AEF67FF0D959AF8E9C9ED133C4763C862105DAC6DAF02D29C89082C2354E9A3"
+      },
+      {
+        "path": "usr/lib/libsubstitute.dylib",
+        "size": 334288,
+        "sha256": "6F4051A91CAD73F7C77A6E6442E5D050A6FA83B8EE96656B379BD8510F5AA057"
+      },
+      {
+        "path": "usr/lib/libsubstrate.dylib",
+        "size": 150336,
+        "sha256": "12B81084C698D86AA18E76D26C379858FB28A0166F761D4545E4B6EFEE20D940"
+      },
+      {
+        "path": "usr/lib/substitute-loader.dylib",
+        "size": 7187440,
+        "sha256": "6280E85AA08C21B8BB9C3C587E8A4CD58538BA6930974678DB85D7313563198F"
+      },
+      {
+        "path": "usr/libexec/sinject-vpa",
+        "size": 2192144,
+        "sha256": "1077E1B48FB72C7BB9E53667D8D4E4A588B3B4578204891CD167F43652423C94"
+      }
+    ],
+    "plists": [
+      {
+        "path": "Applications/SubstituteSettings.app/Info.plist",
+        "value": {
+          "UIRequiredDeviceCapabilities": [
+            "armv7"
+          ],
+          "CFBundleIdentifier": "com.ex.substitute.settings",
+          "CFBundleInfoDictionaryVersion": "6.0",
+          "CFBundleIcons": {
+            "CFBundlePrimaryIcon": {
+              "CFBundleIconFiles": [
+                "AppIcon20x20",
+                "AppIcon29x29",
+                "AppIcon40x40",
+                "AppIcon60x60"
+              ],
+              "CFBundleIconName": "AppIcon"
+            }
+          },
+          "CFBundleVersion": "1.0",
+          "itemId": 995367539,
+          "CFBundleExecutable": "SubstituteSettings",
+          "LSRequiresIPhoneOS": true,
+          "UILaunchImages": [
+            {
+              "UILaunchImageOrientation": "Portrait",
+              "UILaunchImageName": "LaunchImage-1200-Portrait-2688h",
+              "UILaunchImageSize": "{414, 896}",
+              "UILaunchImageMinimumOSVersion": "12.0"
+            },
+            {
+              "UILaunchImageOrientation": "Landscape",
+              "UILaunchImageName": "LaunchImage-1200-Landscape-2688h",
+              "UILaunchImageSize": "{414, 896}",
+              "UILaunchImageMinimumOSVersion": "12.0"
+            },
+            {
+              "UILaunchImageOrientation": "Portrait",
+              "UILaunchImageName": "LaunchImage-1200-Portrait-1792h",
+              "UILaunchImageSize": "{414, 896}",
+              "UILaunchImageMinimumOSVersion": "12.0"
+            },
+            {
+              "UILaunchImageOrientation": "Landscape",
+              "UILaunchImageName": "LaunchImage-1200-Landscape-1792h",
+              "UILaunchImageSize": "{414, 896}",
+              "UILaunchImageMinimumOSVersion": "12.0"
+            },
+            {
+              "UILaunchImageOrientation": "Portrait",
+              "UILaunchImageName": "LaunchImage-1100-Portrait-2436h",
+              "UILaunchImageSize": "{375, 812}",
+              "UILaunchImageMinimumOSVersion": "11.0"
+            },
+            {
+              "UILaunchImageOrientation": "Landscape",
+              "UILaunchImageName": "LaunchImage-1100-Landscape-2436h",
+              "UILaunchImageSize": "{375, 812}",
+              "UILaunchImageMinimumOSVersion": "11.0"
+            },
+            {
+              "UILaunchImageOrientation": "Portrait",
+              "UILaunchImageName": "LaunchImage-800-Portrait-736h",
+              "UILaunchImageSize": "{414, 736}",
+              "UILaunchImageMinimumOSVersion": "8.0"
+            },
+            {
+              "UILaunchImageOrientation": "Landscape",
+              "UILaunchImageName": "LaunchImage-800-Landscape-736h",
+              "UILaunchImageSize": "{414, 736}",
+              "UILaunchImageMinimumOSVersion": "8.0"
+            },
+            {
+              "UILaunchImageOrientation": "Portrait",
+              "UILaunchImageName": "LaunchImage-800-667h",
+              "UILaunchImageSize": "{375, 667}",
+              "UILaunchImageMinimumOSVersion": "8.0"
+            },
+            {
+              "UILaunchImageOrientation": "Portrait",
+              "UILaunchImageName": "LaunchImage-700",
+              "UILaunchImageSize": "{320, 480}",
+              "UILaunchImageMinimumOSVersion": "7.0"
+            },
+            {
+              "UILaunchImageOrientation": "Portrait",
+              "UILaunchImageName": "LaunchImage-700-568h",
+              "UILaunchImageSize": "{320, 568}",
+              "UILaunchImageMinimumOSVersion": "7.0"
+            },
+            {
+              "UILaunchImageOrientation": "Portrait",
+              "UILaunchImageName": "LaunchImage-700-Portrait",
+              "UILaunchImageSize": "{768, 1024}",
+              "UILaunchImageMinimumOSVersion": "7.0"
+            },
+            {
+              "UILaunchImageOrientation": "Landscape",
+              "UILaunchImageName": "LaunchImage-700-Landscape",
+              "UILaunchImageSize": "{768, 1024}",
+              "UILaunchImageMinimumOSVersion": "7.0"
+            }
+          ],
+          "UISupportedInterfaceOrientations": [
+            "UIInterfaceOrientationPortrait",
+            "UIInterfaceOrientationLandscapeLeft",
+            "UIInterfaceOrientationLandscapeRight"
+          ],
+          "CFBundleIcons~ipad": {
+            "CFBundlePrimaryIcon": {
+              "CFBundleIconFiles": [
+                "AppIcon20x20",
+                "AppIcon29x29",
+                "AppIcon40x40",
+                "AppIcon60x60",
+                "AppIcon76x76",
+                "AppIcon83.5x83.5"
+              ],
+              "CFBundleIconName": "AppIcon"
+            }
+          },
+          "CFBundleDisplayName": "Substitute",
+          "CFBundleSupportedPlatforms": [
+            "iPhoneOS"
+          ],
+          "CFBundleSignature": "????",
+          "CFBundlePackageType": "APPL",
+          "UIDeviceFamily": [
+            1,
+            2
+          ],
+          "UISupportedInterfaceOrientations~ipad": [
+            "UIInterfaceOrientationPortrait",
+            "UIInterfaceOrientationPortraitUpsideDown",
+            "UIInterfaceOrientationLandscapeLeft",
+            "UIInterfaceOrientationLandscapeRight"
+          ],
+          "CFBundleShortVersionString": "2.3.1"
+        }
+      },
+      {
+        "path": "Library/PreferenceBundles/SubstitutePrefs.bundle/Info.plist",
+        "value": {
+          "CFBundleShortVersionString": "2.3.1",
+          "CFBundleIdentifier": "com.ex.substitute",
+          "NSPrincipalClass": "SubPSController",
+          "CFBundleSignature": "????",
+          "DTPlatformName": "iphoneos",
+          "CFBundleInfoDictionaryVersion": "6.0",
+          "CFBundleDevelopmentRegion": "English",
+          "CFBundleExecutable": "SubstitutePrefs",
+          "CFBundlePackageType": "BNDL",
+          "CFBundleVersion": "1.0",
+          "MinimumOSVersion": "3.0"
+        }
+      },
+      {
+        "path": "Library/PreferenceLoader/Preferences/SubstituteSettings.plist",
+        "value": {
+          "entry": {
+            "detail": "SubPSController",
+            "bundle": "SubstitutePrefs",
+            "cell": "PSLinkCell",
+            "isController": true,
+            "label": "Substitute",
+            "icon": "Icon.png"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "directory": "com.hihi.clipboardmonitor_1.1.0-1+debug_iphoneos-arm",
+    "control": {
+      "Package": "com.hihi.clipboardmonitor",
+      "Name": "ClipboardMonitor",
+      "Description": "Simple tweak to log iOS clipboard.",
+      "Maintainer": "Hihi",
+      "Author": "Hihi",
+      "Section": "Tweaks",
+      "Depends": "mobilesubstrate (>= 0.9.5000)",
+      "Architecture": "iphoneos-arm",
+      "Version": "1.1.0-1+debug",
+      "Installed-Size": "92"
+    },
+    "files": [
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/ClipboardMonitor.dylib",
+        "size": 73728,
+        "sha256": "FBA3DD52F8AB1D9F1290845624EC3875683CA904D9B509BCEEE43173BDD9DEA8"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/ClipboardMonitor.plist",
+        "size": 440,
+        "sha256": "143704A32CC5AF4DBEAABD0C4F30FD7D2B22A51C1ED4E678D34F04BE73713C3E"
+      }
+    ],
+    "plists": [
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/ClipboardMonitor.plist",
+        "value": {
+          "Filter": {
+            "Bundles": [
+              "com.apple.springboard"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "directory": "com.hihi.showip_2.0-5+debug_iphoneos-arm",
+    "control": {
+      "Package": "com.hihi.showip",
+      "Name": "ShowIP",
+      "Description": "Show local IP in status bar (carrier text).",
+      "Maintainer": "Hihi",
+      "Author": "Hihi",
+      "Section": "Tweaks",
+      "Depends": "mobilesubstrate",
+      "Architecture": "iphoneos-arm",
+      "Version": "2.0-5+debug",
+      "Installed-Size": "184"
+    },
+    "files": [
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/ShowIP.dylib",
+        "size": 166992,
+        "sha256": "62531E2D8726B9621049A7379D26D7A7710ADA2A927EDC9CC7BFEC74879B731B"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/ShowIP.plist",
+        "size": 333,
+        "sha256": "BF5655527DC8E837B13963EA26BD7469F6535ACFEE3DB086474FB29423B55973"
+      }
+    ],
+    "plists": [
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/ShowIP.plist",
+        "value": {
+          "Filter": {
+            "Bundles": [
+              "com.apple.springboard"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "directory": "com.muirey03.libmryipc_2.0.1_iphoneos-arm",
+    "control": {
+      "Package": "com.muirey03.libmryipc",
+      "Name": "libMRYIPC",
+      "Depends": "mobilesubstrate",
+      "Conflicts": "ws.hbang.stopcrashingpls (=1.0)",
+      "Architecture": "iphoneos-arm",
+      "Description": "Easy-to-use, RocketBootstrap-less iOS IPC",
+      "Maintainer": "Muirey03",
+      "Author": "Muirey03",
+      "Section": "System",
+      "Tag": "role::developer",
+      "Version": "2.0.1",
+      "Installed-Size": "448"
+    },
+    "files": [
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/mrybootstrap.dylib",
+        "size": 199888,
+        "sha256": "73B29741968B3052AF2BA8CA015135939BBF075CA9ECFA63F9DC56950D4A2301"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/mrybootstrap.plist",
+        "size": 59,
+        "sha256": "3AFDD8904157872F062C80C136FBF173D2A4846FCF7776FFA235D10310E98203"
+      },
+      {
+        "path": "usr/lib/libmryipc.dylib",
+        "size": 256528,
+        "sha256": "E1F2412E48CC72CC3754FBF751F176A105BE8DE386DEBB34A6B4FBCA63700B26"
+      }
+    ],
+    "plists": [
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/mrybootstrap.plist",
+        "value": null
+      }
+    ]
+  },
+  {
+    "directory": "com.opa334.altlist_1.0.11_iphoneos-arm",
+    "control": {
+      "Package": "com.opa334.altlist",
+      "Version": "1.0.11",
+      "Architecture": "iphoneos-arm",
+      "Maintainer": "opa334",
+      "Installed-Size": "388",
+      "Depends": "firmware (>= 7.0)",
+      "Section": "System",
+      "Description": "A modern AppList alternative\n.\n(Repackaged on Fri, 21 Mar 2025 00:16:59 +0900 by dpkg-repack.)",
+      "Tag": "role::developer"
+    },
+    "files": [
+      {
+        "path": ".symlinks.tsv",
+        "size": 109,
+        "sha256": "9046738A62EE26903EC47A5DBC990782E0436F2335520569EB78D89838B93D15"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/AltList",
+        "size": 289024,
+        "sha256": "1E42A4D760EF48CDE0B901DF751EFC797299F135ED211C2A954A7F92F31EE1A2"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/ar.lproj/Localizable.strings",
+        "size": 255,
+        "sha256": "D1BB92D13C037ADF23A24B31396A55647D401081C514C7113B3E9380FFFF127D"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/de.lproj/Localizable.strings",
+        "size": 222,
+        "sha256": "84165A3D80D3E5D09CB651559D409911B64FFCBE0BEEF818DE981CDFE900CA5E"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/en.lproj/Localizable.strings",
+        "size": 131,
+        "sha256": "25A0FBBE8A1415F194086E08C233B9AE664EEA079C4EAFA004CC46A77C45F763"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/fr.lproj/Localizable.strings",
+        "size": 249,
+        "sha256": "B39BC4CB1C50A150A495B82C01D52EEFC21CFF9D5E3EA7612FB111F21FDB2C53"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/Headers/ATLApplicationListControllerBase.h",
+        "size": 2707,
+        "sha256": "FBB060D8ADBA3343B5055178E4A949164B822DEEB6B1345DF544C38847C08571"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/Headers/ATLApplicationListMultiSelectionController.h",
+        "size": 362,
+        "sha256": "339B156E26F2EB980B60AA88807ECEB04876C3966FDA8F4F4052A87885DCC6EA"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/Headers/ATLApplicationListSelectionController.h",
+        "size": 173,
+        "sha256": "A91F7E4D0DEBADCA793517BB111C6D1562FC081D8848D18BE922510B4E0B1F66"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/Headers/ATLApplicationListSubcontroller.h",
+        "size": 155,
+        "sha256": "488D3EFE18B5D90BBE3AE6D67EC7A4404BF5D4787CA8CDEAEF5AA009A5C216BE"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/Headers/ATLApplicationListSubcontrollerController.h",
+        "size": 269,
+        "sha256": "2CD774EBBAAF6B28E5A539FD9890B33D4E40678FE5396E29793A59C4AD1DDD05"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/Headers/ATLApplicationSection.h",
+        "size": 1394,
+        "sha256": "7A710A452530B3E80809725030F2A10C1738A9F66901968A6FA6746379FAB8EE"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/Headers/ATLApplicationSelectionCell.h",
+        "size": 95,
+        "sha256": "6FED9EC3F03807CFC106B43AAF57D69262A1E209B6C43F0464D3C44005BF57CC"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/Headers/ATLApplicationSubtitleCell.h",
+        "size": 162,
+        "sha256": "D43709732FFF7FC10184A24E825AB929A0F5CECA37B223211B59974028D79D6F"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/Headers/ATLApplicationSubtitleSwitchCell.h",
+        "size": 147,
+        "sha256": "120EA972356C1B033FFFD06D4D943671C4D30B2AE69DD4CBADE0E67715DD3B33"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/Headers/LSApplicationProxy+AltList.h",
+        "size": 456,
+        "sha256": "15CFF592D3AF42852801A2A4B65E5E9EFE1F762179E0E96499A09989B6237218"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/Info.plist",
+        "size": 399,
+        "sha256": "EE7077326CC59A0F809D053C38C9070B3160D31B73264EE37C3753A1E14CE264"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/it.lproj/Localizable.strings",
+        "size": 181,
+        "sha256": "7EF3B6ABB5E982C36F1F0CC2815A96CD960165438CAF95500EDC8FDF923EA654"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/ja.lproj/Localizable.strings",
+        "size": 227,
+        "sha256": "D034E217C1239B8B836779C9B3817EC90F1EB4BDD7ECB4DAA05618900890C4B6"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/ko.lproj/Localizable.strings",
+        "size": 171,
+        "sha256": "0BD539ABBBEE34091B2C6DFFF44FCE29EFAB5321F4E5A8B9174F5F69C8DB7D61"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/nl.lproj/Localizable.strings",
+        "size": 217,
+        "sha256": "912FC3D9BC7B021E41748AB9F07BBBCAC6DD4B5EDFA1D3F0626B20BF1224C601"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/pl.lproj/Localizable.strings",
+        "size": 231,
+        "sha256": "3051A27BD3BF5C6C89DB27BFE485F5A34CDFFF11E268E6F272F275DB27732915"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/pt.lproj/Localizable.strings",
+        "size": 241,
+        "sha256": "217C3D7CCD488336740EFBA18641F65AB82A718B2412CFEE2140F575A8975689"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/ru.lproj/Localizable.strings",
+        "size": 295,
+        "sha256": "5C7AE3E508180002C7E428743B3BF9C997AF9E0E92C1C7B40C0DD18CBB840E4A"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/sk.lproj/Localizable.strings",
+        "size": 279,
+        "sha256": "434DF2B37800805C2F04108276B80D123953DD3EC0033FB5E5D4330A2FCAB8FC"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/tr.lproj/Localizable.strings",
+        "size": 280,
+        "sha256": "F08E70186C10DBD8157C9E7C375E3D8B2A5D5FE1A4AB5C000DE3D75096849667"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/zh-Hant.lproj/Localizable.strings",
+        "size": 171,
+        "sha256": "C72193721C9CDCE0CAF902AA926DA4AD73FFBF9336EE46858C9F6ADD865CFC52"
+      },
+      {
+        "path": "Library/Frameworks/AltList.framework/zh.lproj/Localizable.strings",
+        "size": 173,
+        "sha256": "28498F70C95A978E60DD0B5C5C4A35561A86971A2E6CA36F81F89A821F8B0AE0"
+      }
+    ],
+    "plists": [
+      {
+        "path": "Library/Frameworks/AltList.framework/Info.plist",
+        "value": {
+          "CFBundleShortVersionString": "1.0",
+          "CFBundleIdentifier": "com.opa334.altlist",
+          "CFBundleSignature": "????",
+          "CFBundleInfoDictionaryVersion": "6.0",
+          "CFBundleDevelopmentRegion": "English",
+          "CFBundleExecutable": "AltList",
+          "CFBundlePackageType": "FMWK",
+          "CFBundleVersion": "1",
+          "NSPrincipalClass": "ATLApplicationListControllerBase"
+        }
+      }
+    ]
+  },
+  {
+    "directory": "com.opa334.choicy_1.4.10-3_iphoneos-arm",
+    "control": {
+      "Package": "com.opa334.choicy",
+      "Name": "Choicy",
+      "Depends": "mobilesubstrate, com.opa334.altlist (>=1.0.4), preferenceloader",
+      "Description": "Advanced Tweak Configuration!",
+      "Depiction": "https://opa334.github.io/depic/Choicy/index.html",
+      "Maintainer": "opa334 <opa334@protonmail.com>",
+      "Author": "opa334 <opa334@protonmail.com>",
+      "Section": "Tweaks",
+      "Architecture": "iphoneos-arm",
+      "Version": "1.4.10-3",
+      "Installed-Size": "1092"
+    },
+    "files": [
+      {
+        "path": "Library/Application Support/Choicy.bundle/AppLaunchIcon@2x.png",
+        "size": 447,
+        "sha256": "FD1A29298A56DE24A34D65E68D047DD802AE7DE28533FD201D3FF74C759A240A"
+      },
+      {
+        "path": "Library/Application Support/Choicy.bundle/AppLaunchIcon@3x.png",
+        "size": 683,
+        "sha256": "C7E51761CAB542F1AC3401D54DDBE1B26760AABDF67C603E163E1FBD25A36433"
+      },
+      {
+        "path": "Library/Application Support/Choicy.bundle/AppLaunchIcon_Big@2x.png",
+        "size": 781,
+        "sha256": "5E4D517E62C2608865D4E04C56ECD54C518332BE19F27DABE27697C60FF49475"
+      },
+      {
+        "path": "Library/Application Support/Choicy.bundle/AppLaunchIcon_Big@3x.png",
+        "size": 1148,
+        "sha256": "BE04310192D06C6315C63754F429CD95A5204E6F4A21D338130844B8AA4AD9AB"
+      },
+      {
+        "path": "Library/Application Support/Choicy.bundle/AppLaunchIcon_Crossed@2x.png",
+        "size": 499,
+        "sha256": "B7DD40FA1C72E69619F735FB293716D40DC0B41877B7BAE8589619C8E356338D"
+      },
+      {
+        "path": "Library/Application Support/Choicy.bundle/AppLaunchIcon_Crossed@3x.png",
+        "size": 746,
+        "sha256": "CC9335153268B1F5CF967C031D1E84134D7DB3277E22529C3FFFC357680D3EA9"
+      },
+      {
+        "path": "Library/Application Support/Choicy.bundle/AppLaunchIcon_Crossed_Big@2x.png",
+        "size": 830,
+        "sha256": "D7FA851B19CE5DE5F6A4C3740D9C4F0D384E23110A8E8925982AAF797D7A6500"
+      },
+      {
+        "path": "Library/Application Support/Choicy.bundle/AppLaunchIcon_Crossed_Big@3x.png",
+        "size": 1215,
+        "sha256": "27ECDF17418ABA6C6F7BCAAD5DBB48332103E3C1DCFD2816BA1FCCA7AD0CEA8A"
+      },
+      {
+        "path": "Library/Application Support/Choicy.bundle/de.lproj/Localizable.strings",
+        "size": 8003,
+        "sha256": "40FC4D4C1D4157561444E94F6115548B597B48DA964754022632FB87B878485D"
+      },
+      {
+        "path": "Library/Application Support/Choicy.bundle/el.lproj/Localizable.strings",
+        "size": 2480,
+        "sha256": "BBF6934A935808A1FA28A40494521835812F57FB666DE9FC94F3C3340A4DFA89"
+      },
+      {
+        "path": "Library/Application Support/Choicy.bundle/en.lproj/Localizable.strings",
+        "size": 5284,
+        "sha256": "A80DC7F987AC27D9CD31C110F52652458511178B7B990A4F2C0322EA04CE8488"
+      },
+      {
+        "path": "Library/Application Support/Choicy.bundle/he.lproj/Localizable.strings",
+        "size": 7150,
+        "sha256": "659A31BF62B7E7C74E4C149EAF29E3A3499D2F464C4B69F97CE4314394650B58"
+      },
+      {
+        "path": "Library/Application Support/Choicy.bundle/zh_TW.lproj/Localizable.strings",
+        "size": 3872,
+        "sha256": "7E8585886318104056744CDA3309ACA7AE0DAF618AE1F4819A49F62C794A6EDF"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/   Choicy.dylib",
+        "size": 202144,
+        "sha256": "E228F09FA205EA6DB25D76E1B67B582BE13C768DB66FD6665A54E07A6BE184C6"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/   Choicy.plist",
+        "size": 110,
+        "sha256": "FFC6A5A02DE72A28A040477E1DC4CE57FB62EEDC2524D4D57FBDC51ABD8CFE12"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/ChoicySB.dylib",
+        "size": 252800,
+        "sha256": "85FC62EEF2373195F4B1D7F82D285D94CF3F1C040EF64699327298E7D0922A52"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/ChoicySB.plist",
+        "size": 126,
+        "sha256": "08EC9B7F9611758284CF719366FF0DCA8AF96552D7C1A5DC597F6AE8C4784966"
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/ApplicationDaemon.plist",
+        "size": 490,
+        "sha256": "29CA30B88E8466F3DF1543D3C2F579584E8A5C5037E64A6CA267F1AC4FE3D179"
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/ChoicyIcon@2x.png",
+        "size": 1380,
+        "sha256": "BB29A26B642575DC53ABD81EB081A5C523F7CC896AC7BC2A6AB6A6AD40B2179F"
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/ChoicyIcon@3x.png",
+        "size": 2035,
+        "sha256": "4E9253F7814B5752CC1372CE6CD43ED14221A7090DD9C7F1F4154FD8CB327912"
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/ChoicyPrefs",
+        "size": 509104,
+        "sha256": "3309C0512F8B7831CDEC5F45B8D853E63E33C0F287A4B34719FF58BD015E5F1E"
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/Credits.plist",
+        "size": 551,
+        "sha256": "6E2C8E0D689CC365B83235DABDC899A84913ABEE922D4EE10BB09D178089B13D"
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/Credits@2x.png",
+        "size": 945,
+        "sha256": "321430E91496143B2A21AF65679E59016011664B2E348612852E92D918CFC573"
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/Credits@3x.png",
+        "size": 1419,
+        "sha256": "4CBEB7B733C09B1DE26DF089B96767E6FB87544985AC6CA9541499594543E79B"
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/Donate@2x.png",
+        "size": 1291,
+        "sha256": "7DA60085E477BDA18123808EB106C712DB1AC6D46A9E596DDD5A2A57AA3D95C2"
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/Donate@3x.png",
+        "size": 1909,
+        "sha256": "0E6598F6E35BFB4BF794C16297B6B8695B49837C9704CB0670E2A022D791643E"
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/GitHub@2x.png",
+        "size": 1998,
+        "sha256": "29718A1007F94FAD32905FC3703353D44C505E9712811B3E2B8824FC4236D2E2"
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/GitHub@3x.png",
+        "size": 3025,
+        "sha256": "C0F559F02BE300407A85823503F8F2A0D231E668725F00BDD816BBFF68FDF30E"
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/GlobalTweakConfiguration.plist",
+        "size": 77,
+        "sha256": "8C4FEEC02B7FD18FCCC7A70B6B402F0F6DE3CF59F4243E3D08F416BB3CB25C51"
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/Info.plist",
+        "size": 400,
+        "sha256": "42CF94DF2D0CB7999737B817CE9A08A37216E2AC510C9A26B1AB822B65664461"
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/Root.plist",
+        "size": 1807,
+        "sha256": "655D937D4A7E52F3A9953FB3B1F4608808590E71CE2705BB2B124D3A996BDC3C"
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/Twitter@2x.png",
+        "size": 1396,
+        "sha256": "827B7601F8A8B1A282FC5252AC275DA752312277F5E1BB3A11DA955F2F0F3B78"
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/Twitter@3x.png",
+        "size": 1996,
+        "sha256": "C1E7D0A64C315768ACA9072A3E5ECFEEEDCC24081D3AF0EBA04609AA6CFCDE9C"
+      },
+      {
+        "path": "Library/PreferenceLoader/Preferences/ChoicyPrefs.plist",
+        "size": 186,
+        "sha256": "21C6DB13255A3E17AF638F05B3EB36251A11E79E8D872F4F9A562B1DE6FB8744"
+      }
+    ],
+    "plists": [
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/   Choicy.plist",
+        "value": {
+          "IsTweakManager": true,
+          "Filter": {
+            "Bundles": [
+              "com.apple.Security"
+            ]
+          }
+        }
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/ChoicySB.plist",
+        "value": {
+          "Filter": {
+            "Bundles": [
+              "com.apple.springboard"
+            ],
+            "Executables": [
+              "runningboardd"
+            ]
+          }
+        }
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/ApplicationDaemon.plist",
+        "value": {
+          "items": [
+            {
+              "cell": "PSGroupCell"
+            },
+            {
+              "cell": "PSSwitchCell",
+              "label": "OVERWRITE_GLOBAL_TWEAK_CONFIGURATION",
+              "default": false,
+              "defaults": "com.opa334.choicyprefs",
+              "key": "overwriteGlobalTweakConfiguration",
+              "PostNotification": "com.opa334.choicyprefs/ReloadPrefs"
+            },
+            {
+              "cell": "PSGroupCell"
+            },
+            {
+              "cell": "PSSwitchCell",
+              "label": "DISABLE_TWEAK_INJECTION",
+              "default": false,
+              "defaults": "com.opa334.choicyprefs",
+              "key": "tweakInjectionDisabled",
+              "PostNotification": "com.opa334.choicyprefs/ReloadPrefs"
+            },
+            {
+              "cell": "PSGroupCell"
+            },
+            {
+              "cell": "PSSwitchCell",
+              "label": "CUSTOM_TWEAK_CONFIGURATION",
+              "default": false,
+              "defaults": "com.opa334.choicyprefs",
+              "key": "customTweakConfigurationEnabled",
+              "PostNotification": "com.opa334.choicyprefs/ReloadPrefs"
+            }
+          ]
+        }
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/Credits.plist",
+        "value": {
+          "items": [
+            {
+              "footerText": "No code was directly taken from the credited repos. They still helped with the development, that's why they are mentioned here.",
+              "cell": "PSGroupCell"
+            },
+            {
+              "cell": "PSButtonCell",
+              "label": "QuickPrefs (AnthoPakPak)",
+              "icon": "GitHub",
+              "action": "openQuickPrefs"
+            },
+            {
+              "cell": "PSButtonCell",
+              "label": "TweakConfigurator (pixelomer)",
+              "icon": "GitHub",
+              "action": "openTweakConfigurator"
+            },
+            {
+              "cell": "PSButtonCell",
+              "label": "UnSub (Nepeta)",
+              "icon": "GitHub",
+              "action": "openUnSub"
+            },
+            {
+              "footerText": "Search related contributions on GitHub.",
+              "cell": "PSGroupCell"
+            },
+            {
+              "cell": "PSButtonCell",
+              "label": "brendonjkding",
+              "icon": "GitHub",
+              "action": "openBrendonjkding"
+            }
+          ]
+        }
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/GlobalTweakConfiguration.plist",
+        "value": {
+          "items": [
+            {
+              "cell": "PSGroupCell"
+            }
+          ]
+        }
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/Info.plist",
+        "value": {
+          "CFBundleShortVersionString": "1.0.0",
+          "CFBundleIdentifier": "com.opa334.choicyprefs",
+          "CFBundleSignature": "????",
+          "CFBundleInfoDictionaryVersion": "6.0",
+          "CFBundleDevelopmentRegion": "English",
+          "CFBundleExecutable": "ChoicyPrefs",
+          "CFBundlePackageType": "BNDL",
+          "CFBundleVersion": "1.0",
+          "NSPrincipalClass": "CHPRootListController"
+        }
+      },
+      {
+        "path": "Library/PreferenceBundles/ChoicyPrefs.bundle/Root.plist",
+        "value": {
+          "items": [
+            {
+              "label": "GLOBAL_CONFIGURATION",
+              "cell": "PSGroupCell"
+            },
+            {
+              "cell": "PSLinkCell",
+              "label": "GLOBAL_TWEAK_CONFIGURATION",
+              "detail": "CHPGlobalTweakConfigurationController",
+              "isController": true
+            },
+            {
+              "label": "PROCESS_CONFIGURATION",
+              "cell": "PSGroupCell",
+              "footerText": "PROCESS_CONFIGURATION_FOOTER"
+            },
+            {
+              "cell": "PSLinkCell",
+              "label": "SpringBoard",
+              "detail": "CHPProcessConfigurationListController",
+              "applicationIdentifier": "com.apple.springboard",
+              "isController": true
+            },
+            {
+              "detail": "CHPApplicationListSubcontrollerController",
+              "sections": [
+                {
+                  "sectionType": "Visible"
+                },
+                {
+                  "sectionType": "Hidden"
+                }
+              ],
+              "useSearchBar": true,
+              "cell": "PSLinkListCell",
+              "includeIdentifiersInSearch": true,
+              "subcontrollerClass": "CHPProcessConfigurationListController",
+              "label": "APPLICATIONS",
+              "showIdentifiersAsSubtitle": true
+            },
+            {
+              "cell": "PSLinkCell",
+              "label": "DAEMONS",
+              "detail": "CHPDaemonListController",
+              "isController": true
+            },
+            {
+              "cell": "PSLinkCell",
+              "label": "ADDITIONAL_EXECUTABLES",
+              "detail": "CHPAdditionalExecutablesListController",
+              "isController": true
+            },
+            {
+              "label": "APP_OPTIONS",
+              "cell": "PSGroupCell",
+              "footerText": "APP_OPTIONS_FOOTER"
+            },
+            {
+              "cell": "PSSwitchCell",
+              "label": "LAUNCH_WITHOUT_TWEAKS_OPTION",
+              "default": true,
+              "key": "launchWithoutTweaksOptionEnabled",
+              "PostNotification": "com.opa334.choicyprefs/ReloadPrefs"
+            },
+            {
+              "cell": "PSSwitchCell",
+              "label": "LAUNCH_WITH_TWEAKS_OPTION",
+              "default": false,
+              "key": "launchWithTweaksOptionEnabled",
+              "PostNotification": "com.opa334.choicyprefs/ReloadPrefs"
+            },
+            {
+              "label": "TROUBLESHOOTING",
+              "cell": "PSGroupCell",
+              "footerText": "TWEAK_TROUBLESHOOTING_FOOTER"
+            },
+            {
+              "cell": "PSLinkCell",
+              "label": "TWEAK_TROUBLESHOOTING",
+              "detail": "CHPTweakTroubleshootListController",
+              "isController": true
+            },
+            {
+              "label": "OTHER",
+              "cell": "PSGroupCell"
+            },
+            {
+              "cell": "PSButtonCell",
+              "label": "SOURCE_CODE",
+              "icon": "GitHub",
+              "action": "sourceLink"
+            },
+            {
+              "cell": "PSButtonCell",
+              "label": "FOLLOW_ME_ON_TWITTER",
+              "icon": "Twitter",
+              "action": "openTwitter"
+            },
+            {
+              "cell": "PSButtonCell",
+              "label": "DONATE",
+              "icon": "Donate",
+              "action": "donationLink"
+            },
+            {
+              "cell": "PSLinkListCell",
+              "label": "CREDITS",
+              "defaults": "com.opa334.safariplusprefs",
+              "icon": "Credits",
+              "detail": "CHPCreditsListController"
+            },
+            {
+              "cell": "PSGroupCell"
+            },
+            {
+              "cell": "PSButtonCell",
+              "label": "RESET_PREFERENCES",
+              "cellClass": "CHPDestructiveTableCell",
+              "action": "resetPreferences"
+            },
+            {
+              "footerText": "© 2019-2023 Lars Fröder (opa334)",
+              "cell": "PSGroupCell"
+            }
+          ],
+          "title": "Choicy"
+        }
+      },
+      {
+        "path": "Library/PreferenceLoader/Preferences/ChoicyPrefs.plist",
+        "value": {
+          "entry": {
+            "cell": "PSLinkCell",
+            "bundle": "ChoicyPrefs",
+            "detail": "CHPRootListController",
+            "icon": "ChoicyIcon",
+            "label": "Choicy",
+            "isController": true
+          }
+        }
+      }
+    ]
+  },
+  {
+    "directory": "com.saurik.substrate.safemode_0.9.6005",
+    "control": {
+      "Package": "com.saurik.substrate.safemode",
+      "Author": "Jay Freeman (saurik) <saurik@saurik.com>",
+      "Name": "Substrate Safe Mode",
+      "Description": "safe mode safety extension (safe)",
+      "Depiction": "http://cydia.saurik.com/info/com.saurik.substrate.safemode/",
+      "Depends": "mobilesubstrate (>= 0.9.3367+38)",
+      "Architecture": "iphoneos-arm",
+      "Maintainer": "Jay Freeman (saurik) <saurik@saurik.com>",
+      "Priority": "optional",
+      "Section": "Tweaks",
+      "Conflicts": "safe-mode-fixer-ios7",
+      "Replaces": "safe-mode-fixer-ios7",
+      "Version": "0.9.6005",
+      "Installed-Size": "144"
+    },
+    "files": [
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/MobileSafety.dylib",
+        "size": 134944,
+        "sha256": "453B4C32A446182467B258BC172232E7AFCCF63B430DF7CC6FB55949A116DCA3"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/MobileSafety.plist",
+        "size": 118,
+        "sha256": "C7061F3A3FF7A36AF5BF7ED6B47DAF1BF5ADC029DF350E0D02C1841141210AAA"
+      },
+      {
+        "path": "Library/MobileSubstrate/MobileSafety.png",
+        "size": 7411,
+        "sha256": "BC04ACF942EF247EBAA75D50603AE2C8C3F0B5BC91036DD34527555ECA9F50C8"
+      }
+    ],
+    "plists": [
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/MobileSafety.plist",
+        "value": {
+          "Filter": {
+            "Flags": 3,
+            "Mode": "Any",
+            "Bundles": [
+              "com.apple.springboard"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "directory": "curl_8.7.1_iphoneos-arm",
+    "control": {
+      "Package": "curl",
+      "Version": "8.7.1",
+      "Architecture": "iphoneos-arm",
+      "Maintainer": "Nick Chan <towinchenmi@gmail.com>",
+      "Installed-Size": "340",
+      "Depends": "libiosexec1 (>= 1.3.1), libcurl4 (= 8.7.1), libc-ares2, libnghttp2-14, libidn2-0, librtmp1, libgmp10, libgnutls30, libhogweed6, libnettle8, libssh2-1, libssl3, libzstd1, libbrotli1",
+      "Section": "Networking",
+      "Priority": "standard",
+      "Homepage": "http://curl.haxx.se/",
+      "Description": "command line tool for transferring data with URL syntax\ncurl is a command line tool for transferring data with URL syntax, supporting DICT, FILE, FTP, FTPS, GOPHER, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, POP3, POP3S, RTMP, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET and TFTP.\n.\ncurl supports SSL certificates, HTTP POST, HTTP PUT, FTP uploading, HTTP form based upload, proxies, cookies, user+password authentication (Basic, Digest, NTLM, Negotiate, kerberos...), file transfer resume, proxy tunneling and a busload of other useful tricks.\n.\n(Repackaged on Mon, 31 Mar 2025 08:12:17 +0900 by dpkg-repack.)"
+    },
+    "files": [
+      {
+        "path": "usr/bin/curl",
+        "size": 280352,
+        "sha256": "6CF8D65FED5003669642E9C3DDEADACA557DFCE54E0B14EB0E5F92D59FF904F7"
+      },
+      {
+        "path": "usr/share/doc/curl/COPYING",
+        "size": 1088,
+        "sha256": "ADB1FC06547FD136244179809F7B7C2D2AE6C4534F160AA513AF9B6A12866A32"
+      },
+      {
+        "path": "usr/share/doc/curl/README.zst",
+        "size": 853,
+        "sha256": "5F18E61CE8D5840CF02FEE80ABF18D238E0446C76149ED7C00A9DA524B0946B9"
+      },
+      {
+        "path": "usr/share/man/man1/curl.1.zst",
+        "size": 54641,
+        "sha256": "3FC573ABF16FA9BCA55108EC4222EA5CB0F36B150BE8D72427C55CAB382F1BFA"
+      }
+    ],
+    "plists": []
+  },
+  {
+    "directory": "debteamt",
+    "control": {
+      "Package": "com.kidsautopro.kidsauto",
+      "Version": "24.12.22~1-1+rootful",
+      "Architecture": "iphoneos-arm",
+      "Maintainer": "Dev by Cường Trần",
+      "Installed-Size": "8076",
+      "Section": "Tweaks",
+      "Description": "KidsAuto Pro iOS, Support from version 12.x - 15.8.x\n.\n(Repackaged on Wed, 12 Mar 2025 16:05:59 +0700 by dpkg-repack.)",
+      "Tag": "role::hacker"
+    },
+    "files": [
+      {
+        "path": "Library/LaunchDaemons/com.kids.libspringboard.plist",
+        "size": 2205,
+        "sha256": "3CC5C77958A3F960CEBD77BBE01C6EEDDEF96231E0F7AF5D621AB9FC13C29ABD"
+      },
+      {
+        "path": "Library/LaunchDaemons/com.kidsautopro.kidsdaemon.plist",
+        "size": 16330,
+        "sha256": "94E4FDCCBDD878A390484CA7FD2B79B63ABC026B5F7ED0921C021CDA79B117EF"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/device_info.dylib",
+        "size": 802480,
+        "sha256": "47C0104CC8C2EFF366EB88DF59411CEC739A4EB11D92873608AAEA393CCAC81E"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/device_info.plist",
+        "size": 123,
+        "sha256": "5F7762F2D53EF978813B16351455B642B19E51289081513489E606D087C3E46A"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/JBBypass.dylib",
+        "size": 328624,
+        "sha256": "758F90198DCEE453F252AFF157C7AA3200C4903C0F99618C2FF65117F7D01C61"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/JBBypass.plist",
+        "size": 124,
+        "sha256": "3395A14741FF374D94D4A01D840CC8A7BF626065CFC24AA7C0263B1A51BA292A"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/kids_mobileGestalt.dylib",
+        "size": 4231312,
+        "sha256": "DE97E0005A1FE951F4EBF7BF073E29BE2FAE14141F79FEF38CFE501D2A108785"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/kids_mobileGestalt.plist",
+        "size": 565,
+        "sha256": "58C7D7A9CDE51EBCA4BE0D38B3279D6F9E602314EDE1945458B50EB41957E373"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/MouseSupport.dylib",
+        "size": 100224,
+        "sha256": "9BD4742F9A1905EEF11ECA4C09694C2D13B369B95A77EA5B5C22F91DDA96032B"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/MouseSupport.plist",
+        "size": 93,
+        "sha256": "44D98B88B0167ED6E0246B10D60542A2F55140E392B4EACDD45073C769B73798"
+      },
+      {
+        "path": "Library/PreferenceLoader/Preferences/Mouse.plist",
+        "size": 6680,
+        "sha256": "5B20E98F2DD26E438B9F13617755CAAAB64E6FDF789264284987A4AE1231EBA0"
+      },
+      {
+        "path": "Library/PreferenceLoader/Preferences/Mouse.png",
+        "size": 1951,
+        "sha256": "790C6486487381B022C6E5DB32A99609B8D073C288B76D425D88E1FBDC943D46"
+      },
+      {
+        "path": "Library/PreferenceLoader/Preferences/Mouse@2x.png",
+        "size": 5819,
+        "sha256": "4E4FE5F9731175DD90BDF4A8F460736019D0504E396B3BF33A0FA94F73354D92"
+      },
+      {
+        "path": "private/var/mobile/Library/com.apple.mobiletmp/Caches/AddressBook.sqlitedb",
+        "size": 307200,
+        "sha256": "6C915DA36F3F7CB835A7D3722F1E6A4326E28C01160D122D120A47A4414D82C8"
+      },
+      {
+        "path": "private/var/mobile/Library/com.apple.mobiletmp/Caches/AddressBookImages.sqlitedb",
+        "size": 65536,
+        "sha256": "92047A2851BBB7FB33C5808D2E5C2BD743D4A514B4CC6D13192D073C49393305"
+      },
+      {
+        "path": "System/Library/CoreServices/SpringBoard.app/MousePointer.png",
+        "size": 602,
+        "sha256": "3EF59BF9894116C9C291CB9E601AF7A2100C7CA99080912D4EEBB3E35BF16DB6"
+      },
+      {
+        "path": "System/Library/CoreServices/SpringBoard.app/MousePointer@2x.png",
+        "size": 1078,
+        "sha256": "92135178271CC3C007D5E49530045427F32F1A9E54656FABEFDCD661660A1645"
+      },
+      {
+        "path": "usr/bin/kidsdaemon",
+        "size": 2038208,
+        "sha256": "67B3EB569202BE18374204D3143ABD5886642E48EBF578B13F0A5724CAC46827"
+      },
+      {
+        "path": "usr/lib/libextendc.dylib",
+        "size": 144144,
+        "sha256": "1D97F85AD2899C8C46ABF9C62CD7707E0E9BBDD5B2980BDE146D7735FAA4D97D"
+      },
+      {
+        "path": "usr/libexec/libspringboard",
+        "size": 96272,
+        "sha256": "3EFCEF7033D3A4154DDFED35E9723670EDA0E323A73842C3A180CB9687865619"
+      },
+      {
+        "path": "usr/local/lib/libtouch.dylib",
+        "size": 70736,
+        "sha256": "F6058B4C311CC4867F63FB9275E04F08C839E051D18062C17537811CB027B30A"
+      }
+    ],
+    "plists": [
+      {
+        "path": "Library/LaunchDaemons/com.kids.libspringboard.plist",
+        "value": {
+          "Label": "libspringboard",
+          "CFBundleIdentifier": "com.kids.libspringboard",
+          "ProgramArguments": [
+            "/usr/libexec/libspringboard"
+          ],
+          "RunAtLoad": true,
+          "KeepAlive": true,
+          "StandardErrorPath": "/dev/null"
+        }
+      },
+      {
+        "path": "Library/LaunchDaemons/com.kidsautopro.kidsdaemon.plist",
+        "value": {
+          "EnablePressuredExit": false,
+          "EnableTransactions": true,
+          "EmbeddedHomeScreen": true,
+          "Label": "kidsdaemon",
+          "CFBundleIdentifier": "com.kidsautopro.kidsdaemon",
+          "ProgramArguments": [
+            "/usr/bin/kidsdaemon"
+          ],
+          "ExecuteAllowed": true,
+          "RunAtLoad": true,
+          "KeepAlive": true,
+          "JetsamProperties": {
+            "JetsamMemoryLimit": 5000
+          },
+          "MinimalBootProfile": true,
+          "NO_StandardErrorPath": "/var/mobile/stderr.log",
+          "NO_StandardOutPath": "/var/mobile/stdout.log",
+          "UserName": "root",
+          "GroupName": "wheel",
+          "POSIXSpawnType": "Interactive",
+          "ProcessType": "Background",
+          "HighPriorityIO": true,
+          "EnvironmentVariables": {
+            "CA_ASSERT_MAIN_THREAD_TRANSACTIONS": "1",
+            "DEBUGSCOPE": "-policy-node,policy-set,policy,alloc,trust,bind,profile,trace,dbconn,OTR,serverxpc,sqlite3,error_thee_well, ringSigning",
+            "WAIT4DEBUGGER": "NO"
+          }
+        }
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/device_info.plist",
+        "value": null
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/JBBypass.plist",
+        "value": null
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/kids_mobileGestalt.plist",
+        "value": {
+          "Filter": {
+            "Bundles": [
+              "com.apple.UIKit",
+              "com.apple.AppStore",
+              "com.apple.springboard"
+            ],
+            "Mode": "Any",
+            "Executables": [
+              "itunesstored",
+              "appstored",
+              "SpringBoard"
+            ]
+          }
+        }
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/MouseSupport.plist",
+        "value": null
+      },
+      {
+        "path": "Library/PreferenceLoader/Preferences/Mouse.plist",
+        "value": {
+          "title": "Mouse",
+          "entry": {
+            "cell": "PSLinkCell",
+            "label": "Mouse",
+            "icon": "Mouse.png"
+          },
+          "items": [
+            {
+              "cell": "PSGroupCell",
+              "label": "Buttons"
+            },
+            {
+              "cell": "PSSwitchCell",
+              "label": "Swap Left — Right",
+              "default": false,
+              "key": "swapButtonsOneTwo",
+              "defaults": "jp.ashikase.mousesupport",
+              "PostNotification": "jp.ashikase.mousesupport-settings"
+            },
+            {
+              "cell": "PSGroupCell",
+              "label": "Speed"
+            },
+            {
+              "leftImage": "turtle.png",
+              "rightImage": "hare.png",
+              "cell": "PSSliderCell",
+              "default": 1.0,
+              "min": 0.1,
+              "max": 4,
+              "showValue": false,
+              "key": "mouseSpeed",
+              "defaults": "jp.ashikase.mousesupport",
+              "PostNotification": "jp.ashikase.mousesupport-settings"
+            },
+            {
+              "cell": "PSGroupCell",
+              "label": "BTC Mouse & Trackpad",
+              "footerText": "Options in this section are only available with BTC Mouse & Trackpad."
+            },
+            {
+              "cell": "PSSwitchCell",
+              "label": "Scroll direction: natural",
+              "default": true,
+              "key": "scrollNatural",
+              "defaults": "ch.ringwald.btc-mouse",
+              "PostNotification": "ch.ringwald.btc-mouse.settings"
+            },
+            {
+              "cell": "PSSwitchCell",
+              "label": "Scroll wheel as zoom",
+              "default": false,
+              "key": "scrollWheelZoom",
+              "defaults": "ch.ringwald.btc-mouse",
+              "PostNotification": "ch.ringwald.btc-mouse.settings"
+            },
+            {
+              "cell": "PSSwitchCell",
+              "label": "Disable scroll wheel",
+              "default": false,
+              "key": "disableScrollWheel",
+              "defaults": "ch.ringwald.btc-mouse",
+              "PostNotification": "ch.ringwald.btc-mouse.settings"
+            },
+            {
+              "cell": "PSSwitchCell",
+              "label": "Disable key repeat",
+              "default": false,
+              "key": "disableKeyRepeat",
+              "defaults": "ch.ringwald.btc-mouse",
+              "PostNotification": "ch.ringwald.btc-mouse.settings"
+            },
+            {
+              "bundle": "AppList",
+              "cell": "PSLinkCell",
+              "isController": "1",
+              "label": "Presentation mode",
+              "ALSettingsPath": "/var/mobile/Library/Preferences/ch.ringwald.btc-mouse.plist",
+              "ALSettingsKeyPrefix": "presentation-",
+              "ALChangeNotification": "ch.ringwald.btc-mouse.settings",
+              "ALAllowsSelection": "1",
+              "ALSectionDescriptors": [
+                {
+                  "items": [],
+                  "footer-title": "If presentation mode is enabled, pressing the left or right mouse button will generate a left or right swipe respectively. Use with Keynote, forScore, and other reading and presentation software. "
+                },
+                {
+                  "title": "System Applications",
+                  "predicate": "isSystemApplication = TRUE",
+                  "cell-class-name": "ALSwitchCell",
+                  "icon-size": "29",
+                  "suppress-hidden-apps": "1"
+                },
+                {
+                  "title": "User Applications",
+                  "predicate": "isSystemApplication = FALSE",
+                  "cell-class-name": "ALSwitchCell",
+                  "icon-size": "29",
+                  "suppress-hidden-apps": "1",
+                  "footer-title": "© 2012 Matthias Ringwald"
+                }
+              ]
+            },
+            {
+              "bundle": "AppList",
+              "cell": "PSLinkCell",
+              "isController": "1",
+              "label": "Two finger touch",
+              "ALSettingsPath": "/var/mobile/Library/Preferences/ch.ringwald.btc-mouse.plist",
+              "ALSettingsKeyPrefix": "twoFingerTouch-",
+              "ALChangeNotification": "ch.ringwald.btc-mouse.settings",
+              "ALAllowsSelection": "1",
+              "ALSectionDescriptors": [
+                {
+                  "items": [],
+                  "footer-title": "If 'Two finger touch' is enabled, pressing the right mouse button will simulate a  two finger touch at the pointer location. This can be used in remote desktop apps to trigger a right click or to scroll on the remote system."
+                },
+                {
+                  "title": "System Applications",
+                  "predicate": "isSystemApplication = TRUE",
+                  "cell-class-name": "ALSwitchCell",
+                  "icon-size": "29",
+                  "suppress-hidden-apps": "1"
+                },
+                {
+                  "title": "User Applications",
+                  "predicate": "isSystemApplication = FALSE",
+                  "cell-class-name": "ALSwitchCell",
+                  "icon-size": "29",
+                  "suppress-hidden-apps": "1",
+                  "footer-title": "© 2012 Matthias Ringwald"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "directory": "fmwk.hookkit_1.0.16+rootful",
+    "control": {
+      "Package": "me.jjolano.fmwk.hookkit",
+      "Name": "HookKit Framework",
+      "Depends": "firmware (>= 8.0), me.jjolano.fmwk.modulous, me.jjolano.fmwk.rootbridge",
+      "Description": "An iOS developer framework for unified hooking methods.\\nMod by Cường Trần (Kids)",
+      "Maintainer": "jjolano",
+      "Author": "jjolano",
+      "Section": "Development",
+      "Tag": "role::developer",
+      "Architecture": "iphoneos-arm",
+      "Version": "1.0.16+rootful",
+      "Installed-Size": "92"
+    },
+    "files": [
+      {
+        "path": "Library/Frameworks/HookKit.framework/HookKit",
+        "size": 86368,
+        "sha256": "800C3B95D5C40E10DFAB3D03CF0817B9C0642A80AB2325605B638CD47B268851"
+      },
+      {
+        "path": "Library/Frameworks/HookKit.framework/Info.plist",
+        "size": 344,
+        "sha256": "CD9B2480DD000BA614A394EFDC0C3A074AC99671A766E57EF7BB8244466B5A47"
+      }
+    ],
+    "plists": [
+      {
+        "path": "Library/Frameworks/HookKit.framework/Info.plist",
+        "value": {
+          "CFBundleShortVersionString": "1.0",
+          "CFBundleIdentifier": "me.jjolano.fmwk.hookkit",
+          "CFBundleSignature": "????",
+          "CFBundleInfoDictionaryVersion": "6.0",
+          "CFBundleDevelopmentRegion": "English",
+          "CFBundleExecutable": "HookKit",
+          "CFBundlePackageType": "FMWK",
+          "CFBundleVersion": "1"
+        }
+      }
+    ]
+  },
+  {
+    "directory": "fmwk.modulous_1.0.9+rootful",
+    "control": {
+      "Package": "me.jjolano.fmwk.modulous",
+      "Name": "Modulous Framework",
+      "Depends": "firmware (>= 8.0)",
+      "Description": "An iOS developer framework for modular software.\\nMod by Cường Trần (Kids)",
+      "Maintainer": "jjolano",
+      "Author": "jjolano",
+      "Section": "Development",
+      "Tag": "role::developer",
+      "Architecture": "iphoneos-arm",
+      "Version": "1.0.9+rootful",
+      "Installed-Size": "88"
+    },
+    "files": [
+      {
+        "path": "Library/Frameworks/Modulous.framework/Info.plist",
+        "size": 346,
+        "sha256": "C39AF22FB338875C7C8CD41C9704EC78129530A87C361A9D9313FC468B7139E9"
+      },
+      {
+        "path": "Library/Frameworks/Modulous.framework/Modulous",
+        "size": 85296,
+        "sha256": "CB1919F52C387E51A6CD83FC60AC11DCC0C552531C052C3AFC8A3485A64E5C67"
+      }
+    ],
+    "plists": [
+      {
+        "path": "Library/Frameworks/Modulous.framework/Info.plist",
+        "value": {
+          "CFBundleShortVersionString": "1.0",
+          "CFBundleIdentifier": "me.jjolano.fmwk.modulous",
+          "CFBundleSignature": "????",
+          "CFBundleInfoDictionaryVersion": "6.0",
+          "CFBundleDevelopmentRegion": "English",
+          "CFBundleExecutable": "Modulous",
+          "CFBundlePackageType": "FMWK",
+          "CFBundleVersion": "1"
+        }
+      }
+    ]
+  },
+  {
+    "directory": "fmwk.rootbridge_1.0.2+rootful",
+    "control": {
+      "Package": "me.jjolano.fmwk.rootbridge",
+      "Name": "RootBridge Framework",
+      "Depends": "firmware (>= 8.0)",
+      "Description": "An iOS developer framework for rootless tweak development.\\nMod by Cường Trần (Kids)",
+      "Maintainer": "jjolano",
+      "Author": "jjolano",
+      "Section": "Development",
+      "Tag": "role::developer",
+      "Architecture": "iphoneos-arm",
+      "Version": "1.0.2+rootful",
+      "Installed-Size": "88"
+    },
+    "files": [
+      {
+        "path": "Library/Frameworks/RootBridge.framework/Info.plist",
+        "size": 350,
+        "sha256": "DACB38A930246AC804CBC3246FC5D91C183E95C19EE39B81B206B795B0631744"
+      },
+      {
+        "path": "Library/Frameworks/RootBridge.framework/RootBridge",
+        "size": 84096,
+        "sha256": "614DDCAA3C9A01F76DE1E6789B25B58C020F5C1537DC96E0A0A81FE41BAE10F2"
+      }
+    ],
+    "plists": [
+      {
+        "path": "Library/Frameworks/RootBridge.framework/Info.plist",
+        "value": {
+          "CFBundleShortVersionString": "1.0",
+          "CFBundleIdentifier": "me.jjolano.fmwk.rootbridge",
+          "CFBundleSignature": "????",
+          "CFBundleInfoDictionaryVersion": "6.0",
+          "CFBundleDevelopmentRegion": "English",
+          "CFBundleExecutable": "RootBridge",
+          "CFBundlePackageType": "FMWK",
+          "CFBundleVersion": "1"
+        }
+      }
+    ]
+  },
+  {
+    "directory": "gzip",
+    "control": {
+      "Package": "gzip",
+      "Version": "1.13",
+      "Architecture": "iphoneos-arm",
+      "Maintainer": "Procursus Team <support@procurs.us>",
+      "Section": "Archiving",
+      "Priority": "standard",
+      "Multi-Arch": "foreign",
+      "Homepage": "http://www.gzip.org/",
+      "Description": "GNU compression utilities\nThis package provides the standard GNU file compression utilities, which\nare also the default compression tools for Debian.  They typically operate\non files with names ending in '.gz', but can also decompress files ending\nin '.Z' created with 'compress'.",
+      "Depends": "libiosexec1 (>= 1.3.1)",
+      "Installed-Size": "324"
+    },
+    "files": [
+      {
+        "path": ".symlinks.tsv",
+        "size": 590,
+        "sha256": "53953D2D01C024D888ED28F6F02DD745FB1A92B9EB33494AAB7FFB2E23F0825B"
+      },
+      {
+        "path": "usr/bin/gunzip",
+        "size": 2335,
+        "sha256": "852A4855A13856F24FB2C43BE3476B45ADB8D48AE5D8E9BC28E9DBD3750E6B1B"
+      },
+      {
+        "path": "usr/bin/gzexe",
+        "size": 6436,
+        "sha256": "4B00B02A808C6582DEDD7B0D8910C489EB02442200EFBDF509929B3C2FF79C2D"
+      },
+      {
+        "path": "usr/bin/gzip",
+        "size": 143264,
+        "sha256": "A0EA2451D9F1D16B0FD1EEB4969D7284301DF4004B8AABBA426B319765D5BD82"
+      },
+      {
+        "path": "usr/bin/zcat",
+        "size": 1973,
+        "sha256": "315569EED21318914BF6D7AB10130CAECE2DECB813A447B34EDE5E9B204B9A23"
+      },
+      {
+        "path": "usr/bin/zcmp",
+        "size": 1678,
+        "sha256": "2A433FE9999C3159B9619D8A1BD086DDB6C6F0C5E45112E64570E7BCA8E3FF25"
+      },
+      {
+        "path": "usr/bin/zdiff",
+        "size": 6449,
+        "sha256": "4F7913EBEC6DF400F64B4C9E9CBEA309A3382FE00BBA74E048483FEC2A146592"
+      },
+      {
+        "path": "usr/bin/zegrep",
+        "size": 29,
+        "sha256": "67EE7FADEC7EA53B4C1F8CFC3C81427B29C0B1381E80B55642617620C84D0BCC"
+      },
+      {
+        "path": "usr/bin/zfgrep",
+        "size": 29,
+        "sha256": "87AB5F4C7CB344E409D614D1A69CC156B3B1053D6AE0B59D8E2C2131F3E63E5A"
+      },
+      {
+        "path": "usr/bin/zforce",
+        "size": 2076,
+        "sha256": "828B4C63A1388527CAD5EE38B5B1143953DE6EB30116FDA5E3BC80FDD675814E"
+      },
+      {
+        "path": "usr/bin/zgrep",
+        "size": 8219,
+        "sha256": "53C9C39031AB6EC0FD162724308C4AD3E9F66734D9643915E4D8C57108A039D5"
+      },
+      {
+        "path": "usr/bin/zless",
+        "size": 2434,
+        "sha256": "C5743E1EA6794112058FA98A3D97C51E787184D2E5D79E838975202D37E1EB71"
+      },
+      {
+        "path": "usr/bin/zmore",
+        "size": 1837,
+        "sha256": "97199C0B1B05141E7F66E344DC62874A74605D1748C5D2E4897F4F0C65345416"
+      },
+      {
+        "path": "usr/bin/znew",
+        "size": 4572,
+        "sha256": "A7A182FF04BD9E186A397EE16DA1512D04B62DE1749788BE1572D17D91507413"
+      },
+      {
+        "path": "usr/share/doc/gzip/AUTHORS",
+        "size": 98,
+        "sha256": "58E1A9F3214339E95CEE6CFEA7D4D80F00CBC18D85A94161E25ADC4483282D10"
+      },
+      {
+        "path": "usr/share/doc/gzip/COPYING",
+        "size": 35149,
+        "sha256": "3972DC9744F6499F0F9B2DBF76696F2AE7AD8AF9B23DDE66D6AF86C9DFB36986"
+      },
+      {
+        "path": "usr/share/doc/gzip/NEWS.zst",
+        "size": 9332,
+        "sha256": "797089492C9DB80EAB5EB136F5F9846F48EE9A9291FAC3205A21E4923C8A248E"
+      },
+      {
+        "path": "usr/share/doc/gzip/README.zst",
+        "size": 2749,
+        "sha256": "C7DFDED9417A38B1AB69B16C1453A23A008FE031D55D995A66866BC09A314FB1"
+      },
+      {
+        "path": "usr/share/doc/gzip/THANKS.zst",
+        "size": 6902,
+        "sha256": "67F9CD20875C775721FD120F0CA93C098EEDF71B5F35EBD91A398A57C91CE507"
+      },
+      {
+        "path": "usr/share/doc/gzip/TODO.zst",
+        "size": 1736,
+        "sha256": "788BAB4EDB9C5D248437A603740C154C87C84533D59076DC09C1D57387AF9643"
+      },
+      {
+        "path": "usr/share/man/man1/gunzip.1.zst",
+        "size": 29,
+        "sha256": "62410735A6A516701AA282E146AA7844456B8AAAF9B2216240A0F2590D13C89A"
+      },
+      {
+        "path": "usr/share/man/man1/gzexe.1.zst",
+        "size": 768,
+        "sha256": "2F604781E384DD4DF9A00070A2B33F1FBE0B741913E6F402F6AF0EAA789E3063"
+      },
+      {
+        "path": "usr/share/man/man1/gzip.1.zst",
+        "size": 6133,
+        "sha256": "A6622C791E917B025F82357838108EA1CE5644C0DD05CC43E947E6F04E1E565C"
+      },
+      {
+        "path": "usr/share/man/man1/zcat.1.zst",
+        "size": 29,
+        "sha256": "62410735A6A516701AA282E146AA7844456B8AAAF9B2216240A0F2590D13C89A"
+      },
+      {
+        "path": "usr/share/man/man1/zcmp.1.zst",
+        "size": 30,
+        "sha256": "CFB3EE6318518CA6718CD3F8C05930FB636DEAB32DF85607432220B35B167F79"
+      },
+      {
+        "path": "usr/share/man/man1/zdiff.1.zst",
+        "size": 467,
+        "sha256": "417677B18C4F34036022FAA166FCA4DA157C3663AB90A55777442FD7E5BD8D77"
+      },
+      {
+        "path": "usr/share/man/man1/zforce.1.zst",
+        "size": 392,
+        "sha256": "299AE5EE0543233E915DD318CDFB98E3603E1FFF675AF4C72A7B14563D11D369"
+      },
+      {
+        "path": "usr/share/man/man1/zgrep.1.zst",
+        "size": 619,
+        "sha256": "AAA31F67EA1DFF389634D7F32BAE1506389D1E2FCF30AE86A35B4A164C89FA22"
+      },
+      {
+        "path": "usr/share/man/man1/zless.1.zst",
+        "size": 1012,
+        "sha256": "EE38D9D69A21835941AA9CFDFF07F5DAC9F332D4136B279130F263790498A658"
+      },
+      {
+        "path": "usr/share/man/man1/zmore.1.zst",
+        "size": 1652,
+        "sha256": "24D7FFF0B54A71562F7ACBDD3EA5928EE7CAF101E1B36DB4B1C0F97F48CAC9A0"
+      },
+      {
+        "path": "usr/share/man/man1/znew.1.zst",
+        "size": 591,
+        "sha256": "D951895DB73CBFA9322AFB22C8DD2627BC6172A83604B7739E3A92C3907611B4"
+      }
+    ],
+    "plists": []
+  },
+  {
+    "directory": "hkmodule.substitute_1.0.11+rootful",
+    "control": {
+      "Package": "me.jjolano.hkmodule.substitute",
+      "Name": "HookKit Module (Substitute)",
+      "Pre-Depends": "me.jjolano.fmwk.hookkit",
+      "Depends": "com.ex.substitute | com.ex.libsubstitute | science.xnu.substitute, mobilesubstrate",
+      "Provides": "me.jjolano.hkmodule.substrate",
+      "Description": "This module provides the Substitute API for HookKit Framework.\\n Mod by Cường Trần (Kids)",
+      "Maintainer": "jjolano",
+      "Author": "jjolano",
+      "Section": "HookKit (Modules)",
+      "Architecture": "iphoneos-arm",
+      "Version": "1.0.11+rootful",
+      "Installed-Size": "88"
+    },
+    "files": [
+      {
+        "path": "Library/Modulous/HookKit/HookKitSubstituteModule.bundle/HookKitSubstituteModule",
+        "size": 84816,
+        "sha256": "38319391A6144DAEA6987F87537FFF47D764243876939695860AEF748AC8407E"
+      },
+      {
+        "path": "Library/Modulous/HookKit/HookKitSubstituteModule.bundle/Info.plist",
+        "size": 480,
+        "sha256": "F83BF8F9654E1AE6CAE25CC40D684E6EB861B08983C509A1B2DADAAA9CCD9C18"
+      }
+    ],
+    "plists": [
+      {
+        "path": "Library/Modulous/HookKit/HookKitSubstituteModule.bundle/Info.plist",
+        "value": {
+          "CFBundleShortVersionString": "1.0",
+          "CFBundleIdentifier": "me.jjolano.hkmodule.substitute",
+          "ModuleInfo": {
+            "Version": "1.0",
+            "Description": "Substitute",
+            "Priority": 2,
+            "Identifier": "substitute",
+            "Author": "jjolano"
+          },
+          "CFBundleName": "HookKitSubstituteModule",
+          "CFBundleInfoDictionaryVersion": "6.0",
+          "CFBundleDevelopmentRegion": "English",
+          "CFBundleExecutable": "HookKitSubstituteModule",
+          "CFBundlePackageType": "BNDL",
+          "CFBundleVersion": "1"
+        }
+      }
+    ]
+  },
+  {
+    "directory": "libc-ares2_1.28.1_iphoneos-arm",
+    "control": {
+      "Package": "libc-ares2",
+      "Version": "1.28.1",
+      "Architecture": "iphoneos-arm",
+      "Maintainer": "Nick Chan <towinchenmi@gmail.com>",
+      "Installed-Size": "188",
+      "Depends": "libiosexec1 (>= 1.3.1)",
+      "Section": "Development",
+      "Priority": "optional",
+      "Homepage": "https://c-ares.haxx.se/",
+      "Description": "Shared libraries for the c-ares asynchronous name resolver library.\n.\n(Repackaged on Mon, 31 Mar 2025 08:12:10 +0900 by dpkg-repack.)"
+    },
+    "files": [
+      {
+        "path": "usr/lib/libcares.2.dylib",
+        "size": 177600,
+        "sha256": "1083DCD1676CDB89F079C3B95E1F1413AAB4DB818853F8759CA247A1568B11A8"
+      },
+      {
+        "path": "usr/share/doc/libc-ares2/AUTHORS",
+        "size": 1258,
+        "sha256": "10274D04E1AA59B340E84DBEF26550BFC9827FC70908F78BFA755E1A8729939B"
+      },
+      {
+        "path": "usr/share/doc/libc-ares2/NEWS.zst",
+        "size": 515,
+        "sha256": "0149D5607162616BCC4F8350B9FE169F4776D579A9BC79A1403485FE6C1BB101"
+      },
+      {
+        "path": "usr/share/doc/libc-ares2/TODO.zst",
+        "size": 71,
+        "sha256": "954E32B3ED47A8068157328658943C99EE691E7C0825180C88227354B6C5735C"
+      }
+    ],
+    "plists": []
+  },
+  {
+    "directory": "libcurl4_8.7.1_iphoneos-arm",
+    "control": {
+      "Package": "libcurl4",
+      "Version": "8.7.1",
+      "Architecture": "iphoneos-arm",
+      "Maintainer": "Nick Chan <towinchenmi@gmail.com>",
+      "Installed-Size": "616",
+      "Depends": "libiosexec1 (>= 1.3.1), libcurl4 (= 8.7.1), libc-ares2, libnghttp2-14, libidn2-0, librtmp1, libgmp10, libgnutls30, libhogweed6, libnettle8, libssh2-1, libssl3, libzstd1, libbrotli1",
+      "Conflicts": "curl (<< 8.7.1)",
+      "Replaces": "curl (<< 8.7.1)",
+      "Section": "Libraries",
+      "Priority": "standard",
+      "Homepage": "http://curl.haxx.se/",
+      "Description": "easy-to-use client-side URL transfer library (OpenSSL flavour)\nlibcurl is an easy-to-use client-side URL transfer library, supporting DICT, FILE, FTP, FTPS, GOPHER, HTTP, HTTPS, IMAP, IMAPS, LDAP, LDAPS, POP3, POP3S, RTMP, RTSP, SCP, SFTP, SMTP, SMTPS, TELNET and TFTP.\n.\nlibcurl supports SSL certificates, HTTP POST, HTTP PUT, FTP uploading, HTTP form based upload, proxies, cookies, user+password authentication (Basic, Digest, NTLM, Negotiate, Kerberos), file transfer resume, http proxy tunneling and more!\n.\nlibcurl is free, thread-safe, IPv6 compatible, feature rich, well supported, fast, thoroughly documented and is already used by many known, big and successful companies and numerous applications.\n.\nSSL support is provided by OpenSSL\n.\n(Repackaged on Mon, 31 Mar 2025 08:12:44 +0900 by dpkg-repack.)"
+    },
+    "files": [
+      {
+        "path": "usr/lib/libcurl.4.dylib",
+        "size": 618528,
+        "sha256": "FB07B8A5D187C55B30A81E0E5C4D28D7B76DAF18D2118F483798EC2729DE5BD2"
+      },
+      {
+        "path": "usr/share/doc/libcurl4/COPYING",
+        "size": 1088,
+        "sha256": "ADB1FC06547FD136244179809F7B7C2D2AE6C4534F160AA513AF9B6A12866A32"
+      },
+      {
+        "path": "usr/share/doc/libcurl4/README.zst",
+        "size": 853,
+        "sha256": "5F18E61CE8D5840CF02FEE80ABF18D238E0446C76149ED7C00A9DA524B0946B9"
+      }
+    ],
+    "plists": []
+  },
+  {
+    "directory": "libkrw0_1.1.1-1_iphoneos-arm",
+    "control": {
+      "Package": "libkrw0",
+      "Version": "1.1.1-1",
+      "Architecture": "iphoneos-arm",
+      "Maintainer": "Nick Chan <towinchenmi@gmail.com>",
+      "Installed-Size": "56",
+      "Depends": "libiosexec1 (>= 1.3.1), libkrw0-plugin",
+      "Provides": "libkrw (= 1.1.1-1)",
+      "Section": "Libraries",
+      "Priority": "standard",
+      "Homepage": "https://github.com/Siguza/libkrw",
+      "Description": "A kernel R/W API for jailbreaks (Shared Library)\n.\n(Repackaged on Mon, 31 Mar 2025 08:14:19 +0900 by dpkg-repack.)"
+    },
+    "files": [
+      {
+        "path": "usr/lib/libkrw.0.dylib",
+        "size": 51072,
+        "sha256": "FBE7CC56F747D27D950CD2ED648313CCCC457B2B9BD893E9DFBE5C7040A023B4"
+      },
+      {
+        "path": "usr/share/doc/libkrw0/LICENSE",
+        "size": 1073,
+        "sha256": "0BD197E658FF1D34ECCE8CAAC7B9EA457305955A93B69C24261B8F58E338D000"
+      }
+    ],
+    "plists": []
+  },
+  {
+    "directory": "libnghttp2-14_1.61.0_iphoneos-arm",
+    "control": {
+      "Package": "libnghttp2-14",
+      "Version": "1.61.0",
+      "Architecture": "iphoneos-arm",
+      "Maintainer": "Nick Chan <towinchenmi@gmail.com>",
+      "Installed-Size": "196",
+      "Depends": "libiosexec1 (>= 1.3.1)",
+      "Section": "Libraries",
+      "Priority": "standard",
+      "Homepage": "https://nghttp2.org/",
+      "Description": "library implementing HTTP/2 protocol (shared library)\nThis is an implementation of the Hypertext Transfer Protocol version\n2 in C. The framing layer of HTTP/2 is implemented as a reusable C\nlibrary.\n.\nThis package installs a shared library.\n.\n(Repackaged on Mon, 31 Mar 2025 08:13:06 +0900 by dpkg-repack.)"
+    },
+    "files": [
+      {
+        "path": "usr/lib/libnghttp2.14.dylib",
+        "size": 180496,
+        "sha256": "F96C13323CF1280F9071049E91B561EB6573276121EE2B97569CDF072072C529"
+      },
+      {
+        "path": "usr/share/doc/libnghttp2-14/AUTHORS",
+        "size": 2596,
+        "sha256": "2E1207527C12AB4DB811A15C30AB074232394457144D17F7690BD11658C65ECC"
+      },
+      {
+        "path": "usr/share/doc/libnghttp2-14/COPYING",
+        "size": 1156,
+        "sha256": "6B94F3ABC1AABD0C72A7C7D92A77F79DDA7C8A0CB3DF839A97890B4116A2DE2A"
+      },
+      {
+        "path": "usr/share/doc/libnghttp2-14/NEWS.zst",
+        "size": 13,
+        "sha256": "F96DEFF1816083FDFF8BC3E46C3FE6CA46A6BB49F4D5A00627616C13237A512C"
+      },
+      {
+        "path": "usr/share/doc/libnghttp2-14/README.zst",
+        "size": 28,
+        "sha256": "950642A5AFE359CB8CC74E238141A03F319124D03EBD239475863E1BADE9ADE8"
+      }
+    ],
+    "plists": []
+  },
+  {
+    "directory": "libpopt0_1.18_iphoneos-arm",
+    "control": {
+      "Package": "libpopt0",
+      "Maintainer": "Procursus Team <support@procurs.us>",
+      "Architecture": "iphoneos-arm",
+      "Version": "1.18",
+      "Section": "Libraries",
+      "Description": "lib for parsing cmdline parameters\nPopt was heavily influenced by the getopt() and getopt_long() functions,\nbut it allows more powerful argument expansion. It can parse arbitrary\nargv[] style arrays and automatically set variables based on command\nline arguments. It also allows command line arguments to be aliased via\nconfiguration files and includes utility functions for parsing arbitrary\nstrings into argv[] arrays using shell-like rules.\n.\nThis package contains the runtime library.",
+      "Installed-Size": "228"
+    },
+    "files": [
+      {
+        "path": "usr/lib/libpopt.0.dylib",
+        "size": 93024,
+        "sha256": "F158B514A7BBC7153E057C316D7DB73D4841873246A3AC6224189A2AAA2B91BC"
+      },
+      {
+        "path": "usr/share/doc/libpopt0/COPYING",
+        "size": 1277,
+        "sha256": "518D4F2A05064CB9A8EC0EA02E86408AF4FEED6916F78EF42171465DB8B383C5"
+      },
+      {
+        "path": "usr/share/doc/libpopt0/README.zst",
+        "size": 513,
+        "sha256": "0C67B42786ED0F9A60ACBF5B2FE0E9A00CCF1CA8B144B79BA755D4375E4FD368"
+      },
+      {
+        "path": "usr/share/locale/cs/LC_MESSAGES/popt.mo",
+        "size": 2160,
+        "sha256": "92CF6A762876B290F208445BAA5DB5933BD1AB2CA194F9834F82F5190A5511DB"
+      },
+      {
+        "path": "usr/share/locale/da/LC_MESSAGES/popt.mo",
+        "size": 2119,
+        "sha256": "FAC54FAD6522EC132763D16D35E4DB3627882BD4BE4EC2C919935D92C0C4BF08"
+      },
+      {
+        "path": "usr/share/locale/de/LC_MESSAGES/popt.mo",
+        "size": 2176,
+        "sha256": "0BF6F45762E6EC7404935A106587777D9820D8ECBEB5322EC1C6FE2AF47FD31A"
+      },
+      {
+        "path": "usr/share/locale/eo/LC_MESSAGES/popt.mo",
+        "size": 2151,
+        "sha256": "EE38F245BD37B74A5ABAFD5C4393ACE796D7C0FC7C138C9FD38F368304C57D90"
+      },
+      {
+        "path": "usr/share/locale/es/LC_MESSAGES/popt.mo",
+        "size": 1513,
+        "sha256": "65B7E57A560F534763E4A6FB302B59E230201AB21D345D1C5A0686BA848D2BBC"
+      },
+      {
+        "path": "usr/share/locale/fi/LC_MESSAGES/popt.mo",
+        "size": 2402,
+        "sha256": "F6862430FED71AFA89C7CEEE7405DED11C364F33A57041788F489B3F2428AE88"
+      },
+      {
+        "path": "usr/share/locale/fr/LC_MESSAGES/popt.mo",
+        "size": 1844,
+        "sha256": "6577AF2BCA13CA09680871C1D735DFC3931767293DCD42F2027A704E09883A31"
+      },
+      {
+        "path": "usr/share/locale/ga/LC_MESSAGES/popt.mo",
+        "size": 2243,
+        "sha256": "093B873F714D6710B864A9D4062205113B8E3B08CF928C072448000239AB72A1"
+      },
+      {
+        "path": "usr/share/locale/gl/LC_MESSAGES/popt.mo",
+        "size": 1556,
+        "sha256": "28B7006855A89BEC2291911A76EE83D70BC006484B91FFFB1FC9D40C31119E05"
+      },
+      {
+        "path": "usr/share/locale/hu/LC_MESSAGES/popt.mo",
+        "size": 2116,
+        "sha256": "CEB4C7DF2BD2E1280ED06A03E40682304C2C24551A49C35ECE5F6E3883BCAB34"
+      },
+      {
+        "path": "usr/share/locale/id/LC_MESSAGES/popt.mo",
+        "size": 2154,
+        "sha256": "79B0E8D609B240DE96A22AFEF768F2016EB44877357C6AE3782321CFC3BBBB80"
+      },
+      {
+        "path": "usr/share/locale/is/LC_MESSAGES/popt.mo",
+        "size": 1750,
+        "sha256": "DE5B3E74C704F146C1E7FA7AB2117519F15958E74145DE7A5C7426397B67CEAA"
+      },
+      {
+        "path": "usr/share/locale/it/LC_MESSAGES/popt.mo",
+        "size": 2276,
+        "sha256": "389A94C0D30ACC30757D4858B53279DA97381325EBA2DBA672A347068AA6F70C"
+      },
+      {
+        "path": "usr/share/locale/ja/LC_MESSAGES/popt.mo",
+        "size": 2086,
+        "sha256": "D69DC309CFED038A8BBB132A3B616561E90DBDC9FAE84CDE408DC1F6FC0EB184"
+      },
+      {
+        "path": "usr/share/locale/ko/LC_MESSAGES/popt.mo",
+        "size": 2021,
+        "sha256": "3D6BD8027B4FAAE7CEC51D476AE6B3D01E0B3E75EBD6F092C395720823C892AD"
+      },
+      {
+        "path": "usr/share/locale/lv/LC_MESSAGES/popt.mo",
+        "size": 2347,
+        "sha256": "E1847F6D28F6137B90AF88A98F9D7AB455563AAC317FD3EA7C2BDE331B7D6DD5"
+      },
+      {
+        "path": "usr/share/locale/nb/LC_MESSAGES/popt.mo",
+        "size": 1718,
+        "sha256": "DFA3574E7EF2B0B750D626D983C5544F473EC93BE287273615BAF8B5A8864270"
+      },
+      {
+        "path": "usr/share/locale/nl/LC_MESSAGES/popt.mo",
+        "size": 2180,
+        "sha256": "A22E3955E04C3D48012384B0ED1144E7C83F4832ACAAB1FD4BDAE0BFC87404EF"
+      },
+      {
+        "path": "usr/share/locale/pl/LC_MESSAGES/popt.mo",
+        "size": 2122,
+        "sha256": "A6547E1C4D5C30CB8B8F5F4DB1605E320499F494A3DF5870F6E889C28007F510"
+      },
+      {
+        "path": "usr/share/locale/pt/LC_MESSAGES/popt.mo",
+        "size": 1809,
+        "sha256": "F35DCEB1D50D3E4D5E626864EAA8003961C8D91A2267A92897584B5E37FB0CCA"
+      },
+      {
+        "path": "usr/share/locale/ro/LC_MESSAGES/popt.mo",
+        "size": 1053,
+        "sha256": "40D04219F3365236F54BDBF0AF526277E57891341DF3ECAE8DC25804E97D2D8E"
+      },
+      {
+        "path": "usr/share/locale/ru/LC_MESSAGES/popt.mo",
+        "size": 2829,
+        "sha256": "FF59A4FD10FAE404CA6ED82F20FB0EFA309465FD6707B8764973FB1EB6438D0E"
+      },
+      {
+        "path": "usr/share/locale/sk/LC_MESSAGES/popt.mo",
+        "size": 533,
+        "sha256": "75FABE583631FCD61B393FBCEE9D1C2F3E85F37E57C5505A4ECDEEA23B18FBE4"
+      },
+      {
+        "path": "usr/share/locale/sl/LC_MESSAGES/popt.mo",
+        "size": 533,
+        "sha256": "7B496B689806DFB637A641152EAA13F56731FC736EBA66D00C74B3712B8BAA2A"
+      },
+      {
+        "path": "usr/share/locale/sv/LC_MESSAGES/popt.mo",
+        "size": 2137,
+        "sha256": "528E4A4DE26F3E8C464C0A88D36250B0BDB5A13A35971A303893ED2F1F6C0821"
+      },
+      {
+        "path": "usr/share/locale/th/LC_MESSAGES/popt.mo",
+        "size": 3138,
+        "sha256": "30597004A2A12D69A749F6597429A8B6926199D5D150483E19DBD52B21B7CA33"
+      },
+      {
+        "path": "usr/share/locale/tr/LC_MESSAGES/popt.mo",
+        "size": 1608,
+        "sha256": "E811D6612F493002783967009A98810908475924B06692A591352588ED74F2B0"
+      },
+      {
+        "path": "usr/share/locale/uk/LC_MESSAGES/popt.mo",
+        "size": 576,
+        "sha256": "DE5E0EEC89A09856423B40449E2A3B5E3A55FAE05968CAFBB9CFAEC0F0D25957"
+      },
+      {
+        "path": "usr/share/locale/vi/LC_MESSAGES/popt.mo",
+        "size": 2483,
+        "sha256": "FA9D654DBE9C21B6C7AB3C265B40A3D147EC9F7D36888E117D76CEE889F6A072"
+      },
+      {
+        "path": "usr/share/locale/wa/LC_MESSAGES/popt.mo",
+        "size": 532,
+        "sha256": "56D012B521F925998D200D29E365C78779450CDB288428693D7B1D3EB06FDBDB"
+      },
+      {
+        "path": "usr/share/locale/zh_CN/LC_MESSAGES/popt.mo",
+        "size": 2024,
+        "sha256": "38F6840467DC71CB2928DDD8BE27B64438759DA7DD8F59D18E2A915FF6BB4D83"
+      },
+      {
+        "path": "usr/share/locale/zh_TW/LC_MESSAGES/popt.mo",
+        "size": 1679,
+        "sha256": "0883612F5808828C58B376D4B58549AFEC3A39E3FC1EAD33450F5F5D036EF773"
+      }
+    ],
+    "plists": []
+  },
+  {
+    "directory": "librtmp1_2.4+20151223.gitfa8646d.1-1_iphoneos-arm",
+    "control": {
+      "Package": "librtmp1",
+      "Version": "2.4+20151223.gitfa8646d.1-1",
+      "Architecture": "iphoneos-arm",
+      "Maintainer": "Nick Chan <towinchenmi@gmail.com>",
+      "Installed-Size": "184",
+      "Depends": "libiosexec1 (>= 1.3.1), libgnutls30, libhogweed6, libnettle8, libgmp10",
+      "Section": "Libraries",
+      "Priority": "standard",
+      "Description": "toolkit for RTMP streams (shared library)\nA small dumper for media content streamed over the RTMP protocol (like BBC's\niPlayer high quality streams). Supplying an RTMP URL will result in a dumped\nflv file, which can be played/transcoded with standard tools.\n.\nThis package contains the shared libraries, header files needed by\nprograms that want to use librtmp.\n.\n(Repackaged on Mon, 31 Mar 2025 08:13:32 +0900 by dpkg-repack.)"
+    },
+    "files": [
+      {
+        "path": "usr/lib/librtmp.1.dylib",
+        "size": 161936,
+        "sha256": "71BCB7D9D900A8A783792F317E8E27E9078F760856593287B57441B837A993B3"
+      },
+      {
+        "path": "usr/share/doc/librtmp1/COPYING",
+        "size": 17987,
+        "sha256": "AB15FD526BD8DD18A9E77EBC139656BF4D33E97FC7238CD11BF60E2B9B8666C6"
+      },
+      {
+        "path": "usr/share/doc/librtmp1/README.zst",
+        "size": 3870,
+        "sha256": "E408D4B0AECE50823A9EA6B3EBFBAD07D32F218315317A5BBF1E4149D3F14E68"
+      }
+    ],
+    "plists": []
+  },
+  {
+    "directory": "libsqlite3-1_3.34.1_iphoneos-arm",
+    "control": {
+      "Package": "libsqlite3-1",
+      "Maintainer": "Hayden Seay <me@diatr.us>",
+      "Architecture": "iphoneos-arm",
+      "Version": "3.34.1",
+      "Section": "Libraries",
+      "Priority": "standard",
+      "Description": "SQLite 3 shared library",
+      "Homepage": "https://www.sqlite.org/",
+      "Tag": "purpose::library",
+      "Installed-Size": "3368"
+    },
+    "files": [
+      {
+        "path": "usr/lib/libsqlite3.1.dylib",
+        "size": 1721744,
+        "sha256": "33AF644A3B838FA0ACFA930582F32433DB40BBD29909E8C7DFF0886570A21B63"
+      }
+    ],
+    "plists": []
+  },
+  {
+    "directory": "libssh2-1_1.11.0_iphoneos-arm",
+    "control": {
+      "Package": "libssh2-1",
+      "Version": "1.11.0",
+      "Architecture": "iphoneos-arm",
+      "Maintainer": "Nick Chan <towinchenmi@gmail.com>",
+      "Installed-Size": "348",
+      "Depends": "libiosexec1 (>= 1.3.1), libssl3",
+      "Conflicts": "libssh2 (<< 1.11.0)",
+      "Replaces": "libssh2 (<< 1.11.0)",
+      "Provides": "libssh2 (= 1.11.0)",
+      "Section": "Libraries",
+      "Priority": "optional",
+      "Homepage": "https://www.libssh2.org/",
+      "Description": "SSH2 client-side library\n.\n(Repackaged on Mon, 31 Mar 2025 08:13:52 +0900 by dpkg-repack.)"
+    },
+    "files": [
+      {
+        "path": "usr/lib/libssh2.1.dylib",
+        "size": 251184,
+        "sha256": "43B64754DC191248BCF99065780D377A30BF7A33F562B1E59D24FC398535BB2C"
+      },
+      {
+        "path": "usr/share/doc/libssh2-1/COPYING",
+        "size": 1959,
+        "sha256": "FDA5E2522C58BA1F31C9F2044747616457466F4AEBEC16ADE4AF86E3A16A8E02"
+      },
+      {
+        "path": "usr/share/doc/libssh2-1/NEWS.zst",
+        "size": 91110,
+        "sha256": "9226CA9548A90AF54494E19C964581D81F149C600D3F8470D10F549E971B75CF"
+      },
+      {
+        "path": "usr/share/doc/libssh2-1/README.zst",
+        "size": 287,
+        "sha256": "077E0DA1458CF656A70E9F8B6D8DE58FA119395930AC84A5C7852F8A04F44E27"
+      }
+    ],
+    "plists": []
+  },
+  {
+    "directory": "org.coolstar.libhooker-shim_0.0.1.1",
+    "control": {
+      "Package": "org.coolstar.libhooker",
+      "Name": "libhooker-shim",
+      "Version": "0.0.1.1",
+      "Section": "Development",
+      "Architecture": "iphoneos-arm",
+      "Author": "CoolStar <coolstarorganization@gmail.com>",
+      "Maintainer": "CoolStar <coolstarorganization@gmail.com>",
+      "Description": "shim for those who can't use the real libhooker (e.g. iOS 10 or arm32)"
+    },
+    "files": [
+      {
+        "path": ".symlinks.tsv",
+        "size": 138,
+        "sha256": "9D6DE75BDF3262066BCBB288AE92F38C282CF200B80F3C11D17C5FCA55740E59"
+      },
+      {
+        "path": "usr/lib/libblackjack-shim.dylib",
+        "size": 214352,
+        "sha256": "F247E8FD94A83A87F9E10B70827CA73AD52C5564F1D23014B26BD3CA3C11377A"
+      },
+      {
+        "path": "usr/lib/libhooker-shim.dylib",
+        "size": 214656,
+        "sha256": "0D771BC61A4B0990323C6DF2E17885E42752B11FF171E4D4827BB0201DD14BFC"
+      }
+    ],
+    "plists": []
+  },
+  {
+    "directory": "preferenceloader_2.2.8_iphoneos-arm",
+    "control": {
+      "Package": "preferenceloader",
+      "Version": "2.2.8",
+      "Architecture": "iphoneos-arm",
+      "Maintainer": "Dhinak G <dhinak@dhinak.net>",
+      "Installed-Size": "428",
+      "Depends": "mobilesubstrate",
+      "Section": "System",
+      "Description": "load preferences in style\n.\n(Repackaged on Fri, 21 Mar 2025 00:17:44 +0900 by dpkg-repack.)"
+    },
+    "files": [
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/PreferenceLoader.dylib",
+        "size": 167184,
+        "sha256": "E700D828B90B761D9F906413FD42BBA8FCC79890E9CFFDCEC008D94456E9EB08"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/PreferenceLoader.plist",
+        "size": 93,
+        "sha256": "0C4ADFDB2C5B035F7577103263AF7FECDB389887CA92F4B56D76D271352ADDE9"
+      },
+      {
+        "path": "usr/include/libprefs/prefs.h",
+        "size": 579,
+        "sha256": "A1F4DB6C78152AFF95F33F5124529379E54BCE6F98F46032556C8B37204A20C0"
+      },
+      {
+        "path": "usr/lib/libprefs.dylib",
+        "size": 256416,
+        "sha256": "DA1946559396334165C83E33177A610CDF2D414FA2C164EF0247F99356EC6B4F"
+      },
+      {
+        "path": "usr/share/preferenceloader/LICENSE.zst",
+        "size": 2559,
+        "sha256": "1D95990658D8ACFF23ECE7A5A3D4EFD12B619DA2BA1812323A20DB08F449A6C3"
+      }
+    ],
+    "plists": [
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/PreferenceLoader.plist",
+        "value": {
+          "Filter": {
+            "Bundles": [
+              "com.apple.Preferences"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "directory": "Private_KidsAutov3_24.12.22~1-1+rootful_FakeInfoOptimized",
+    "control": {
+      "Package": "com.kidsautopro.kidsauto",
+      "Name": "KidsAuto v3",
+      "Description": "KidsAuto Pro iOS, Support from version 12.x - 15.8.x",
+      "Author": "KidsAuto - Cường Trần",
+      "Maintainer": "Dev by Cường Trần",
+      "Section": "Tweaks",
+      "Tag": "role::hacker",
+      "Architecture": "iphoneos-arm",
+      "Version": "24.12.22~1-1+rootful",
+      "Installed-Size": "8076"
+    },
+    "files": [
+      {
+        "path": "Library/LaunchDaemons/com.kids.libspringboard.plist",
+        "size": 2205,
+        "sha256": "3CC5C77958A3F960CEBD77BBE01C6EEDDEF96231E0F7AF5D621AB9FC13C29ABD"
+      },
+      {
+        "path": "Library/LaunchDaemons/com.kidsautopro.kidsdaemon.plist",
+        "size": 16330,
+        "sha256": "94E4FDCCBDD878A390484CA7FD2B79B63ABC026B5F7ED0921C021CDA79B117EF"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/device_info.dylib",
+        "size": 802480,
+        "sha256": "47C0104CC8C2EFF366EB88DF59411CEC739A4EB11D92873608AAEA393CCAC81E"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/device_info.plist",
+        "size": 123,
+        "sha256": "5F7762F2D53EF978813B16351455B642B19E51289081513489E606D087C3E46A"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/JBBypass.dylib",
+        "size": 328624,
+        "sha256": "758F90198DCEE453F252AFF157C7AA3200C4903C0F99618C2FF65117F7D01C61"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/JBBypass.plist",
+        "size": 124,
+        "sha256": "3395A14741FF374D94D4A01D840CC8A7BF626065CFC24AA7C0263B1A51BA292A"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/kids_mobileGestalt.dylib",
+        "size": 4231312,
+        "sha256": "DE97E0005A1FE951F4EBF7BF073E29BE2FAE14141F79FEF38CFE501D2A108785"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/kids_mobileGestalt.plist",
+        "size": 565,
+        "sha256": "58C7D7A9CDE51EBCA4BE0D38B3279D6F9E602314EDE1945458B50EB41957E373"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/MouseSupport.dylib",
+        "size": 100224,
+        "sha256": "9BD4742F9A1905EEF11ECA4C09694C2D13B369B95A77EA5B5C22F91DDA96032B"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/MouseSupport.plist",
+        "size": 93,
+        "sha256": "44D98B88B0167ED6E0246B10D60542A2F55140E392B4EACDD45073C769B73798"
+      },
+      {
+        "path": "Library/PreferenceLoader/Preferences/Mouse.plist",
+        "size": 6680,
+        "sha256": "5B20E98F2DD26E438B9F13617755CAAAB64E6FDF789264284987A4AE1231EBA0"
+      },
+      {
+        "path": "Library/PreferenceLoader/Preferences/Mouse.png",
+        "size": 1951,
+        "sha256": "790C6486487381B022C6E5DB32A99609B8D073C288B76D425D88E1FBDC943D46"
+      },
+      {
+        "path": "Library/PreferenceLoader/Preferences/Mouse@2x.png",
+        "size": 5819,
+        "sha256": "4E4FE5F9731175DD90BDF4A8F460736019D0504E396B3BF33A0FA94F73354D92"
+      },
+      {
+        "path": "private/var/mobile/Library/com.apple.mobiletmp/Caches/AddressBook.sqlitedb",
+        "size": 307200,
+        "sha256": "6C915DA36F3F7CB835A7D3722F1E6A4326E28C01160D122D120A47A4414D82C8"
+      },
+      {
+        "path": "private/var/mobile/Library/com.apple.mobiletmp/Caches/AddressBookImages.sqlitedb",
+        "size": 65536,
+        "sha256": "92047A2851BBB7FB33C5808D2E5C2BD743D4A514B4CC6D13192D073C49393305"
+      },
+      {
+        "path": "System/Library/CoreServices/SpringBoard.app/MousePointer.png",
+        "size": 602,
+        "sha256": "3EF59BF9894116C9C291CB9E601AF7A2100C7CA99080912D4EEBB3E35BF16DB6"
+      },
+      {
+        "path": "System/Library/CoreServices/SpringBoard.app/MousePointer@2x.png",
+        "size": 1078,
+        "sha256": "92135178271CC3C007D5E49530045427F32F1A9E54656FABEFDCD661660A1645"
+      },
+      {
+        "path": "usr/bin/kidsdaemon",
+        "size": 2038208,
+        "sha256": "61A8A20A85909E55DEC2B150C276D327C36E6F68FF487DBC8387A0F6EF2724C2"
+      },
+      {
+        "path": "usr/lib/libextendc.dylib",
+        "size": 144144,
+        "sha256": "1D97F85AD2899C8C46ABF9C62CD7707E0E9BBDD5B2980BDE146D7735FAA4D97D"
+      },
+      {
+        "path": "usr/libexec/libspringboard",
+        "size": 96272,
+        "sha256": "3EFCEF7033D3A4154DDFED35E9723670EDA0E323A73842C3A180CB9687865619"
+      },
+      {
+        "path": "usr/local/lib/libtouch.dylib",
+        "size": 70736,
+        "sha256": "F6058B4C311CC4867F63FB9275E04F08C839E051D18062C17537811CB027B30A"
+      }
+    ],
+    "plists": [
+      {
+        "path": "Library/LaunchDaemons/com.kids.libspringboard.plist",
+        "value": {
+          "Label": "libspringboard",
+          "CFBundleIdentifier": "com.kids.libspringboard",
+          "ProgramArguments": [
+            "/usr/libexec/libspringboard"
+          ],
+          "RunAtLoad": true,
+          "KeepAlive": true,
+          "StandardErrorPath": "/dev/null"
+        }
+      },
+      {
+        "path": "Library/LaunchDaemons/com.kidsautopro.kidsdaemon.plist",
+        "value": {
+          "EnablePressuredExit": false,
+          "EnableTransactions": true,
+          "EmbeddedHomeScreen": true,
+          "Label": "kidsdaemon",
+          "CFBundleIdentifier": "com.kidsautopro.kidsdaemon",
+          "ProgramArguments": [
+            "/usr/bin/kidsdaemon"
+          ],
+          "ExecuteAllowed": true,
+          "RunAtLoad": true,
+          "KeepAlive": true,
+          "JetsamProperties": {
+            "JetsamMemoryLimit": 5000
+          },
+          "MinimalBootProfile": true,
+          "NO_StandardErrorPath": "/var/mobile/stderr.log",
+          "NO_StandardOutPath": "/var/mobile/stdout.log",
+          "UserName": "root",
+          "GroupName": "wheel",
+          "POSIXSpawnType": "Interactive",
+          "ProcessType": "Background",
+          "HighPriorityIO": true,
+          "EnvironmentVariables": {
+            "CA_ASSERT_MAIN_THREAD_TRANSACTIONS": "1",
+            "DEBUGSCOPE": "-policy-node,policy-set,policy,alloc,trust,bind,profile,trace,dbconn,OTR,serverxpc,sqlite3,error_thee_well, ringSigning",
+            "WAIT4DEBUGGER": "NO"
+          }
+        }
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/device_info.plist",
+        "value": null
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/JBBypass.plist",
+        "value": null
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/kids_mobileGestalt.plist",
+        "value": {
+          "Filter": {
+            "Bundles": [
+              "com.apple.UIKit",
+              "com.apple.AppStore",
+              "com.apple.springboard"
+            ],
+            "Mode": "Any",
+            "Executables": [
+              "itunesstored",
+              "appstored",
+              "SpringBoard"
+            ]
+          }
+        }
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/MouseSupport.plist",
+        "value": null
+      },
+      {
+        "path": "Library/PreferenceLoader/Preferences/Mouse.plist",
+        "value": {
+          "title": "Mouse",
+          "entry": {
+            "cell": "PSLinkCell",
+            "label": "Mouse",
+            "icon": "Mouse.png"
+          },
+          "items": [
+            {
+              "cell": "PSGroupCell",
+              "label": "Buttons"
+            },
+            {
+              "cell": "PSSwitchCell",
+              "label": "Swap Left — Right",
+              "default": false,
+              "key": "swapButtonsOneTwo",
+              "defaults": "jp.ashikase.mousesupport",
+              "PostNotification": "jp.ashikase.mousesupport-settings"
+            },
+            {
+              "cell": "PSGroupCell",
+              "label": "Speed"
+            },
+            {
+              "leftImage": "turtle.png",
+              "rightImage": "hare.png",
+              "cell": "PSSliderCell",
+              "default": 1.0,
+              "min": 0.1,
+              "max": 4,
+              "showValue": false,
+              "key": "mouseSpeed",
+              "defaults": "jp.ashikase.mousesupport",
+              "PostNotification": "jp.ashikase.mousesupport-settings"
+            },
+            {
+              "cell": "PSGroupCell",
+              "label": "BTC Mouse & Trackpad",
+              "footerText": "Options in this section are only available with BTC Mouse & Trackpad."
+            },
+            {
+              "cell": "PSSwitchCell",
+              "label": "Scroll direction: natural",
+              "default": true,
+              "key": "scrollNatural",
+              "defaults": "ch.ringwald.btc-mouse",
+              "PostNotification": "ch.ringwald.btc-mouse.settings"
+            },
+            {
+              "cell": "PSSwitchCell",
+              "label": "Scroll wheel as zoom",
+              "default": false,
+              "key": "scrollWheelZoom",
+              "defaults": "ch.ringwald.btc-mouse",
+              "PostNotification": "ch.ringwald.btc-mouse.settings"
+            },
+            {
+              "cell": "PSSwitchCell",
+              "label": "Disable scroll wheel",
+              "default": false,
+              "key": "disableScrollWheel",
+              "defaults": "ch.ringwald.btc-mouse",
+              "PostNotification": "ch.ringwald.btc-mouse.settings"
+            },
+            {
+              "cell": "PSSwitchCell",
+              "label": "Disable key repeat",
+              "default": false,
+              "key": "disableKeyRepeat",
+              "defaults": "ch.ringwald.btc-mouse",
+              "PostNotification": "ch.ringwald.btc-mouse.settings"
+            },
+            {
+              "bundle": "AppList",
+              "cell": "PSLinkCell",
+              "isController": "1",
+              "label": "Presentation mode",
+              "ALSettingsPath": "/var/mobile/Library/Preferences/ch.ringwald.btc-mouse.plist",
+              "ALSettingsKeyPrefix": "presentation-",
+              "ALChangeNotification": "ch.ringwald.btc-mouse.settings",
+              "ALAllowsSelection": "1",
+              "ALSectionDescriptors": [
+                {
+                  "items": [],
+                  "footer-title": "If presentation mode is enabled, pressing the left or right mouse button will generate a left or right swipe respectively. Use with Keynote, forScore, and other reading and presentation software. "
+                },
+                {
+                  "title": "System Applications",
+                  "predicate": "isSystemApplication = TRUE",
+                  "cell-class-name": "ALSwitchCell",
+                  "icon-size": "29",
+                  "suppress-hidden-apps": "1"
+                },
+                {
+                  "title": "User Applications",
+                  "predicate": "isSystemApplication = FALSE",
+                  "cell-class-name": "ALSwitchCell",
+                  "icon-size": "29",
+                  "suppress-hidden-apps": "1",
+                  "footer-title": "© 2012 Matthias Ringwald"
+                }
+              ]
+            },
+            {
+              "bundle": "AppList",
+              "cell": "PSLinkCell",
+              "isController": "1",
+              "label": "Two finger touch",
+              "ALSettingsPath": "/var/mobile/Library/Preferences/ch.ringwald.btc-mouse.plist",
+              "ALSettingsKeyPrefix": "twoFingerTouch-",
+              "ALChangeNotification": "ch.ringwald.btc-mouse.settings",
+              "ALAllowsSelection": "1",
+              "ALSectionDescriptors": [
+                {
+                  "items": [],
+                  "footer-title": "If 'Two finger touch' is enabled, pressing the right mouse button will simulate a  two finger touch at the pointer location. This can be used in remote desktop apps to trigger a right click or to scroll on the remote system."
+                },
+                {
+                  "title": "System Applications",
+                  "predicate": "isSystemApplication = TRUE",
+                  "cell-class-name": "ALSwitchCell",
+                  "icon-size": "29",
+                  "suppress-hidden-apps": "1"
+                },
+                {
+                  "title": "User Applications",
+                  "predicate": "isSystemApplication = FALSE",
+                  "cell-class-name": "ALSwitchCell",
+                  "icon-size": "29",
+                  "suppress-hidden-apps": "1",
+                  "footer-title": "© 2012 Matthias Ringwald"
+                }
+              ]
+            }
+          ]
+        }
+      }
+    ]
+  },
+  {
+    "directory": "rocketbootstrap_1.1.0_libhooker-shim",
+    "control": {
+      "Package": "com.rpetrich.rocketbootstrap",
+      "Depends": "org.coolstar.libhooker",
+      "Name": "RocketBootstrap",
+      "Architecture": "iphoneos-arm",
+      "Description": "Support library allowing tweaks to communicate with sandboxed processes",
+      "Maintainer": "CoolStar <coolstarorganization@gmail.com>",
+      "Author": "Ryan Petrich <rpetrich+rocketbootstrap@gmail.com>",
+      "Section": "Tweaks",
+      "dev": "rpetrich",
+      "Tag": "purpose::extension, role::developer",
+      "Version": "1.1.0~libhooker2"
+    },
+    "files": [
+      {
+        "path": ".symlinks.tsv",
+        "size": 100,
+        "sha256": "9B983CABC422C937DD2432A7400A2C36280ABCAF8536A2E4C0773EF6699C1667"
+      },
+      {
+        "path": "usr/include/rocketbootstrap.h",
+        "size": 2343,
+        "sha256": "8DF49C9D5F0D0CE2F46713D0C2A118EACCA4B369246BF7D1EA172F402BAF3DD8"
+      },
+      {
+        "path": "usr/include/rocketbootstrap_dynamic.h",
+        "size": 3993,
+        "sha256": "206CF65A3D7D52D90F33E5E5E967067A6C6E55A01CEF669281449A9CFE905661"
+      },
+      {
+        "path": "usr/lib/librocketbootstrap.dylib",
+        "size": 138016,
+        "sha256": "E36DA4DF23504DBD3C6B278832F09320E8303B87E363E84A44DDA943779472F8"
+      },
+      {
+        "path": "usr/lib/TweakInject/RocketBootstrap.plist",
+        "size": 125,
+        "sha256": "B139B7B9647896DB5254BF395E6570D6F37B75963AB2854E759DEBADDE5D9FCD"
+      }
+    ],
+    "plists": [
+      {
+        "path": "usr/lib/TweakInject/RocketBootstrap.plist",
+        "value": {
+          "Filter": {
+            "CoreFoundationVersion": [
+              800.0
+            ],
+            "Executables": [
+              "ReportCrash"
+            ]
+          }
+        }
+      }
+    ]
+  },
+  {
+    "directory": "rsync_3.2.4-1_iphoneos-arm",
+    "control": {
+      "Package": "rsync",
+      "Maintainer": "Procursus Team <support@procurs.us>",
+      "Architecture": "iphoneos-arm",
+      "Version": "3.2.4-1",
+      "Section": "Networking",
+      "Depends": "libssl3, libzstd1, liblz4-1, libxxhash0, libpopt0",
+      "Suggests": "openssh-client, openssh-server",
+      "Priority": "important",
+      "Homepage": "http://rsync.samba.org/",
+      "Description": "fast, versatile, remote (and local) file-copying tool\nrsync is a fast and versatile file-copying tool which can copy locally\nand to/from a remote host. It offers many options to control its behavior,\nand its remote-update protocol can minimize network traffic to make\ntransferring updates between machines fast and efficient.\n.\nIt is widely used for backups and mirroring and as an improved copy\ncommand for everyday use.\n.\nThis package provides both the rsync command line tool and optional\ndaemon functionality.",
+      "Installed-Size": "612"
+    },
+    "files": [
+      {
+        "path": "usr/bin/rrsync",
+        "size": 12617,
+        "sha256": "D288D8D6E2D71E0A32784277C4DB492EA49B5C4526090A4B0E7712934B6A4182"
+      },
+      {
+        "path": "usr/bin/rsync",
+        "size": 462896,
+        "sha256": "10FAAD68AC4C1AC07ECAFF974E2E3FB2CFAE4CE41827EA2EC7E4509CAA95D0F9"
+      },
+      {
+        "path": "usr/bin/rsync-ssl",
+        "size": 5136,
+        "sha256": "B25E002F448246D7271ADB0D9E72281E33AA822B07AFFF4C96C476D79FE1FC80"
+      },
+      {
+        "path": "usr/share/doc/rsync/COPYING",
+        "size": 35566,
+        "sha256": "85C19EA50A224C2D0067A69C083584E5717B40B76610EC1218F91385775067DD"
+      },
+      {
+        "path": "usr/share/doc/rsync/TODO.zst",
+        "size": 5666,
+        "sha256": "0283F52E55B7D4EDFA7C00F5827E3C87E46D33519479E9E85C90B5AD9A05A8A3"
+      },
+      {
+        "path": "usr/share/man/man1/rrsync.1.zst",
+        "size": 1896,
+        "sha256": "BEBC4937FB5F867D8AD88DE638A1CAF54CD747F9256EA52AED0506109D08276B"
+      },
+      {
+        "path": "usr/share/man/man1/rsync-ssl.1.zst",
+        "size": 1890,
+        "sha256": "5D78EA4D747CA14AA7FAE27C0E24F11A4504EE01ECE1F5200E6916DBFE0CC115"
+      },
+      {
+        "path": "usr/share/man/man1/rsync.1.zst",
+        "size": 59201,
+        "sha256": "A467EE033714F01E13AE9A7106D50CB4CF8DF8D538F42C8BC5AE24B691BE3B1B"
+      },
+      {
+        "path": "usr/share/man/man5/rsyncd.conf.5.zst",
+        "size": 18644,
+        "sha256": "65EE3E54A92E0BEA1715B0702771695B0C1A7410C9CEB50ADE60DEA187D73306"
+      }
+    ],
+    "plists": []
+  },
+  {
+    "directory": "sqlite3_3.34.1_iphoneos-arm",
+    "control": {
+      "Package": "sqlite3",
+      "Maintainer": "Hayden Seay <me@diatr.us>",
+      "Architecture": "iphoneos-arm",
+      "Version": "3.34.1",
+      "Depends": "libsqlite3-1 (= 3.34.1), libreadline8, libncursesw6",
+      "Section": "Data_Storage",
+      "Priority": "standard",
+      "Description": "dependency-based build environments",
+      "Homepage": "https://www.sqlite.org/",
+      "Name": "SQLite 3.x",
+      "Tag": "purpose::console, role::hacker",
+      "Installed-Size": "720"
+    },
+    "files": [
+      {
+        "path": "usr/bin/sqldiff",
+        "size": 88784,
+        "sha256": "16C47D7254181157D71710F832E04855EE4D045DC549AF8B24B3C9056321C0EF"
+      },
+      {
+        "path": "usr/bin/sqlite3",
+        "size": 276064,
+        "sha256": "F4BDCF488855FC8BEE5886EC05D94624CFB045D4AFCD1F4B49E34F39C5A947D8"
+      }
+    ],
+    "plists": []
+  },
+  {
+    "directory": "unzip",
+    "control": {
+      "Package": "unzip",
+      "Version": "6.0-28",
+      "Architecture": "iphoneos-arm",
+      "Maintainer": "Procursus Team <support@procurs.us>",
+      "Section": "Archiving",
+      "Priority": "important",
+      "Description": "de-compesses files in zip format",
+      "Depends": "libiosexec1 (>= 1.3.1)",
+      "Installed-Size": "620"
+    },
+    "files": [
+      {
+        "path": "usr/bin/funzip",
+        "size": 52688,
+        "sha256": "B4FC533B070EC3E4164A48BD789CB2A0A57303CBB92A6874927CBCF9F9298388"
+      },
+      {
+        "path": "usr/bin/unzip",
+        "size": 191936,
+        "sha256": "024558658C8F03F7928935A9DFB66E5C72F0072B4F21E9624655D8EE6AAAA8B4"
+      },
+      {
+        "path": "usr/bin/unzipsfx",
+        "size": 123712,
+        "sha256": "EB370F4ECF492A5CA90CEC889ABDC34F269A54F640EEB6126FC39CDCFB082EC2"
+      },
+      {
+        "path": "usr/bin/zipgrep",
+        "size": 2959,
+        "sha256": "D3DA1CEDEC94B40CE31B1A9FFDB5F7B2D2D6FF0C2BD8BD72F044913181F3928D"
+      },
+      {
+        "path": "usr/bin/zipinfo",
+        "size": 191936,
+        "sha256": "7095023352D5894D7715050E6F95BB5AC4D4DE13EE0E2BA82DB539B4FD7CADBD"
+      },
+      {
+        "path": "usr/share/doc/unzip/LICENSE",
+        "size": 3606,
+        "sha256": "7469B81D5D29AC4FD670F7C86BA0CB9FA34F137A2D4D5198437D92DDF918984B"
+      },
+      {
+        "path": "usr/share/doc/unzip/README.zst",
+        "size": 7542,
+        "sha256": "6E4BC9CA1664A7A35CB4C94FE3FBB5B16460F6B1F75772D2C03305A6CF57AF93"
+      },
+      {
+        "path": "usr/share/doc/unzip/TODO.zst",
+        "size": 3909,
+        "sha256": "B0E363C5AAFE209F50A0F90BB1E7531DCB231274550F0ABFA05B787ECA494F99"
+      },
+      {
+        "path": "usr/share/man/man1/funzip.1.zst",
+        "size": 1944,
+        "sha256": "D5E318FC576041E7A7E4A02DD04DCA1510F343546076714EB42FC5A95E3E0FD6"
+      },
+      {
+        "path": "usr/share/man/man1/unzip.1.zst",
+        "size": 17295,
+        "sha256": "D5306C310AD2D7586F4E317EE28536466F8A20C90862F63E1836FDFFCA3D8416"
+      },
+      {
+        "path": "usr/share/man/man1/unzipsfx.1.zst",
+        "size": 5350,
+        "sha256": "A027985E80ED9F1D1FF4922656060BD247F432DE88C846989C2B1F722AF07ED8"
+      },
+      {
+        "path": "usr/share/man/man1/zipgrep.1.zst",
+        "size": 1535,
+        "sha256": "172AF512485AAE6AD52E187B8A27246B8C18426AE98E2D1541840F0806227521"
+      },
+      {
+        "path": "usr/share/man/man1/zipinfo.1.zst",
+        "size": 8584,
+        "sha256": "E98221951C76A5128DC10B74BE298019729025F7E4760C6962B6CF39B573E4DE"
+      }
+    ],
+    "plists": []
+  },
+  {
+    "directory": "ws.hbang.common_1.17.1",
+    "control": {
+      "Package": "ws.hbang.common",
+      "Name": "Cephei Tweak Support",
+      "Depends": "firmware (<< 8.0) | firmware (>= 11.0) | com.rpetrich.rocketbootstrap",
+      "Architecture": "iphoneos-arm",
+      "Description": "Support library for tweaks",
+      "Maintainer": "HASHBANG Productions <support@hbang.ws>",
+      "Author": "HASHBANG Productions <support@hbang.ws>",
+      "Section": "Development",
+      "Icon": "https://cdn.chariz.cloud/icon/cephei/icon@3x.png",
+      "Depiction": "https://chariz.com/get/cephei",
+      "Support": "https://hashbang.productions/support/",
+      "Tag": "role::developer, compatible_min::ios5.0",
+      "dev": "hbang",
+      "Version": "1.17.1",
+      "Installed-Size": "1852"
+    },
+    "files": [
+      {
+        "path": ".symlinks.tsv",
+        "size": 810,
+        "sha256": "B9E9105875ECD54C53B451CEA981823971645F30960680EAF7141770F3EEF5FE"
+      },
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/CepheiSpringBoard.plist",
+        "size": 118,
+        "sha256": "4B7AABED90A1E764D774E408D412771CE3A051886528D5DAFF002947ED5F783A"
+      },
+      {
+        "path": "usr/bin/hbprefs",
+        "size": 133664,
+        "sha256": "6F22087BF9137A715F3BC0FD240E4E92BF22EDF91B1D79FDE059476B7F0587E2"
+      },
+      {
+        "path": "usr/lib/Cephei.framework/Cephei",
+        "size": 255200,
+        "sha256": "C4C8798D931C5CA0D9799C503CD64756213748123C1794D25949B04157589D8B"
+      },
+      {
+        "path": "usr/lib/Cephei.framework/Info.plist",
+        "size": 412,
+        "sha256": "70564149F317D0FFCC7FA0B1330649767CBE946CD9ECBB623EDF0E0A32773C4F"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ar.lproj/Common.strings",
+        "size": 900,
+        "sha256": "DBA400C5CA46EC2F083AA970F2771D4B16D872ECBD5B714037317970DD3D81FF"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ar.lproj/PackageCell.strings",
+        "size": 196,
+        "sha256": "19AF917E19C044EE4270D92BE1DA007C8A1C030A4BBB3B69A4CC5370DEB288B9"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ar.lproj/PackageNameHeaderCell.strings",
+        "size": 127,
+        "sha256": "FF7BBDA57561537E4EEA37F24608BFEEF254D55F35DF98B8BC377EF693719F90"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ar.lproj/Support.strings",
+        "size": 334,
+        "sha256": "E15D043833FDCF8EB39AE38F752DC4F637FC820F5231FD2711B6A3CCB8B912E1"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ca.lproj/Common.strings",
+        "size": 825,
+        "sha256": "DCED8389770503DFA86EC01FEA9393E7F589FB07B726DAAC1E6DF6FEB2D38336"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ca.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ca.lproj/PackageNameHeaderCell.strings",
+        "size": 109,
+        "sha256": "5D413F2C56C1AD3E8CEE770A37A355062EB30BC46CEED984C159F75B9B1EA352"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ca.lproj/Support.strings",
+        "size": 124,
+        "sha256": "ADF59D73C3CD914828700C46FF37B8573A56A1E13AA33BF83F1AEB689FA75D69"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/CepheiPrefs",
+        "size": 573680,
+        "sha256": "A015BCC7C870EB0E963B36619DA212EC297B16A835935E25B0B2884B51724C8D"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/cs.lproj/Common.strings",
+        "size": 842,
+        "sha256": "FB252B4D0B2B2D9BF71DEE7F9DBAB77A8FB2DC58EC5944BC0A7D83E96A4CC2FC"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/cs.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/cs.lproj/PackageNameHeaderCell.strings",
+        "size": 94,
+        "sha256": "9B8B418EAA2EFB2DBCFAB8D42EDECE584165F0EF4CE24C0FC46B6A615689A40B"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/cs.lproj/Support.strings",
+        "size": 129,
+        "sha256": "0BC9D03CF34BCF36D66F44C8963EBE926DA7458AE78A7B52EBD4F78E06ED0EE7"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/da.lproj/Common.strings",
+        "size": 705,
+        "sha256": "C4D7715E356AFE0B680ABF4724B3AC4CC6FDC55489AABEC22F834133B88690C4"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/da.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/da.lproj/PackageNameHeaderCell.strings",
+        "size": 96,
+        "sha256": "293EDF0D1EBF4E7F693432434FA1F4C7E719599F655CF46652A0D67F57ADD4F3"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/da.lproj/Support.strings",
+        "size": 129,
+        "sha256": "8CC5FBEABCB5D84DA2E0DA8FCAAAC7430D928AE3C4A2E14E9CD4103DE75DF934"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/de.lproj/Common.strings",
+        "size": 687,
+        "sha256": "EC49AD5EB86B140F9E4AF8BCB073465452814C81B60F256CE5697D6B45405DF3"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/de.lproj/PackageCell.strings",
+        "size": 177,
+        "sha256": "6ECDE100F1E8EC1544948FA4B1CF5340014517DB3E3ED0B9ADA7FEF99D0C9642"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/de.lproj/PackageNameHeaderCell.strings",
+        "size": 97,
+        "sha256": "D6C0C0FD62F6869122CCD2BD062F35A962A51F1DE870A20A76F9C23BCA3A4D41"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/de.lproj/Support.strings",
+        "size": 375,
+        "sha256": "133604104EC43DE59C4C183C5A49B2716CF9AC68BDAA9A24D138BD5518A67FB3"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/DemoAbout.plist",
+        "size": 1161,
+        "sha256": "5733BC453671BCA5CB7BCC53B9745623DA540C4AFF436CC93155013ECAA28B1E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/DemoRoot.plist",
+        "size": 2814,
+        "sha256": "77DAC3D241B89ADC47970274422FEA73FEC47B99525AB9F344C4A74C2F344F15"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/el.lproj/Common.strings",
+        "size": 1013,
+        "sha256": "C26B5A5087B25D999B2CDDB4FC678FD25FA7879DCE2D54BC53EE18FDEF86627E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/el.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/el.lproj/PackageNameHeaderCell.strings",
+        "size": 111,
+        "sha256": "6D653E034FAB01209A27295031286CC8B790AAEAD5D11C0A572E1B5F9F42EFD9"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/el.lproj/Support.strings",
+        "size": 148,
+        "sha256": "BFC45A9C894D29E35923A631DD6950AEED07D709FC4A3F12D62EDC5931AB20B8"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/en.lproj/Common.strings",
+        "size": 665,
+        "sha256": "C0F92F0AAA027E9B33625D6FD7AB81C977C8F0CDD8F4B8D82C6F6D225CEA9954"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/en.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/en.lproj/PackageNameHeaderCell.strings",
+        "size": 96,
+        "sha256": "8E32E444AF4918D7856A1484C8EC3786495DEEB5C46AC5535D603DD7C8604E77"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/en.lproj/Support.strings",
+        "size": 265,
+        "sha256": "DA3839D7936CE902F86F74A6188134AEDCBE1A3054D48E842248DA0F1861E6E8"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/en_AU.lproj/Common.strings",
+        "size": 665,
+        "sha256": "C0F92F0AAA027E9B33625D6FD7AB81C977C8F0CDD8F4B8D82C6F6D225CEA9954"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/en_AU.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/en_AU.lproj/PackageNameHeaderCell.strings",
+        "size": 96,
+        "sha256": "8E32E444AF4918D7856A1484C8EC3786495DEEB5C46AC5535D603DD7C8604E77"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/en_AU.lproj/Support.strings",
+        "size": 265,
+        "sha256": "DA3839D7936CE902F86F74A6188134AEDCBE1A3054D48E842248DA0F1861E6E8"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/en_GB.lproj/Common.strings",
+        "size": 665,
+        "sha256": "C0F92F0AAA027E9B33625D6FD7AB81C977C8F0CDD8F4B8D82C6F6D225CEA9954"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/en_GB.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/en_GB.lproj/PackageNameHeaderCell.strings",
+        "size": 96,
+        "sha256": "8E32E444AF4918D7856A1484C8EC3786495DEEB5C46AC5535D603DD7C8604E77"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/en_GB.lproj/Support.strings",
+        "size": 265,
+        "sha256": "DA3839D7936CE902F86F74A6188134AEDCBE1A3054D48E842248DA0F1861E6E8"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/entry.plist",
+        "size": 187,
+        "sha256": "1D218FF330886D2C268EFF543EF735FF821F5660287E8B2F559EB1FE92E8BBDC"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/es.lproj/Common.strings",
+        "size": 865,
+        "sha256": "A0794C52A6625546BDFBBF498AE7B157AE1723F192ACBCE4F883C18E2DC5791A"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/es.lproj/PackageCell.strings",
+        "size": 220,
+        "sha256": "8366A3F949D3E6EF69C7D3FD23D566CF4E3C7CC6A9E3B5233B13CF68D585AB04"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/es.lproj/PackageNameHeaderCell.strings",
+        "size": 107,
+        "sha256": "EF89F45DAFAB937EE032CD79B415FDCD3208F3A3B56FF6373A9F2B69A0B16CD1"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/es.lproj/Support.strings",
+        "size": 347,
+        "sha256": "17CA01753F82E92F0A9BDC4F11E4E8ED460561480899D953E08593E886EDC88F"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/es_MX.lproj/Common.strings",
+        "size": 865,
+        "sha256": "A0794C52A6625546BDFBBF498AE7B157AE1723F192ACBCE4F883C18E2DC5791A"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/es_MX.lproj/PackageCell.strings",
+        "size": 220,
+        "sha256": "8366A3F949D3E6EF69C7D3FD23D566CF4E3C7CC6A9E3B5233B13CF68D585AB04"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/es_MX.lproj/PackageNameHeaderCell.strings",
+        "size": 107,
+        "sha256": "EF89F45DAFAB937EE032CD79B415FDCD3208F3A3B56FF6373A9F2B69A0B16CD1"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/es_MX.lproj/Support.strings",
+        "size": 347,
+        "sha256": "17CA01753F82E92F0A9BDC4F11E4E8ED460561480899D953E08593E886EDC88F"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/fi.lproj/Common.strings",
+        "size": 792,
+        "sha256": "BDD15A082162295F8C0880320EA26D9EF3862BD7D007BEE22225786A52CC2E97"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/fi.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/fi.lproj/PackageNameHeaderCell.strings",
+        "size": 92,
+        "sha256": "CA15E3719026AA92AD5A1BD044B86CFC4068215386C197A8F0C8575392154731"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/fi.lproj/Support.strings",
+        "size": 118,
+        "sha256": "98B5222B6BF48207C22C7BC716FCB5834D0028D4051AA1E259A7F580F9E28F00"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/fr.lproj/Common.strings",
+        "size": 820,
+        "sha256": "314311F965397DDAA5BD66CC5630DEBCB28BD957B4A7DC670F744F5CA07B5D8C"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/fr.lproj/PackageCell.strings",
+        "size": 220,
+        "sha256": "84108BE9A9E24F72C47D318F5B9E24BBCF3368F381432B2BDED67D6B1B1AB0E5"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/fr.lproj/PackageNameHeaderCell.strings",
+        "size": 97,
+        "sha256": "304CCAF1412CBB691D80F250171D69F8EE2605A56F1F4CDF7F7C820C4BDBE636"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/fr.lproj/Support.strings",
+        "size": 318,
+        "sha256": "4435E783019D9CA710D90362E25EC99AE0D859AFCEE572B9973E601AC1B7C10C"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/fr_CA.lproj/Common.strings",
+        "size": 816,
+        "sha256": "732BF0AEED1484F4E45457CB4820930C06A87E7672CEAA8B905F677126EBAC89"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/fr_CA.lproj/PackageCell.strings",
+        "size": 220,
+        "sha256": "84108BE9A9E24F72C47D318F5B9E24BBCF3368F381432B2BDED67D6B1B1AB0E5"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/fr_CA.lproj/PackageNameHeaderCell.strings",
+        "size": 97,
+        "sha256": "304CCAF1412CBB691D80F250171D69F8EE2605A56F1F4CDF7F7C820C4BDBE636"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/fr_CA.lproj/Support.strings",
+        "size": 318,
+        "sha256": "4435E783019D9CA710D90362E25EC99AE0D859AFCEE572B9973E601AC1B7C10C"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/he.lproj/Common.strings",
+        "size": 809,
+        "sha256": "0FA327AFD008E19ECF7BBDB4881C5732E0B37DECEC725FC0F4312976B6C01A5A"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/he.lproj/PackageCell.strings",
+        "size": 174,
+        "sha256": "BD69468EA271F4ED4D8E68D98F8B96D5C09D3B97D19A2EE576E9B268D16AB600"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/he.lproj/PackageNameHeaderCell.strings",
+        "size": 113,
+        "sha256": "7609C3E0D239DCF18801C0255644D0AF228C430A0A8FA4148DB945EF4F29443C"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/he.lproj/Support.strings",
+        "size": 235,
+        "sha256": "D5A2AD5EE0F75AF8E8C41295024A3BE509806F4295FA09EF5239DF52D399E6C0"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/heart.png",
+        "size": 362,
+        "sha256": "D219863409D677114535F8AB421E0B6E9E9C664DE8D32F68FFFD0F6F517BA799"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/heart@2x.png",
+        "size": 792,
+        "sha256": "375E09476D6A8BED413CD3570FF1FB0B64A4A080D929B33CA9AF7A8256218AA4"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/heart@3x.png",
+        "size": 1262,
+        "sha256": "0B00C409D9FFD5B18FF8D106A230D3FD5F36647CFDEDF6841FB8F6F7ABB6F9D4"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/hi.lproj/Common.strings",
+        "size": 860,
+        "sha256": "3DFF5661CA44EEE792A730B09A4DC2D0DFB05656322648760091C4554A73FFA8"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/hi.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/hi.lproj/PackageNameHeaderCell.strings",
+        "size": 119,
+        "sha256": "0E22FC4911EA25B38E912B1206E814D10B398EF2F28D81B47C0607E0684D0DE0"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/hi.lproj/Support.strings",
+        "size": 130,
+        "sha256": "4C2859B6E05AD8C694CF03AF9D924D4E44627EB5C54CED4851760E8902C24A2E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/hr.lproj/Common.strings",
+        "size": 778,
+        "sha256": "413DAC5F44EFD0736CE0C8E39B5AC59CEAC9459950577C77EFC742AC7169591C"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/hr.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/hr.lproj/PackageNameHeaderCell.strings",
+        "size": 96,
+        "sha256": "A61D1FD209846F56415080736A47220888E7BA57741E376F6B3A557EB8DE5D84"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/hr.lproj/Support.strings",
+        "size": 136,
+        "sha256": "3EA482F9E1140761924BC38C53B97B96C991C41B68D2F39DDFAD3A87F437EA5E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/hu.lproj/Common.strings",
+        "size": 911,
+        "sha256": "C204B18D4C76BD18057B443D2FA30CC5734FFE59AB6B3CE4EAC92EFA7C2FE7CA"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/hu.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/hu.lproj/PackageNameHeaderCell.strings",
+        "size": 125,
+        "sha256": "39390AD20F5DB8C495275F594AD00D2AEE7C897B5D0596B39164A41DB81A868E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/hu.lproj/Support.strings",
+        "size": 144,
+        "sha256": "504E12F98BD28B5E1EF7DD485E6FC61E5EE88F281D8A82DD8D0B6D12011FB464"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/icon.png",
+        "size": 192,
+        "sha256": "4D633EA7624DAC6ADD897452B5354CC7262BF8FCC52FB173A6BBCDE17F41E41D"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/icon@2x.png",
+        "size": 295,
+        "sha256": "5B23F0F191D94B6FD0A539032EE7A9F11C23BE8ED2B790391065B59773A477BF"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/icon@3x.png",
+        "size": 362,
+        "sha256": "966B52DB440A96305DBAE463346740B7A2AF357C14DE105BB0C89F56D82158E9"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/id.lproj/Common.strings",
+        "size": 621,
+        "sha256": "F7ADFDFE0871EA4CBECB223EB17C967A1019CC41D039B3D43D5965DFE6251297"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/id.lproj/PackageCell.strings",
+        "size": 175,
+        "sha256": "7B66326D4E5B4C8A5CEBADFADA15C40164DD6077C118CD89DD8D57761A5CA4F6"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/id.lproj/PackageNameHeaderCell.strings",
+        "size": 96,
+        "sha256": "17E61F28FC86537B7CE0320AD28105849AC527C10E6D321080F3087FC240108F"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/id.lproj/Support.strings",
+        "size": 278,
+        "sha256": "827766B6EA56ED60092EC401FB7877BCE7EF8FBEAD9B954EE6E1292831082823"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/Info.plist",
+        "size": 504,
+        "sha256": "6222C78F9BBA8B355351FD3BB3C4677BF9D70A6D954F6CCFC0A2D9470B4BA262"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/it.lproj/Common.strings",
+        "size": 762,
+        "sha256": "3E7C0AAA4B560962BAD1F7A081C6FD6D23D6DAA681E3E0734C1AED032EAC531B"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/it.lproj/PackageCell.strings",
+        "size": 230,
+        "sha256": "C2F1A19D9797F1E5706CB33B247BC5C1ACBF31295188D95D9E43E9BA3CDD4D09"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/it.lproj/PackageNameHeaderCell.strings",
+        "size": 97,
+        "sha256": "EAD92CF6396E6849A585545E3F321DC46A28D7CD457B19D0C9D0317BD47004A9"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/it.lproj/Support.strings",
+        "size": 314,
+        "sha256": "735A5041980C65E6BD8E55C66FF14A9AE70A1A76BA67746B79766F50A82CEE51"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ja.lproj/Common.strings",
+        "size": 602,
+        "sha256": "7BDF5F3D9CF48255D8871F06E8B84F89A78D5FED353AAD36DAB6902E83784F2D"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ja.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ja.lproj/PackageNameHeaderCell.strings",
+        "size": 111,
+        "sha256": "2BEBD977465159EE6A9C6DFF777DDB701D63E924B985D4EA73FD1FBE395F3053"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ja.lproj/Support.strings",
+        "size": 122,
+        "sha256": "0EDFCD04A487AE0E60CAB5D879CDA350E3448610E8743BD88BEBA20980E4B2D1"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ko.lproj/Common.strings",
+        "size": 608,
+        "sha256": "4839694C75D2DE591971D79D7E7EA1604324235C0EE0E48A53C69A1EB01C1D73"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ko.lproj/PackageCell.strings",
+        "size": 168,
+        "sha256": "CB7D65B1B481D6E141C4E475D76A3EB88A9204CE91E9B111283C87260AE87600"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ko.lproj/PackageNameHeaderCell.strings",
+        "size": 103,
+        "sha256": "1A7F1FE184C2B8E8D12D78B5D4B22720CE3A8A33AE57DB940E53B60CF5DC3726"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ko.lproj/Support.strings",
+        "size": 257,
+        "sha256": "3CF2777A3A125E50CBE303267F797947C981219A6B17464EBA106FE33B06FC0F"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ms.lproj/Common.strings",
+        "size": 699,
+        "sha256": "AE47D4507DA321D027FDE2D8071E7FC7978E31524F42545A2A811F505D7DA0FC"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ms.lproj/PackageCell.strings",
+        "size": 177,
+        "sha256": "9D317007D6831E70BB7BE18BF75D13BC26E7CF9C3D3A9C9E6B480884604ABFB9"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ms.lproj/PackageNameHeaderCell.strings",
+        "size": 96,
+        "sha256": "17E61F28FC86537B7CE0320AD28105849AC527C10E6D321080F3087FC240108F"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ms.lproj/Support.strings",
+        "size": 288,
+        "sha256": "717429E6675B71D9B9FC95CC06D4E089274C1D51C3D49B719B00DE73E20A586D"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/nb.lproj/Common.strings",
+        "size": 732,
+        "sha256": "EC23C447E3EDD193D78F684B982B3522596F9B05D4363999C1E672DAC40C8B10"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/nb.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/nb.lproj/PackageNameHeaderCell.strings",
+        "size": 96,
+        "sha256": "8C0410FF68FBE7D109DEADD191FF6294A8E3D64B94E164F6F7BB03C882839FF5"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/nb.lproj/Support.strings",
+        "size": 129,
+        "sha256": "8CC5FBEABCB5D84DA2E0DA8FCAAAC7430D928AE3C4A2E14E9CD4103DE75DF934"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/nl.lproj/Common.strings",
+        "size": 670,
+        "sha256": "EEBF8053B6894A0BB45222BA3E9BB55A93BFE87974FD69B37C63BB48325965DD"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/nl.lproj/PackageCell.strings",
+        "size": 234,
+        "sha256": "866C2926FF093E50BB9FAB10CA43644FFA73E6C81D0DB760AECB80D6880F30C7"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/nl.lproj/PackageNameHeaderCell.strings",
+        "size": 97,
+        "sha256": "51DF4DCD5D89526F14F5ADD0FCF4331B8DB3211AC66C86EA1E78BA064C682ADB"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/nl.lproj/Support.strings",
+        "size": 324,
+        "sha256": "350890D8879515B49AD1DEFEE1E50E456D635F9345A0869C5C3C6BDD2FB989E3"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/package.png",
+        "size": 488,
+        "sha256": "E7BD7235685DC305F477C34D1EF6218ABF24AD3688CC168E80F072B5BBC74101"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/package@2x.png",
+        "size": 909,
+        "sha256": "C45934CCB7160E14433DD6EEFFDB068DA99311ECDB4A945B8A8605B946DE7FB7"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/package@3x.png",
+        "size": 1317,
+        "sha256": "7FD680693EB321231622B42DC23FAA51E3030BF88EBEED0220FEE226369B4A61"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/pl.lproj/Common.strings",
+        "size": 846,
+        "sha256": "B40B7A9D76B3E053A835803640B1A5E973915E3574AA0B4AB40B254946E1500B"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/pl.lproj/PackageCell.strings",
+        "size": 176,
+        "sha256": "C6089F4B832BA7F7B547637DD6E281FF9E4DB52A5CAD1879C419B50945A131DA"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/pl.lproj/PackageNameHeaderCell.strings",
+        "size": 98,
+        "sha256": "0CA08E2E5F7A72D80A136D57B6630E09F761871DE4FE9F6E3946305CB13861B7"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/pl.lproj/Support.strings",
+        "size": 374,
+        "sha256": "6B88E633FFE8239A97BCF06B22A9B87FCEDBA9B3CEAB43408C6A5577D01DE0AA"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/pt.lproj/Common.strings",
+        "size": 772,
+        "sha256": "B591B1363171997B0A4D824296ACAE97D10F4A88A767A49A0C9867C979549F43"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/pt.lproj/PackageCell.strings",
+        "size": 212,
+        "sha256": "A26147262FA839E9D57E9D5649518F958D2F058419D96748B49264F62016F74E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/pt.lproj/PackageNameHeaderCell.strings",
+        "size": 105,
+        "sha256": "98F06EB4029616C8D48AF3D62C77606991A2BE7F65AA8A0C71D59DEA37F021F7"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/pt.lproj/Support.strings",
+        "size": 359,
+        "sha256": "60BF10327D09B5963FDCF5AEC3A37FD9A2C1977F7CEB26BA46D79591DBE13207"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/pt_PT.lproj/Common.strings",
+        "size": 782,
+        "sha256": "FF87A42F4CA8E63BD9E26B04738552D544E407AA18248442724522FA75033DAB"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/pt_PT.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/pt_PT.lproj/PackageNameHeaderCell.strings",
+        "size": 105,
+        "sha256": "98F06EB4029616C8D48AF3D62C77606991A2BE7F65AA8A0C71D59DEA37F021F7"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/pt_PT.lproj/Support.strings",
+        "size": 129,
+        "sha256": "AA37B834E53C69FF2740D04E91572AE66F5FA67B93FFEF99AB58AC32AC82FAF9"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ro.lproj/Common.strings",
+        "size": 836,
+        "sha256": "75675C3D879B105FA868A804198D548FE3F04347496456B47880148846CD0BB2"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ro.lproj/PackageCell.strings",
+        "size": 180,
+        "sha256": "D6FC58EAD373C0D9620763CCF9B1FE36907FC8A655049BE484BBA437544FFBF3"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ro.lproj/PackageNameHeaderCell.strings",
+        "size": 98,
+        "sha256": "D10F79D5A9F4E7B9BDC8C3F7C6E6C6D791780E18D1E31E46C7562A07D7DA0266"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ro.lproj/Support.strings",
+        "size": 425,
+        "sha256": "A22BDDB37D77D4FAD3F05C3BB323090B2B3103180758D5B5F89C3CB85BBF6CD6"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ru.lproj/Common.strings",
+        "size": 967,
+        "sha256": "616C358FA94FEF37FBED82C1E2EF214058C77F8786452B24DB8B1BB5B159D7B6"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ru.lproj/PackageCell.strings",
+        "size": 224,
+        "sha256": "09A8E4E4CEED920590CB20BC9CB34478C9E4829C0EF1096FE7B65DE2596B37BF"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ru.lproj/PackageNameHeaderCell.strings",
+        "size": 109,
+        "sha256": "144E65370AC577C0B44948BAEBA7065884EE9A810664968F528C5C98242969ED"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/ru.lproj/Support.strings",
+        "size": 358,
+        "sha256": "5A7EF726356E4B6C5C6C2C8A6B6DED4511B984BBA40332F83DB3EE1B0843108A"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/safari.png",
+        "size": 434,
+        "sha256": "4B05728D733DF103DB29400E2AEF9115231D28EB9EA7BF5348F1F535C6B946DD"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/safari@2x.png",
+        "size": 916,
+        "sha256": "664220E3EFEE3D419B041107CD5106DB54D94082F1294EA9F2F19C1B72F1ACBF"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/safari@3x.png",
+        "size": 1353,
+        "sha256": "D3F4B777DBA7A78584D4A12F231229848E7EFAE12E7DC76F8C92309AE4798D4D"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/sk.lproj/Common.strings",
+        "size": 819,
+        "sha256": "965395157CB4670089632AD7FB3843DF2E608502374CAB1BB77C6F467ACE9700"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/sk.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/sk.lproj/PackageNameHeaderCell.strings",
+        "size": 92,
+        "sha256": "BAE5117C358C9DA48FC03192D92C7E223416009CF07D3F9E9A95216EC7C4AB0C"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/sk.lproj/Support.strings",
+        "size": 129,
+        "sha256": "0BC9D03CF34BCF36D66F44C8963EBE926DA7458AE78A7B52EBD4F78E06ED0EE7"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/sv.lproj/Common.strings",
+        "size": 786,
+        "sha256": "24FA96FA547A32BB1ED468FC6702939D684933C69FE8E782931717A699F498A1"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/sv.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/sv.lproj/PackageNameHeaderCell.strings",
+        "size": 96,
+        "sha256": "AA2BC646B1439B2FA8375B6876FB1FF0912F8AEB2E50AE23F04A45EF69782CB3"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/sv.lproj/Support.strings",
+        "size": 129,
+        "sha256": "8CC5FBEABCB5D84DA2E0DA8FCAAAC7430D928AE3C4A2E14E9CD4103DE75DF934"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/th.lproj/Common.strings",
+        "size": 893,
+        "sha256": "97E2D246AFBDD959622E0CBBD59D3E7C78F300497F2CC09A2EE58066B62DA24F"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/th.lproj/PackageCell.strings",
+        "size": 184,
+        "sha256": "9567DCD12D09B8C0DA77E1FC3A3968D2961C82845D014BF8034C0EAA8C8B6567"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/th.lproj/PackageNameHeaderCell.strings",
+        "size": 115,
+        "sha256": "B3339DC0B79DCABA5EFDAED1635EAE21433B55605E9CFF3F1918AA3055C72398"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/th.lproj/Support.strings",
+        "size": 358,
+        "sha256": "9CA24290B975C62276D65E796312AEA6D9DD6CB096FEB553407973A2CA1261D4"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/tr.lproj/Common.strings",
+        "size": 874,
+        "sha256": "78462571C9B6D23903507709066CB48ED44609C69759B668681993860EF0A41B"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/tr.lproj/PackageCell.strings",
+        "size": 168,
+        "sha256": "9B3663F1D9AE31B7FF9B74F46B634F30DF0D8D4BB0E36D69D8DA229B91ABBA5D"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/tr.lproj/PackageNameHeaderCell.strings",
+        "size": 118,
+        "sha256": "48ACD58E9A45DAC6B92895AB239E0A55AFF2FAF5B6C904EC52BEED453F87830E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/tr.lproj/Support.strings",
+        "size": 354,
+        "sha256": "F6FAF62AC7A0625CD5FD87FD382A9359B929C20E9ADB11F6CB32136E5DA8C2E3"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/twitter.png",
+        "size": 248,
+        "sha256": "4C8D8CA98D7509FEC329E9A98A008355C9831086C3D5472F938A2079D5A9B68D"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/twitter@2x.png",
+        "size": 451,
+        "sha256": "FD09B4EEA8987EB58E3D92D30DD049AA798F9EBDD7606656096177CEA02C3CAB"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/twitter@3x.png",
+        "size": 621,
+        "sha256": "63DB5E94A0F128A58EFF94C16D1BD63BEDA54FE1D996EC45F532E7F25DA22036"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/uk.lproj/Common.strings",
+        "size": 925,
+        "sha256": "E893506F210D186DF592C3E32988892945CDFC4ACD3A7F483F1B7302E8619E98"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/uk.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/uk.lproj/PackageNameHeaderCell.strings",
+        "size": 101,
+        "sha256": "24A4A4FCA73D0E953D87CCF646791451C56BE82DBA15FAD30FDB1804FE2BA8BD"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/uk.lproj/Support.strings",
+        "size": 174,
+        "sha256": "BE9358DAD081357FB6C76140E6DB7FF7E448E8EAC16EF1284F0C615EE3258250"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/vi.lproj/Common.strings",
+        "size": 1193,
+        "sha256": "2EB470A62565D68C246DB71A6B78B43C043D1FF79C86C7557F84FC1878C87507"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/vi.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/vi.lproj/PackageNameHeaderCell.strings",
+        "size": 117,
+        "sha256": "9E35C56DC018E6BEDE9EBB963E3752BFEB4FB1D3496DB16E71E372C4934D8C58"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/vi.lproj/Support.strings",
+        "size": 130,
+        "sha256": "172F1F1C9B4C5A4B9AAC9E0FD34604773E5A2A14B07F33AE9C04B1A944C2ECFC"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/zh_CN.lproj/Common.strings",
+        "size": 507,
+        "sha256": "906D119BB4890EA96D5D090E9BFF934FE9DA8308ECFEF367CF80ACE0998DA9A9"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/zh_CN.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/zh_CN.lproj/PackageNameHeaderCell.strings",
+        "size": 99,
+        "sha256": "D4171D916FB7D3B6BE3C6A83380E79024A45EE4900AC192E2884C4503DBF6993"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/zh_CN.lproj/Support.strings",
+        "size": 114,
+        "sha256": "3454CBA65F0AF8E1E4257876E264DF3D22120976ECD6DDD7FA120C13DD781059"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/zh_HK.lproj/Common.strings",
+        "size": 507,
+        "sha256": "CD099E1C25FFA875B5195B3964C2467BBF6A93F0B993EDD2D0C4A929C79CBABA"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/zh_HK.lproj/PackageCell.strings",
+        "size": 178,
+        "sha256": "E6659301EA882EA137AFECA9D5ACE46B564BE7FA71A2122CF58A5749FA2D306E"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/zh_HK.lproj/PackageNameHeaderCell.strings",
+        "size": 99,
+        "sha256": "D4171D916FB7D3B6BE3C6A83380E79024A45EE4900AC192E2884C4503DBF6993"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/zh_HK.lproj/Support.strings",
+        "size": 114,
+        "sha256": "3454CBA65F0AF8E1E4257876E264DF3D22120976ECD6DDD7FA120C13DD781059"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/zh_TW.lproj/Common.strings",
+        "size": 532,
+        "sha256": "DDACDE8B0509F52821382A9897375AE19BD4614D44620E566C358415E1EE0E05"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/zh_TW.lproj/PackageCell.strings",
+        "size": 152,
+        "sha256": "5DB147189DE2FFA8AB8C0911A8DB76E0F80D8B17C97F80C095EE005233FE85FA"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/zh_TW.lproj/PackageNameHeaderCell.strings",
+        "size": 99,
+        "sha256": "D4171D916FB7D3B6BE3C6A83380E79024A45EE4900AC192E2884C4503DBF6993"
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/zh_TW.lproj/Support.strings",
+        "size": 225,
+        "sha256": "575A768335E0B944ECF2474E187E1935ABF691255A48DE3E3EE794D1AB5EEB40"
+      },
+      {
+        "path": "usr/lib/CepheiUI.framework/CepheiUI",
+        "size": 200160,
+        "sha256": "7D966401C9839AA169FAF7357D30008D8BC9A0EEED8928E52BD8F175DE1C72D4"
+      }
+    ],
+    "plists": [
+      {
+        "path": "Library/MobileSubstrate/DynamicLibraries/CepheiSpringBoard.plist",
+        "value": {
+          "Filter": {
+            "Bundles": [
+              "com.apple.springboard",
+              "com.apple.FrontBoard"
+            ]
+          }
+        }
+      },
+      {
+        "path": "usr/lib/Cephei.framework/Info.plist",
+        "value": {
+          "CFBundleShortVersionString": "1.0.0",
+          "CFBundleIdentifier": "ws.hbang.common",
+          "HBPackageIdentifier": "ws.hbang.common",
+          "CFBundleName": "Cephei",
+          "CFBundleSignature": "????",
+          "CFBundleInfoDictionaryVersion": "6.0",
+          "CFBundleDevelopmentRegion": "English",
+          "CFBundleExecutable": "Cephei",
+          "CFBundlePackageType": "BNDL",
+          "CFBundleVersion": "1.0",
+          "DTPlatformName": "iphoneos"
+        }
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/DemoAbout.plist",
+        "value": {
+          "items": [
+            {
+              "headerCellClass": "HBPackageNameHeaderCell",
+              "condensed": true,
+              "packageIdentifier": "ws.hbang.common",
+              "titleColor": "#ffffff",
+              "cell": "PSGroupCell",
+              "subtitleColor": "#aaaaaa",
+              "icon": "icon.png",
+              "packageNameOverride": "Cephei"
+            },
+            {
+              "cell": "PSGroupCell"
+            },
+            {
+              "height": 64,
+              "subtitle": "VISIT_WEBSITE",
+              "iconURL": "https://hashbang.productions/favicon.ico",
+              "cellClass": "HBLinkTableCell",
+              "label": "HASHBANG Productions",
+              "big": true,
+              "url": "https://hashbang.productions/"
+            },
+            {
+              "label": "Follow Us",
+              "cell": "PSGroupCell"
+            },
+            {
+              "label": "HASHBANG Productions",
+              "userID": "945654024",
+              "cellClass": "HBTwitterCell",
+              "user": "hashbang"
+            },
+            {
+              "label": "Chariz",
+              "userID": "3066301983",
+              "cellClass": "HBTwitterCell",
+              "user": "CharizTeam"
+            },
+            {
+              "label": "Adam Demasi",
+              "userID": "103767197",
+              "cellClass": "HBTwitterCell",
+              "user": "hbkirb"
+            },
+            {
+              "footerText": "DONATE_FOOTER",
+              "cell": "PSGroupCell"
+            },
+            {
+              "cell": "PSLinkCell",
+              "label": "EMAIL_SUPPORT",
+              "defaults": "ws.hbang.common",
+              "action": "hb_sendSupportEmail",
+              "iconImageSystem": {
+                "name": "envelope",
+                "backgroundColor": "#007aff"
+              },
+              "cellClass": "HBTintedTableCell"
+            },
+            {
+              "cell": "PSButtonCell",
+              "label": "TRANSLATORS",
+              "url": "https://hashbang.productions/translations/",
+              "cellClass": "HBLinkTableCell",
+              "iconImageSystem": {
+                "name": "globe",
+                "backgroundColor": "#34c759"
+              }
+            },
+            {
+              "cell": "PSButtonCell",
+              "label": "DONATE",
+              "url": "https://hashbang.productions/donate/",
+              "cellClass": "HBLinkTableCell",
+              "iconImageSystem": {
+                "name": "heart",
+                "backgroundColor": "#ff3b30"
+              }
+            }
+          ],
+          "title": "ABOUT"
+        }
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/DemoRoot.plist",
+        "value": {
+          "items": [
+            {
+              "headerCellClass": "HBPackageNameHeaderCell",
+              "packageIdentifier": "ws.hbang.common",
+              "titleColor": "#ffffff",
+              "cell": "PSGroupCell",
+              "subtitleColor": "#aaaaaa",
+              "footerText": "This is a demo of Cephei features. Refer to https://hbang.github.io/libcephei/ for further details.",
+              "icon": "icon.png",
+              "packageNameOverride": "Cephei"
+            },
+            {
+              "cell": "PSGroupCell"
+            },
+            {
+              "cell": "PSSwitchCell",
+              "label": "Awesome",
+              "default": true,
+              "defaults": "ws.hbang.common.demo",
+              "key": "Switch",
+              "iconImageSystem": {
+                "name": "switch.2"
+              }
+            },
+            {
+              "cell": "PSGroupCell"
+            },
+            {
+              "detail": "PSListItemsController",
+              "validTitles": [
+                "Worldwide",
+                "Australia",
+                "Canada",
+                "China",
+                "France",
+                "Germany",
+                "Japan",
+                "New Zealand",
+                "United Kingdom",
+                "United States"
+              ],
+              "validValues": [
+                0,
+                1,
+                2,
+                3,
+                4,
+                5,
+                6,
+                7,
+                8,
+                9
+              ],
+              "defaults": "ws.hbang.common.demo",
+              "cell": "PSLinkListCell",
+              "label": "Region",
+              "key": "Region",
+              "iconImageSystem": {
+                "name": "globe"
+              },
+              "default": 0
+            },
+            {
+              "default": 5.0,
+              "min": 1.0,
+              "defaults": "ws.hbang.common.demo",
+              "cellClass": "HBStepperTableCell",
+              "label": "%i Things",
+              "key": "Stepper",
+              "iconImageSystem": {
+                "name": "number.circle"
+              },
+              "max": 15.0,
+              "singularLabel": "1 Thing"
+            },
+            {
+              "label": "Sliders",
+              "cell": "PSGroupCell"
+            },
+            {
+              "showValue": true,
+              "leftImageSystem": {
+                "name": "slider.horizontal.3"
+              },
+              "min": 1.0,
+              "defaults": "ws.hbang.common.demo",
+              "cell": "PSSliderCell",
+              "label": "Slider",
+              "key": "Slider",
+              "max": 15.0,
+              "default": 5.0
+            },
+            {
+              "leftImageSystem": {
+                "name": "sun.min"
+              },
+              "rightImageSystem": {
+                "name": "sun.max"
+              },
+              "min": 1.0,
+              "defaults": "ws.hbang.common.demo",
+              "cell": "PSSliderCell",
+              "cellClass": "HBDiscreteSliderTableCell",
+              "label": "Discrete",
+              "key": "Discrete",
+              "max": 15.0,
+              "default": 5.0
+            },
+            {
+              "label": "HBTintedTableCell",
+              "cell": "PSGroupCell"
+            },
+            {
+              "cell": "PSButtonCell",
+              "label": "Perform Magic Tricks",
+              "action": "doStuffTapped:",
+              "iconImageSystem": {
+                "name": "wand.and.stars",
+                "weight": "semibold"
+              },
+              "cellClass": "HBSpinnerTableCell"
+            },
+            {
+              "cell": "PSButtonCell",
+              "label": "Do Something Destructive",
+              "tintColor": "#ff3b30",
+              "cellClass": "HBTintedTableCell",
+              "iconImageSystem": {
+                "name": "exclamationmark.triangle",
+                "weight": "bold"
+              }
+            },
+            {
+              "label": "HBLinkTableCell",
+              "cell": "PSGroupCell"
+            },
+            {
+              "cellClass": "HBLinkTableCell",
+              "label": "HASHBANG Productions",
+              "url": "https://hashbang.productions/"
+            },
+            {
+              "label": "Avatar from URL",
+              "iconURL": "https://repo.chariz.com/CydiaIcon@3x.png",
+              "url": "https://hashbang.productions/",
+              "cellClass": "HBLinkTableCell"
+            },
+            {
+              "subtitle": "They seem like a pretty cool bunch",
+              "iconURL": "https://repo.chariz.com/CydiaIcon@3x.png",
+              "cellClass": "HBLinkTableCell",
+              "label": "Avatar from URL, circular",
+              "iconCircular": true,
+              "big": true,
+              "url": "https://hashbang.productions/"
+            },
+            {
+              "url": "https://hashbang.productions/",
+              "label": "Avatar from URL, big",
+              "iconURL": "https://repo.chariz.com/CydiaIcon@3x.png",
+              "big": true,
+              "subtitle": "They seem like a pretty cool bunch",
+              "cellClass": "HBLinkTableCell"
+            },
+            {
+              "label": "Doesn’t Exist",
+              "iconURL": "http://localhost/",
+              "url": "http://localhost/",
+              "cellClass": "HBLinkTableCell"
+            },
+            {
+              "label": "HBPackageTableCell",
+              "cell": "PSGroupCell"
+            },
+            {
+              "label": "Cephei",
+              "packageIdentifier": "ws.hbang.common",
+              "cellClass": "HBPackageTableCell",
+              "iconCornerRadius": 12
+            },
+            {
+              "label": "Cephei",
+              "iconURL": "https://repo.chariz.com/CydiaIcon@3x.png",
+              "packageIdentifier": "ws.hbang.common",
+              "subtitle": "Cephei is awesome!",
+              "cellClass": "HBPackageTableCell"
+            },
+            {
+              "label": "NewTerm",
+              "packageIdentifier": "ws.hbang.newterm2",
+              "subtitle": "NewTerm is also awesome!",
+              "cellClass": "HBPackageTableCell"
+            },
+            {
+              "label": "Quanta",
+              "packageIdentifier": "ws.hbang.quanta",
+              "subtitle": "Quanta is hyper awesome!",
+              "cellClass": "HBPackageTableCell",
+              "packageRepository": "https://repo.chariz.com/"
+            },
+            {
+              "cellClass": "HBPackageTableCell",
+              "label": "Doesn’t Exist",
+              "packageIdentifier": "ws.hbang.common.doesntexist"
+            },
+            {
+              "label": "HBTwitterCell",
+              "cell": "PSGroupCell"
+            },
+            {
+              "label": "Mismatched username",
+              "userID": "945654024",
+              "cellClass": "HBTwitterCell",
+              "user": "NotActuallyHashbang"
+            },
+            {
+              "height": 56,
+              "label": "Big cell",
+              "big": true,
+              "cellClass": "HBTwitterCell",
+              "user": "hashbang"
+            },
+            {
+              "showAvatar": false,
+              "label": "No avatar",
+              "cellClass": "HBTwitterCell",
+              "user": "hashbang"
+            },
+            {
+              "iconCircular": false,
+              "label": "Avatar from URL",
+              "iconURL": "https://chariz.com/img/favicon.png",
+              "cellClass": "HBTwitterCell",
+              "user": "hashbang"
+            },
+            {
+              "initials": "HB",
+              "label": "Monogram initials",
+              "cellClass": "HBTwitterCell",
+              "user": "hashbang"
+            },
+            {
+              "label": "HBAboutListController",
+              "cell": "PSGroupCell"
+            },
+            {
+              "cell": "PSLinkCell",
+              "label": "ABOUT",
+              "detail": "HBDemoAboutListController",
+              "iconImageSystem": {
+                "name": "info.circle"
+              },
+              "isController": true
+            }
+          ],
+          "title": "Cephei Demo"
+        }
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/entry.plist",
+        "value": {
+          "entry": {
+            "cell": "PSLinkCell",
+            "bundle": "Cephei",
+            "detail": "HBDemoRootListController",
+            "icon": "icon.png",
+            "label": "Cephei Demo",
+            "isController": true
+          }
+        }
+      },
+      {
+        "path": "usr/lib/CepheiPrefs.framework/Info.plist",
+        "value": {
+          "CFBundleShortVersionString": "1.0.0",
+          "CFBundleIdentifier": "ws.hbang.common.prefs",
+          "CFBundleInfoDictionaryVersion": "6.0",
+          "CFBundleVersion": "1.0",
+          "CFBundleExecutable": "CepheiPrefs",
+          "HBPackageIdentifier": "ws.hbang.common",
+          "NSPrincipalClass": "HBDemoRootListController",
+          "CFBundleSignature": "????",
+          "CFBundlePackageType": "BNDL",
+          "DTPlatformName": "iphoneos",
+          "CFBundleDevelopmentRegion": "English",
+          "CFBundleName": "Cephei"
+        }
+      }
+    ]
+  },
+  {
+    "directory": "zip",
+    "control": {
+      "Package": "zip",
+      "Version": "3.0-11",
+      "Architecture": "iphoneos-arm",
+      "Maintainer": "Hayden Seay <me@diatr.us>",
+      "Section": "Archiving",
+      "Priority": "important",
+      "Multi-Arch": "foreign",
+      "Description": "standard Windows compression tool",
+      "Tag": "purpose::console, role::hacker",
+      "Installed-Size": "1392"
+    },
+    "files": [
+      {
+        "path": "usr/bin/zip",
+        "size": 234912,
+        "sha256": "5999ECAD25F9B8CE2ECE72F9967FB7BE7D8C918D419021C3891DC32578A76663"
+      },
+      {
+        "path": "usr/bin/zipcloak",
+        "size": 128720,
+        "sha256": "9FBD4BBD2F22168170FFD7ED6E7278DB849F86B3ED45447619ADB614A8CDBB20"
+      },
+      {
+        "path": "usr/bin/zipnote",
+        "size": 111136,
+        "sha256": "B95649AAEB61AB67D90020854804139A7D15F375E656414E12B3FFBF8C969683"
+      },
+      {
+        "path": "usr/bin/zipsplit",
+        "size": 127872,
+        "sha256": "C60C5BC3434EB4EF33DE6C2C5EC03268B67006F80E49B06325AB2D92A90A7698"
+      },
+      {
+        "path": "usr/share/man/man1/zip.1",
+        "size": 85496,
+        "sha256": "ACC29171C6F475FAF8D1FE0926413892F9D5D36C26366630082D2D157F000B13"
+      },
+      {
+        "path": "usr/share/man/man1/zipcloak.1",
+        "size": 2014,
+        "sha256": "ED4C767EE3FB9B85EAE58C2A437517AC046F03B49607997E0F3F54A19A6D5D43"
+      },
+      {
+        "path": "usr/share/man/man1/zipnote.1",
+        "size": 1705,
+        "sha256": "8A4CFDB9E8696E67D0B7ABFC1F93F96B43328B7BBE6B1D5BFBC3426C5C24B7E8"
+      },
+      {
+        "path": "usr/share/man/man1/zipsplit.1",
+        "size": 1146,
+        "sha256": "EA0A59A1D0C6A80F5EDA4464AAB677F0A73EE13B3494F5FD11E402FE21D950D2"
+      }
+    ],
+    "plists": []
+  }
+]

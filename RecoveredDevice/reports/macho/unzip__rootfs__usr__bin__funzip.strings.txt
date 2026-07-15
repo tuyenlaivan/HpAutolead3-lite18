@@ -1,0 +1,188 @@
+__PAGEZERO
+__TEXT
+__text
+__stubs
+__const
+__cstring
+__unwind_info
+__DATA_CONST
+__got
+__DATA
+__common
+__LINKEDIT
+/usr/lib/dyld
+/usr/lib/libSystem.B.dylib
+/usr/lib
+r`j(
+r`jv
+rcjh
+r`jw
+r`ju
+4hjw
+!4k!*
+rhj)
+rbjh
+R`jz
+4hju
+9hj|
+T`jv
+T`j|
+rbju
+r`jh
+riji
+(!HJ
+H!HJs"
+(!HJs
+-@)L
+!JJk
+aKJ)Yk
+)!JJ
+@99'
+_A@q
+@y4'
+h"5k
+KIv8i
+KI38
+?A@q
+rhk+
+rik(
+rjk(
+rhk)
+r`kh
+raki
+r`k(
+rhkh
+ruk)
+r`kt
+rakh
+rbkh
+rckh
+rdkh
+rvk(
+rwk(
+@9Z'
+rzk(
+rtkh
+rukh
+riki
+rtjh
+rujh
+**A7
+4Lyk
+KjKk81
+r`jt
+?@9?
+ijh8
+out of space on stdout
+ [-password]
+fUnZip (filter UnZip), version %s
+3.95 of 20 January 2009
+usage: ... | funzip%s | ...
+       ... | funzip%s > outfile
+       funzip%s infile.zip > outfile
+       funzip%s infile.gz > outfile
+Extracts to stdout the gzip file or first zip entry of stdin or the given file.
+cannot find input file
+cannot find stdin
+cannot write to stdout
+invalid zipfile
+first entry not deflated or stored--cannot unpack
+invalid gzip file
+gzip file not deflated
+cannot handle multi-part gzip files
+input not a zip or gzip file
+out of memory
+Enter password: 
+no tty to prompt for password
+incorrect password for first entry
+invalid compressed data--format violated
+len %ld, siz %ld
+invalid compressed data--length mismatch
+gzip file ended prematurely
+zipfile ended prematurely
+invalid compressed data--crc error
+invalid compressed data--length error
+funzip warning: zipfile has more than one entry--rest ignored
+funzip error: %s
+(incomplete l-tree)  
+(incomplete d-tree)  
+/dev/tty
+(line too long--try again)
+___error
+___sprintf_chk
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+_bzero
+_close
+_exit
+_fdopen
+_fflush
+_fopen
+_fputs
+_fread
+_free
+_fwrite
+_getc
+_isatty
+_malloc
+_memcpy
+_memset_pattern16
+_open
+_putc
+_read
+_tcgetattr
+_tcsetattr
+Echo
+_mh_execute_header
+crc32
+decrypt_byte
+encrypted
+flush
+update_keys
+_crc_table
+lobalsCtor
+flate
+it_keys
+sk_bits
+0h`D
+_Echoff
+_Echon
+__mh_execute_header
+_crc32
+_decrypt_byte
+_encrypted
+_flush
+_get_crc_table
+_getp
+_globalsCtor
+_inflate
+_inflate_free
+_init_keys
+_main
+_mask_bits
+_out
+_outsiz
+_update_keys
+radr://5614542
+funzip
+6~(Z
+Q&(^
+IFY*
+LHm9
+2rsU
+:_`=
+subject.CN
+j<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>platform-application</key>
+<true/>
+<key>com.apple.private.security.no-container</key>
+<key>com.apple.private.skip-library-validation</key>
+</dict>
+</plist>
+platform-application
+'com.apple.private.security.no-container
+)com.apple.private.skip-library-validation

@@ -1,0 +1,486 @@
+__TEXT
+__text
+__stubs
+__stub_helper
+__cstring
+__const
+__unwind_info
+__DATA_CONST
+__got
+__la_symbol_ptr
+__DATA
+__data
+__bss
+__common
+__LINKEDIT
+/usr/lib/libsubstitute.0.dylib
+r$E%
+/usr/lib/libobjc.A.dylib
+/usr/lib/libSystem.B.dylib
+substitute_init
+0^_]
+EE)k
+NaD)
+ki8J
+T!xs
+Iih8ij(8
++ih8Ki(8
+lkj8k
+G@9h
+C@9(
+C@9H
+Ti&@
+ii8J
+K)}@
+*I}J
+ 9@z
+hk8!
+!jk8
+dA9(
+T)eZ
++ih8J
+SubstituteLog: substitute_open_image: Unable to find valid loader addr from handle
+SubstituteLog: image does not have magic, not image?
+SubstituteLog: couldn't find ImageLoaderMegaDylib methods
+SubstituteLog: couldn't find dyld_all_image_infos
+/usr/lib/system/libdyld.dylib
+__ZNK16ImageLoaderMachO8getSlideEv
+__ZNK16ImageLoaderMachO10machHeaderEv
+__ZN4dyldL20sAllCacheImagesProxyE
+__ZN20ImageLoaderMegaDylib13isCacheHandleEPvPjPh
+__ZNK20ImageLoaderMegaDylib8getSlideEv
+__ZNK20ImageLoaderMegaDylib20getIndexedMachHeaderEj
+__ZNK5dyld311MachOLoaded8getSlideEv
+__ZNK5dyld46Loader11loadAddressERNS_12RuntimeStateE
+__ZN5dyld44APIs11validLoaderEPKNS_6LoaderE
+SubstituteLog: couldn't find ImageLoader methods
+_gUseDyld3
+__ZN5dyld45gDyldE
+SubstituteLog: couldn't find dyld4::runtimeState
+DYLD_SHARED_CACHE_DIR
+/System/Library/Caches/com.apple.dyld/
+%s/%s%s.symbols
+dyld_shared_cache_
+%s/%s%s
+nshuttle too high
+you gave me a terrible filename (%s)
+task_for_pid: kr=%d
+/usr/lib/system/libsystem_pthread.dylib
+/usr/lib/system/libsystem_kernel.dylib
+_dlopen
+_dlsym
+_pthread_create
+_pthread_detach
+_munmap
+couldn't find target symbol %s
+couldn't allocate target stack
+couldn't remap target code
+unknown target cputype %d
+thread_create_running: kr=%d
+task_info(TASK_DYLD_INFO): kr=%d
+TASK_DYLD_INFO obviously malformed
+mach_vm_read_overwrite(all_image_info): kr=%d
+dyld_all_image_infos version too low
+unreasonable number of loaded libraries: %u
+mach_vm_read_overwrite(info_array): kr=%d
+couldn't find libdyld or libpthread
+mach_vm_remap(libdyld header): kr=%d
+bad magic in libdyld mach_header
+mach_vm_remap(libdyld header) #2: kr=%d
+no LC_DYLD_INFO in libdyld header
+mach_vm_remap(libdyld linkedit): kr=%d
+bad Mach-O data in libdyld header
+out of memory allocating stackbuf
+mach_port_allocate(temp dead name): kr=%d
+mach_port_deallocate(temp dead name): kr=%d
+mach_port_insert_right(shuttle %zu): kr=%d
+bad shuttle type %d
+semaphore_create: kr=%d
+mach_vm_write(stack data): kr=%d
+SubstituteLog: %s: unrecognized options
+substitute_interpose_imports
+SubstituteLog: %s: out of memory
+SubstituteLog: bad TEXT_ABSOLUTE32 rel
+SubstituteLog: unknown relocation type
+SubstituteLog: Attempted to hook non-existant selector "%s" in class "%s"
+SubstituteLog: %s: no superclass but the method didn't exist
+substitute_hook_objc_message
+SubstituteLog: %s: strange PAGE_SIZE %lx
+get_trampoline
+SubstituteLog: %s: bad pointer
+free_trampoline
+SubFindSymbol: 'any image' specified, which is incredibly slow - like, 2ms on a fast x86.  I'm going to do it since it seems to be somewhat common, but you should be ashamed of yourself.
+SubstituteLog: %s
+(btw, couldn't open %s?)
+SubstituteLog: SubHookFunction: called with a NULL pointer. Don't do that.
+SubstituteLog: SubHookFunction: substitute_hook_functions returned %s (%p)
+SubstituteLog: SubHookMemory: called with a NULL pointer. Don't do that.
+SubstituteLog: SubHookMemory: execmem_foreign_write_with_pc_patch returned %s
+SubstituteLog: SubHookMessageEx: substitute_hook_objc_message returned %s
+SubstituteLog: execmem_alloc_unsealed failed
+SubstituteLog: execmem_seal failed
+SubstituteLog: Weird; this probably means the region doesn't exist
+SubstituteLog: mmap failed
+SubstituteLog: vm_copy failed
+SubstituteLog: manual_mprotect failed
+SubstituteLog: manual_mach_vm_remap failed
+SubstituteLog: get_page_info failed
+SubstituteLog: permissions wrong on remapped page; retrying with small chunk size
+SubstituteLog: nprot != prot || ninherit != inherit
+SUBSTITUTE_OK
+SUBSTITUTE_ERR_FUNC_TOO_SHORT
+SUBSTITUTE_ERR_FUNC_BAD_INSN_AT_START
+SUBSTITUTE_ERR_FUNC_CALLS_AT_START
+SUBSTITUTE_ERR_FUNC_JUMPS_TO_START
+SUBSTITUTE_ERR_OOM
+SUBSTITUTE_ERR_VM
+SUBSTITUTE_ERR_NOT_ON_MAIN_THREAD
+SUBSTITUTE_ERR_UNEXPECTED_PC_ON_OTHER_THREAD
+SUBSTITUTE_ERR_OUT_OF_RANGE
+SUBSTITUTE_ERR_UNKNOWN_RELOCATION_TYPE
+SUBSTITUTE_ERR_NO_SUCH_SELECTOR
+SUBSTITUTE_ERR_ADJUSTING_THREADS
+SUBSTITUTE_ERR_TASK_FOR_PID
+SUBSTITUTE_ERR_MISC
+(unknown libsubstitute error)
+5Qi:+-
+<\8:
+25$7b='C
+ #&),
+!p`WAp
+@_class_getMethodImplementation
+@_NDR_record
+@___stack_chk_guard
+@___stderrp
+@_dlopen
+@_dlsym
+A_mach_msg2_internal
+@_mach_task_self_
+@_munmap
+@_pthread_create
+@_pthread_detach
+@_vm_page_mask
+@_vm_page_size
+@dyld_stub_binder
+@___error
+@___sigaction
+@___snprintf_chk
+@___stack_chk_fail
+@__dyld_get_image_header
+@__dyld_get_image_name
+@__dyld_get_image_vmaddr_slide
+@__dyld_image_count
+@_abort
+@_asprintf
+@_bzero
+@_calloc
+@_class_getInstanceMethod
+@_class_getName
+@_class_getSuperclass
+@_class_replaceMethod
+@_close
+@_dlclose
+@_dlerror
+@_fprintf
+@_free
+@_fwrite
+@_getenv
+@_getpagesize
+@_mach_port_allocate
+@_mach_port_deallocate
+@_mach_port_insert_right
+@_mach_thread_self
+@_mach_vm_allocate
+@_mach_vm_deallocate
+@_mach_vm_read_overwrite
+@_mach_vm_remap
+@_mach_vm_write
+@_malloc
+@_memcmp
+@_memcpy
+@_memset
+@_method_getTypeEncoding
+@_mig_dealloc_reply_port
+@_mig_get_reply_port
+@_mig_put_reply_port
+@_mmap
+@_mprotect
+@_open
+@_pread
+@_pthread_main_np
+@_pthread_mutex_lock
+@_pthread_mutex_unlock
+@_pthread_once
+@_qsort
+@_read
+@_realloc
+@_sel_getName
+@_semaphore_create
+@_sigaction
+@_signal
+@_strcmp
+@_strcpy
+@_strlen
+@_strncmp
+@_strnlen
+@_syscall
+@_task_for_pid
+@_task_info
+@_task_threads
+@_thread_create_running
+@_thread_resume
+@_thread_suspend
+@_vm_copy
+@_vm_deallocate
+@_vm_region_recurse_64
+@_vm_remap
+_substitute_
+open_image
+kclose_image
+wdlopen_in_pid
+interpose_imports
+hook_
+strerror
+ind_private_syms
+ree_created_imp
+objc_message
+functions
+GetImageByName
+FindSymbol
+Hook
+Function
+mory
+ssageEx
+(((((44$$$484,<,88
+84hd8
+9(((((,40$$(4808048
+((((((44$$$484,<,8
+SubFindSymbol
+SubGetImageByName
+SubHookFunction
+SubHookMemory
+SubHookMessageEx
+_substitute_close_image
+_substitute_dlopen_in_pid
+_substitute_find_private_syms
+_substitute_free_created_imp
+_substitute_hook_functions
+_substitute_hook_objc_message
+_substitute_interpose_imports
+_substitute_open_image
+_substitute_strerror
+_NDR_record
+___error
+___sigaction
+___snprintf_chk
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+__dyld_get_image_header
+__dyld_get_image_name
+__dyld_get_image_vmaddr_slide
+__dyld_image_count
+_abort
+_asprintf
+_bzero
+_calloc
+_class_getInstanceMethod
+_class_getMethodImplementation
+_class_getName
+_class_getSuperclass
+_class_replaceMethod
+_close
+_dlclose
+_dlerror
+_fprintf
+_free
+_fwrite
+_getenv
+_getpagesize
+_mach_msg2_internal
+_mach_port_allocate
+_mach_port_deallocate
+_mach_port_insert_right
+_mach_task_self_
+_mach_thread_self
+_mach_vm_allocate
+_mach_vm_deallocate
+_mach_vm_read_overwrite
+_mach_vm_remap
+_mach_vm_write
+_malloc
+_memcmp
+_memcpy
+_memset
+_method_getTypeEncoding
+_mig_dealloc_reply_port
+_mig_get_reply_port
+_mig_put_reply_port
+_mmap
+_mprotect
+_open
+_pread
+_pthread_main_np
+_pthread_mutex_lock
+_pthread_mutex_unlock
+_pthread_once
+_qsort
+_read
+_realloc
+_sel_getName
+_semaphore_create
+_sigaction
+_signal
+_strcmp
+_strcpy
+_strlen
+_strncmp
+_strnlen
+_syscall
+_task_for_pid
+_task_info
+_task_threads
+_thread_create_running
+_thread_resume
+_thread_suspend
+_vm_copy
+_vm_deallocate
+_vm_page_mask
+_vm_page_size
+_vm_region_recurse_64
+_vm_remap
+dyld_stub_binder
+/Users/gitlab/builds/JvkhZZgY/0/sbingner/substitute-package/substitute/./lib/darwin/
+find-syms.c
+/Users/gitlab/builds/JvkhZZgY/0/sbingner/substitute-package/substitute/out/lib/darwin/find-syms.o
+_dyld_get_all_image_infos
+_dyld_get_all_image_infos_once
+_find_syms_raw
+_inspect_dyld
+_open_shared_cache_file_once
+_oscf_try_dir
+_OUTLINED_FUNCTION_0
+_dyld_get_all_image_infos_once.cold.1
+_substitute_open_image.cold.1
+_substitute_open_image.cold.2
+_substitute_open_image.cold.3
+_inspect_dyld.cold.1
+_inspect_dyld.cold.2
+_all_image_infos_once
+_dyld_inspect_once
+_s_open_cache_once
+__MergedGlobals
+_dyld_hdr
+inject.c
+/Users/gitlab/builds/JvkhZZgY/0/sbingner/substitute-package/substitute/out/lib/darwin/inject.o
+interpose.c
+/Users/gitlab/builds/JvkhZZgY/0/sbingner/substitute-package/substitute/out/lib/darwin/interpose.o
+_try_bind_section
+_substitute_interpose_imports.cold.1
+_substitute_interpose_imports.cold.2
+_try_bind_section.cold.1
+_try_bind_section.cold.2
+_try_bind_section.cold.3
+objc-asm.S
+/Users/gitlab/builds/JvkhZZgY/0/sbingner/substitute-package/substitute/out/lib/darwin/objc-asm.o
+_remap_start
+objc.c
+/Users/gitlab/builds/JvkhZZgY/0/sbingner/substitute-package/substitute/out/lib/darwin/objc.o
+_get_trampoline
+_dereference
+_free_trampoline
+_substitute_hook_objc_message.cold.1
+_get_trampoline.cold.1
+_free_trampoline.cold.1
+_tramp_mutex
+_tramp_free_page_list
+read.c
+/Users/gitlab/builds/JvkhZZgY/0/sbingner/substitute-package/substitute/out/lib/darwin/read.o
+_read_leb128
+substrate-compat.c
+/Users/gitlab/builds/JvkhZZgY/0/sbingner/substitute-package/substitute/out/lib/darwin/substrate-compat.o
+SubHookFunction.cold.1
+SubHookFunction.cold.2
+SubHookMemory.cold.1
+SubHookMemory.cold.2
+SubHookMessageEx.cold.1
+execmem.c
+/Users/gitlab/builds/JvkhZZgY/0/sbingner/substitute-package/substitute/out/lib/darwin/execmem.o
+_manual_sigreturn
+_manual_mmap
+_manual_mprotect
+_manual_mach_msg
+_manual_thread_self
+_execmem_alloc_unsealed
+_execmem_seal
+_execmem_free
+_execmem_foreign_write_with_pc_patch
+_compare_dsts
+_segfault_handler
+___htab_key_lookup_mach_port_t
+/Users/gitlab/builds/JvkhZZgY/0/sbingner/substitute-package/substitute/./lib/cbit/
+vec.c
+/Users/gitlab/builds/JvkhZZgY/0/sbingner/substitute-package/substitute/out/lib/cbit/vec.o
+_vec_realloc_internal_as_necessary
+/Users/gitlab/builds/JvkhZZgY/0/sbingner/substitute-package/substitute/./lib/
+jump-dis.c
+/Users/gitlab/builds/JvkhZZgY/0/sbingner/substitute-package/substitute/out/lib/jump-dis.o
+_jump_dis_main
+_jump_dis_branch
+transform-dis.c
+/Users/gitlab/builds/JvkhZZgY/0/sbingner/substitute-package/substitute/out/lib/transform-dis.o
+_transform_dis_main
+_transform_dis_pcrel
+_transform_dis_branch
+_transform_dis_indirect_call
+_transform_dis_ret
+hook-functions.c
+/Users/gitlab/builds/JvkhZZgY/0/sbingner/substitute-package/substitute/out/lib/hook-functions.o
+_pc_callback
+strerror.c
+/Users/gitlab/builds/JvkhZZgY/0/sbingner/substitute-package/substitute/out/lib/strerror.o
+_inject_start_x86_64
+_inject_page_start
+_inject_start_i386
+_inject_start_arm
+_inject_start_arm64
+__dyld_private
+libsubstitute.dylib
+G%2#
+y_7W
+#fi(:k
+K16'GG@
+subject.CN
+^ZEz
+xPcJ6$M
+*`-E
+!p]\
+o+1{
+~Elf
+/\W5
+__auth_stubs
+__auth_got
+__auth_ptr
+ @SLm%
+9qa*
+rD9+
+rD9)
+C@9h
+,,,,,88(((8<80H0<<
+<8xl<
+<,,,,,084((,8<4<<8<
+,,,,,,88(((8<80H0<
+*5gCz
+tnK;\
+J9ALxAmFm
+HU9C
+hSiGW
+*ZY+I
+SK4>svJ
+LuS!
+3m78
+Rlo&
+:rmBOcr
+"8?'
+<81G
+7X^g

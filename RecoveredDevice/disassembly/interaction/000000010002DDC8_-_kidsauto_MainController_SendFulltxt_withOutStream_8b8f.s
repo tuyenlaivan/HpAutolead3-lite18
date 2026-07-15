@@ -1,0 +1,76 @@
+; source: E:\Code\Tools\HpAutolead3-lite18\RecoveredDevice\packages\Private_KidsAutov3_24.12.22~1-1+rootful_FakeInfoOptimized\rootfs\usr\bin\kidsdaemon
+; symbol: -[kidsauto_MainController SendFulltxt:withOutStream_8b8f:]
+; address: 0x10002DDC8
+; inferred-size: 284
+
+0x000000010002DDC8:	ldr      	x1, [x8, #0xdb0]
+0x000000010002DDCC:	adrp     	x2, #0x100133000
+0x000000010002DDD0:	add      	x2, x2, #0xae0
+0x000000010002DDD4:	adrp     	x3, #0x100136000
+0x000000010002DDD8:	add      	x3, x3, #0xa80
+0x000000010002DDDC:	bl       	#0x100105778
+0x000000010002DDE0:	mov      	w8, #1
+0x000000010002DDE4:	stur     	w8, [x29, #-0x24]
+0x000000010002DDE8:	b        	#0x10002e264
+0x000000010002DDEC:	adrp     	x8, #0x10014f000
+0x000000010002DDF0:	ldr      	x0, [x8, #0x800]
+0x000000010002DDF4:	adrp     	x8, #0x10014d000
+0x000000010002DDF8:	ldr      	x1, [x8, #0x368]
+0x000000010002DDFC:	bl       	#0x100105778
+0x000000010002DE00:	ldur     	x8, [x29, #-0xb8]
+0x000000010002DE04:	ldr      	x0, [x8, #0x20]
+0x000000010002DE08:	adrp     	x8, #0x10014d000
+0x000000010002DE0C:	ldr      	x1, [x8, #0x348]
+0x000000010002DE10:	adrp     	x2, #0x100152000
+0x000000010002DE14:	add      	x2, x2, #0xdc8
+0x000000010002DE18:	bl       	#0x100105778
+0x000000010002DE1C:	ldur     	x8, [x29, #-0xb8]
+0x000000010002DE20:	ldr      	x0, [x8, #0x30]
+0x000000010002DE24:	bl       	#0x1001057cc
+0x000000010002DE28:	stur     	x0, [x29, #-0x30]
+0x000000010002DE2C:	adrp     	x0, #0x100134000
+0x000000010002DE30:	add      	x0, x0, #0xcc0
+0x000000010002DE34:	bl       	#0x1001057cc
+0x000000010002DE38:	stur     	x0, [x29, #-0x38]
+0x000000010002DE3C:	adrp     	x8, #0x10014f000
+0x000000010002DE40:	ldr      	x0, [x8, #0x850]
+0x000000010002DE44:	adrp     	x8, #0x10014c000
+0x000000010002DE48:	ldr      	x1, [x8, #0xec8]
+0x000000010002DE4C:	bl       	#0x100105778
+0x000000010002DE50:	mov      	x29, x29
+0x000000010002DE54:	bl       	#0x1001057f0
+0x000000010002DE58:	stur     	x0, [x29, #-0x40]
+0x000000010002DE5C:	ldur     	x0, [x29, #-0x40]
+0x000000010002DE60:	ldur     	x2, [x29, #-0x38]
+0x000000010002DE64:	adrp     	x8, #0x10014c000
+0x000000010002DE68:	ldr      	x1, [x8, #0xed0]
+0x000000010002DE6C:	bl       	#0x100105778
+0x000000010002DE70:	tbnz     	w0, #0, #0x10002dea0
+0x000000010002DE74:	b        	#0x10002de78
+0x000000010002DE78:	ldur     	x0, [x29, #-0x40]
+0x000000010002DE7C:	ldur     	x2, [x29, #-0x38]
+0x000000010002DE80:	adrp     	x8, #0x10014d000
+0x000000010002DE84:	ldr      	x1, [x8, #0x4f8]
+0x000000010002DE88:	mov      	w8, #1
+0x000000010002DE8C:	and      	w3, w8, #1
+0x000000010002DE90:	mov      	x5, #0
+0x000000010002DE94:	mov      	x4, x5
+0x000000010002DE98:	bl       	#0x100105778
+0x000000010002DE9C:	b        	#0x10002dea0
+0x000000010002DEA0:	ldur     	x0, [x29, #-0x30]
+0x000000010002DEA4:	adrp     	x8, #0x10014c000
+0x000000010002DEA8:	ldr      	x1, [x8, #0xbb0]
+0x000000010002DEAC:	adrp     	x2, #0x100132000
+0x000000010002DEB0:	add      	x2, x2, #0xf40
+0x000000010002DEB4:	bl       	#0x100105778
+0x000000010002DEB8:	tbnz     	w0, #0, #0x10002decc
+0x000000010002DEBC:	b        	#0x10002dec0
+0x000000010002DEC0:	ldur     	x8, [x29, #-0x30]
+0x000000010002DEC4:	cbnz     	x8, #0x10002df60
+0x000000010002DEC8:	b        	#0x10002decc
+0x000000010002DECC:	adrp     	x8, #0x10014f000
+0x000000010002DED0:	ldr      	x0, [x8, #0x930]
+0x000000010002DED4:	bl       	#0x1001056d0
+0x000000010002DED8:	sub      	x8, x29, #0x48
+0x000000010002DEDC:	str      	x8, [sp, #0xc0]
+0x000000010002DEE0:	stur     	x0, [x29, #-0x48]

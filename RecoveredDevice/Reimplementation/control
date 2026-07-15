@@ -1,0 +1,7 @@
+Package: com.recovered.kidsdaemon
+Name: Recovered Device Protocol Service
+Version: 0.2.0
+Architecture: iphoneos-arm
+Description: TCP, HTTP, RFB and SpringBoard IPC compatibility service for validation.
+Maintainer: Recovery Workspace
+Section: Utilities

@@ -1,0 +1,17 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net472</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+    <AssemblyName>InteropHarness</AssemblyName>
+    <LangVersion>preview</LangVersion>
+    <Nullable>disable</Nullable>
+    <!-- Bien dich TRUC TIEP file nguon that de test dung code khoi phuc, khong copy. -->
+    <NoWarn>CS0618;CS0219;CS0414;CS0649</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="..\..\..\RecoveredSource\AutoLead\DeviceCommunicator.cs" />
+    <Compile Include="..\..\..\RecoveredSource\AutoLead\StateObject.cs" />
+    <Compile Include="..\..\..\RecoveredSource\AutoLead\IDeviceConnectDelegate.cs" />
+  </ItemGroup>
+</Project>

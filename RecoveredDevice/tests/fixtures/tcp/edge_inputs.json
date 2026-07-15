@@ -1,0 +1,35 @@
+{
+  "group": "edge_inputs",
+  "requires_explicit_enable": true,
+  "cases": [
+    {
+      "id": "empty_subfolder",
+      "command": "GetSubFolder",
+      "payload": "",
+      "expect": {"type": "any"},
+      "evidence": "empty payload branch"
+    },
+    {
+      "id": "missing_subfolder",
+      "command": "GetSubFolder",
+      "payload": "/path-that-does-not-exist",
+      "expect": {"type": "any"},
+      "evidence": "filesystem error branch"
+    },
+    {
+      "id": "unicode_and_equals_text",
+      "command": "send",
+      "response_name": "sendtext",
+      "payload": "fixture=Tiếng Việt=✓",
+      "expect": {"type": "one_of", "values": ["done", "true"]},
+      "evidence": "UTF-16LE and first-equals framing boundary"
+    },
+    {
+      "id": "invalid_touch_payload",
+      "command": "touch",
+      "payload": "x",
+      "expect": {"type": "one_of", "values": ["error", "invalid", "false"]},
+      "evidence": "input validation branch"
+    }
+  ]
+}

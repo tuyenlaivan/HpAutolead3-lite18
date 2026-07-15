@@ -1,0 +1,28 @@
+{
+  "group": "interaction",
+  "requires_explicit_enable": true,
+  "cases": [
+    {
+      "id": "touch",
+      "command": "touch",
+      "payload": "100 200",
+      "expect": {"type": "one_of", "values": ["done", "true"]},
+      "evidence": "interaction dispatcher and Windows Command.touch"
+    },
+    {
+      "id": "swipe",
+      "command": "swipe",
+      "payload": "100 500 100 100 0.5",
+      "expect": {"type": "one_of", "values": ["done", "true"]},
+      "evidence": "kidsauto_MainController Anna_Swipe*"
+    },
+    {
+      "id": "send_text",
+      "command": "send",
+      "response_name": "sendtext",
+      "payload": "fixture-text",
+      "expect": {"type": "one_of", "values": ["done", "true"]},
+      "evidence": "kidsauto_MainController sendtext_be46:"
+    }
+  ]
+}

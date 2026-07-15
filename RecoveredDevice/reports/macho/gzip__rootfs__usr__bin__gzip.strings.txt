@@ -1,0 +1,807 @@
+__PAGEZERO
+__TEXT
+__text
+__stubs
+__cstring
+__const
+__unwind_info
+__DATA_CONST
+__got
+__DATA
+__data
+__common
+__bss
+__LINKEDIT
+/usr/lib/dyld
+@rpath/libiosexec.1.dylib
+/usr/lib/libSystem.B.dylib
+/usr/lib
+hi)8
+hI*8#
+j)8_
+J*8?
+ji(8J}
+jI)87
+hi)8_
+jj(8?
+jJ)8
+j(8j~
+3*6=
+J(8?
+j(8?
+J)8s
+@yJ/
+@yI#
+jJj8
+@iwx(#
+{(xIi7x
+RiJh8
+jJj8I
+aJi8
+kJk8J%
+liwx
+[-xhi7x
+yX?A(
+4(#@
+@i|x+9@
+{+xIi<xh_
+)y#A)
+li|x
+[-xhi<x
+QaJh8
+XiB(
+@9fhb8
+ @9e
+(@9d
+@9D 
+ Z`x
+9@za
+T,ik8M%@
+Tkly
+*l)@
+jm8J
+TP-@
+!@Q(
+T)!@
+<!,`n
+<!,`n!i
+)a@9)
+?i(x
+jyhx)
+QA9(i
+)QA9
+H8yX
+(smX
+hqmX
+fmXH{h
+h_mX
+hYmX
+qP9?
+HOmX
+Rhk:8Z
+4h'D
+h.mX
+?!@q
+5heH7
+H"mX
+T* m
+T!C@
+J(8<
+QA9h
+Ti'D
+4h*D
+lXQ;
+lX ;
+zxX)
+aA9)
+7hRA9
+cxX)
+lXiRA9
+A))}@
+BxX)
+UvlX
+JIAyJ
+_!@q
+T*5x
+`ij8
+uij8
+Ii8!
+4J#D
+ ih8
+4ih84
+WlXiW
+IVlX
+hQlX
+`ii8!
+`Ij8
+`Ii8
+ Ih8
+lij8
+vij8
+h3lX
+tij8
+%lXI%
+qA9?
+ ih8"
+ ih8/
+ ih89
+xwXj
+*lA*
+K3}@
+hj81
+kXkx
+@99'
+)Ytx)
+@y7'
+)Ysx
+K;8h
+9(4[
+Kz8i
+9(,[
+S*i(x
+RKYmxn
+NY-x
+i(xC
+(i*8
+Likx)
+RMilxk
+TX^w
+4)}@
+kj-x-
+jj6xj3
+Liw8Hih8
+Hi<8|
+"D))}@
+Bibx 
+ipx1
+y)xk
+-@x?
+Ninx
+<kv8
+qM9h
+SH;G
+ai*8
+yl}@
+qQ9,
+y,x+
+i+xK
+\9ky
+i+8?
+T*|@
+hlxM
+ip8?
+T!J.
+zRy!
+TLcD
+:q@y_O
+RjF:
+@y)}
+Hy9%
+RjF;
+J{8a
+:q@y_;
+a@9?
+J78J
+(3Q9h
+JjJ}
+@8-ylx
+-y,xk
+Rm%@x
+Y.xP!
+KYkxl%
+R1hl8
+4EYqx
+4lx%x
+TDy1x
+IBjX
+)?jX
+Q\}@
+*{}@
+lij8l
+8iyix?
+y3xH
+i38s
+jJi8
+)aE9J
+ik*8
+hkwX
+9@yJ
+!@9*
+ kh8
+j(8?!@qA
+6H7D
+R5i5
+mii8N
+iX,!
+R,|J
+i)8-$
+li(8
+R*i(8
+SUnY
+9hni
+hJ*x
+kJ)8
+wJ*8
+AqA&
+hJ*8w
+RjJ)8
+jJ(8?
+hUiX
+kj)8
+kJ*8
++!HJI
+kJ*8?
+lJ)8
+hJ*8
+(aHJI
+hJ*8?
+ThJ)8
+kJ)8_
+hJ)8_
+hJ*8_
+7h"@y
+h"@y
+5h"@yH
+i"@y?
+Th.@
+P6`J
+6h.@
+l@)Y
+@9?]
+E)j}@
+U@9h
+)@qA
+Mik8
+j`8!
+ThB@
+T`B@
+TiJ@
+9z&@
+Rh.@
+9hB@
+yjxk
+Rh!@
+Th:@
+jih8)
+TiB@
+5iB@
+5hB@
+)ih8)U
+!@9s
+4i.@
+R|"@
+7u6@
+Ru6@
+9z*@
+T  i
+T!@a
+TA9a
+@9))
+5v6@
+8hj@
+Rz*@
+(6hZ@
+Tz*@
+ji8_
+(ku8
+Thj@
+4k.@
+Tm.@
+T|"@
+T{:@
+Ri"@
+Rv6@
+TvB@
+5h.@
+Tiz(
+"*#y 
+Tqzq
+Thz{
+bad pack level
+.exe
+GZIP
+%s: %s: non-option in GZIP environment variable
+%s: warning: GZIP environment variable is deprecated; use an alias or script
+%s: -b operand is not an integer
+%s: -Z not supported in this version
+%s: 
+-%c: 
+--%s: 
+option not valid in GZIP environment variable
+%s: option --ascii ignored on this system
+%s: invalid suffix '%s'
+stdin
+ascii
+to-stdout
+stdout
+decompress
+uncompress
+force
+help
+keep
+list
+license
+no-name
+name
+-presume-input-tty
+quiet
+silent
+synchronous
+recursive
+suffix
+test
+verbose
+version
+fast
+best
+bits
+rsyncable
+Try `%s --help' for more information.
+Compress or uncompress FILEs (by default, compress FILES in-place).
+Mandatory arguments to long options are mandatory for short options too.
+  -c, --stdout      write on standard output, keep original files unchanged
+  -d, --decompress  decompress
+  -f, --force       force overwrite of output file and compress links
+  -h, --help        give this help
+  -k, --keep        keep (don't delete) input files
+  -l, --list        list compressed file contents
+  -L, --license     display software license
+  -n, --no-name     do not save or restore the original name and timestamp
+  -N, --name        save or restore the original name and timestamp
+  -q, --quiet       suppress all warnings
+  -r, --recursive   operate recursively on directories
+      --rsyncable   make rsync-friendly archive
+  -S, --suffix=SUF  use suffix SUF on compressed files
+      --synchronous synchronous output (safer if system crashes, but slower)
+  -t, --test        test compressed file integrity
+  -v, --verbose     verbose mode
+  -V, --version     display version number
+  -1, --fast        compress faster
+  -9, --best        compress better
+With no FILE, or when FILE is -, read standard input.
+Report bugs to <bug-gzip@gnu.org>.
+Usage: %s [OPTION]... [FILE]...
+%s %s
+Copyright (C) 2023 Free Software Foundation, Inc.
+Copyright (C) 1993 Jean-loup Gailly.
+This is free software.  You may redistribute copies of it under the terms of
+the GNU General Public License <https://www.gnu.org/licenses/gpl.html>.
+There is NO WARRANTY, to the extent permitted by law.
+Written by Jean-loup Gailly.
+%s: compressed data not %s a terminal. Use -f to force %scompression.
+For help, type: %s -h
+read from
+written to
+standard input
+%s: %s: %s
+%s: %s: unknown method %d -- not supported
+%s: %s is encrypted -- not supported
+%s: %s has flags 0x%x -- not supported
+%s: %s: MTIME %lu out of range for this platform
+%s: %s: extra field of %u bytes ignored
+corrupted input -- file name too large
+%s: %s: header checksum 0x%04x != computed checksum 0x%04x
+%s: %s: not in gzip format
+%s: %s: decompression OK, trailing zero bytes ignored
+%s: %s: decompression OK, trailing garbage ignored
+%s: %s is a directory -- ignored
+%s: %s is not a directory or a regular file - ignored
+%s: %s is set-user-ID on execution - ignored
+%s: %s is set-group-ID on execution - ignored
+%s: %s has the sticky bit set - file ignored
+%s: %s has %lu other link%s -- file ignored
+%s: %s compressed to %s
+ -- %s %s
+created
+replaced with
+%s: %s: file name too long
+.taz
+.tgz
+%s: %s/%s: pathname too long
+%s: %s: unknown suffix -- ignored
+.tar
+%s: %s already has %s suffix -- unchanged
+%s: %s: warning, name truncated
+name too short
+can't recover suffix
+internal error in shorten_name
+%s: %s already exists;
+ do you wish to overwrite (y or n)? 
+not overwritten
+%s: timestamp restored
+store
+compr
+pack 
+lzh  
+defla
+method  crc     date  time  
+%*.*s %*.*s  ratio uncompressed_name
+compressed
+uncompressed
+                            
+ (totals)
+%5s %08lx 
+%s%3d %02d:%02d 
+??? ?? ??:?? 
+Bad table
+%s: %s: warning, unknown flags 0x%x
+%s: %s: compressed with %d bits, can only handle %d bits
+corrupt input.
+corrupt input. Use zcat to recover some data.
+invalid compressed data--length error
+invalid compressed data -- Huffman code bit length out of range
+too many leaves in Huffman tree
+too few leaves in Huffman tree
+invalid compressed data -- unexpected end of file
+%s: %s: not a valid zip file
+%s: %s: first entry not deflated or stored -- use unzip
+%s: %s: encrypted file -- use unzip
+invalid compressed data--format violated
+len %lu, siz %lu
+invalid compressed data--length mismatch
+internal error, invalid method
+%s: %s: invalid compressed data--crc error
+%s: %s: invalid compressed data--length error
+%s: %s has more than one entry--rest ignored
+%s: %s has more than one entry -- unchanged
+%s: memory_exhausted
+%s: %s: warning: %s
+unexpected end of file
+%5.1f%%
+file timestamp out of range for gzip format
+%s: %s: file size changed while zipping
+1.13
+%s: invalid option -- '%c'
+%s: option requires an argument -- '%c'
+POSIXLY_CORRECT
+%s: option '%s%s' is ambiguous
+%s: option '%s%s' is ambiguous; possibilities:
+ '%s%s'
+%s: unrecognized option '%s%s'
+%s: option '%s%s' doesn't allow an argument
+%s: option '%s%s' requires an argument
+Success
+(NULL)
+ab:cdfhH?klLmMnNqrS:tvVZ123456789
+MGiI
+Unknown error %d
+{A{{L{W
+G6GG+G
+%+.2d
+?{Q}<
+UUUUUU
+__DefaultRuneLocale
+___chkstk_darwin
+___error
+___maskrune
+___memcpy_chk
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+___stdoutp
+___strcat_chk
+___strcpy_chk
+___tolower
+_abort
+_atoi
+_bzero
+_calloc
+_clock_gettime
+_close
+_closedir
+_dirfd
+_exit
+_fchmod
+_fchown
+_fclose
+_fcntl
+_fdatasync
+_fdopendir
+_fflush
+_fileno
+_flockfile
+_fpurge
+_free
+_frexp
+_fseek
+_fstat
+_fstatat
+_fsync
+_funlockfile
+_futimens
+_fwrite
+_getchar
+_getenv
+_isatty
+_ldexp
+_localtime
+_lseek
+_lstat
+_malloc
+_memcmp
+_memcpy
+_memmove
+_memset
+_memset_pattern16
+_nl_langinfo
+_open
+_openat
+_opendir
+_putc
+_qsort
+_raise
+_read
+_readdir
+_realloc
+_sigaction
+_signal
+_sigprocmask
+_snprintf
+_sprintf
+_stat
+_stpcpy
+_strchr
+_strcmp
+_strcpy
+_strcspn
+_strerror
+_strlen
+_strncmp
+_strrchr
+_strspn
+_unlink
+_unlinkat
+_utime
+_utimensat
+_wcrtomb
+_write
+rpl_printf
+Version
+exit_code
+header_bytes
+vasnprintf
+yesno
+getopt_internal_r
+mh_execute_header
+bort_gzip
+dd_envopt
+init
+reverse
+windup
+lock_start
+ytes_
+heck_zipfile
+lear_bufs
+_block
+tally
+_buf
+eflate
+isplay_ratio
+up_safer
+_safer
+utimens
+lush_
+print_off
+reading
+seterr
+e_read
+l_inbuf
+nish_up_gzip
+block
+outbuf
+window
+time
+l_signbitl
+zip_
+base_name
+error
+ile_size
+flate
+size
+ast_component
+evel
+xbits
+ethod
+at_safer
+dir_safer
+intf_
+ogram_name
+etchargs
+rexp
+parse
+llocarray
+sync
+calloc
+getopt_
+lstat
+malloc
+realloc
+vfprintf
+lose
+dopendir
+flush
+seeko
+tello
+rintf
+urge
+internal
+long
+enat
+rerror
+nlink
+ave_orig_name
+nd_bits
+t_cloexec_flag
+amsavedir
+rror_override
+start
+ime_stamp
+o_stdout
+pack
+_crc
+pdcrc
+arning
+indow
+rite_
+alloc_die
+palloc
+strdup
+unlink
+<h$t(@
+H8xP
+_Version
+__getopt_internal_r
+__mh_execute_header
+_abort_gzip
+_add_envopt
+_bi_init
+_bi_reverse
+_bi_windup
+_block_start
+_bytes_in
+_bytes_out
+_check_zipfile
+_clear_bufs
+_copy
+_copy_block
+_ct_init
+_ct_tally
+_d_buf
+_deflate
+_display_ratio
+_dup_safer
+_exit_code
+_fd_safer
+_fdutimens
+_file_read
+_fill_inbuf
+_finish_up_gzip
+_flush_block
+_flush_outbuf
+_flush_window
+_fprint_off
+_freading
+_fseterr
+_getcrc
+_gettime
+_gl_signbitl
+_gzip_base_name
+_gzip_error
+_header_bytes
+_ifd
+_ifile_size
+_ifname
+_inbuf
+_inflate
+_inptr
+_insize
+_last_component
+_level
+_main
+_maxbits
+_method
+_ofd
+_ofname
+_open_safer
+_openat_safer
+_opendir_safer
+_outbuf
+_outcnt
+_prev
+_printf_fetchargs
+_printf_frexp
+_printf_frexpl
+_printf_parse
+_program_name
+_quiet
+_read_buf
+_read_buffer
+_read_error
+_reallocarray
+_rpl_calloc
+_rpl_fclose
+_rpl_fcntl
+_rpl_fdopendir
+_rpl_fflush
+_rpl_fprintf
+_rpl_fpurge
+_rpl_free
+_rpl_frexpl
+_rpl_fseeko
+_rpl_ftello
+_rpl_getopt_internal
+_rpl_getopt_long
+_rpl_lstat
+_rpl_malloc
+_rpl_openat
+_rpl_optarg
+_rpl_opterr
+_rpl_optind
+_rpl_realloc
+_rpl_stat
+_rpl_strerror
+_rpl_unlink
+_rpl_unlinkat
+_rpl_utime
+_rpl_vfprintf
+_rsync
+_save_orig_name
+_send_bits
+_set_cloexec_flag
+_streamsavedir
+_strerror_override
+_strlwr
+_strstart
+_test
+_time_stamp
+_to_stdout
+_unlzh
+_unlzw
+_unpack
+_unzip
+_unzip_crc
+_updcrc
+_vasnprintf
+_warning
+_window
+_write_buf
+_write_error
+_xalloc_die
+_xcalloc
+_ximalloc
+_xirealloc
+_xpalloc
+_xrealloc
+_xstrdup
+_xunlink
+_yesno
+_zip
+radr://5614542
+gzip
+gG%56
+,}"u
+'k&+k
+4Y<m
+vY8M
+%R6few
+mgH;{
+t:6y
+7Me~
+I@~5
+2}x9
+{*u:
+(IWX
+subject.CN
+j<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>platform-application</key>
+<true/>
+<key>com.apple.private.security.no-container</key>
+<key>com.apple.private.skip-library-validation</key>
+</dict>
+</plist>
+platform-application
+'com.apple.private.security.no-container
+)com.apple.private.skip-library-validation

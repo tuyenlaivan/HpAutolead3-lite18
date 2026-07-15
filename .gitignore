@@ -1,0 +1,35 @@
+# ================= HpAutolead recovery — .gitignore =================
+# Repo CHI chua source khoi phuc: RecoveredSource/ va RecoveredDevice/.
+# Moi thu khac o thu muc goc (binary tool goc, .recovery-tools, file du lieu/nhay cam) KHONG commit.
+
+# --- Mac dinh: bo qua tat ca o root, chi cho phep 2 tree source + .gitignore ---
+/*
+!/.gitignore
+!/RecoveredSource/
+!/RecoveredDevice/
+
+# --- Build outputs (.NET) ---
+RecoveredSource/bin/
+RecoveredSource/obj/
+RecoveredDevice/tests/interop/bin/
+RecoveredDevice/tests/interop/obj/
+
+# --- Theos / iOS build artifacts (tai tao bang build_arm64.ps1) ---
+RecoveredDevice/Reimplementation/.theos/
+RecoveredDevice/Reimplementation/obj/
+RecoveredDevice/Reimplementation/packages/
+
+# --- Python cache ---
+__pycache__/
+*.pyc
+
+# --- Binary blob lon, TAI TAO DUOC → khong commit ---
+# packages/: 32 .deb da giai nen; tai tao tu ../Add_Soucre bang tools/extract_debs.py
+RecoveredDevice/packages/
+# installer/: Cai_Deb_Iphone.exe + ban giai nen (~58M binary ben thu ba)
+RecoveredDevice/installer/
+
+# --- OS / editor ---
+Thumbs.db
+.DS_Store
+*.user

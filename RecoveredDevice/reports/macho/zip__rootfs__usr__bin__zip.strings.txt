@@ -1,0 +1,2011 @@
+__PAGEZERO
+__TEXT
+__text
+__stubs
+__stub_helper
+__const
+__cstring
+__unwind_info
+__DATA_CONST
+__got
+__DATA
+__la_symbol_ptr
+__data
+__common
+__bss
+__LINKEDIT
+/usr/lib/dyld
+/usr/lib/libbz2.1.0.dylib
+/usr/lib/libSystem.B.dylib
+Rxn(
+X@y(
+jyhx)
+_z"r
+TH{i
+jy89
+_@yh
+T!C@
+ysN@
+hh8?)
+Sl.0
+Uo.p
+R@y(
+iR@y
+v@yi
+Ta:@
+sW8(
+Bz`Z
+Fz`0
+3X8I
+SX8j
+sX8(
+SY8(
+yI=p
+TaZ@y
+Ta^@yA
+:R-0
+4h"@
+_A9(
+gA9I
+oA9I
+wA9j
+Z@yH[
+^@yH_
+r@yHs
+CA9*
+h(8K
+v@y4
+R@y4
+V@y4
+yvZ@y4
+yv^@y4
+9vr@y4
+yv&@
+uR@y
+RxZ@y8
+4y2@
+xZ@y8
+v^@y6
+4s6@
+{@9I
+T(=@
+v@yh
+T`:@
+yhv@y
+V@yk
+V@yh
+R@yh
+v@yhv
+R@yhR
+V@yiV
+TaB@
+Z@y!
+IS@y(
+4A+@
+5U+@
+9U;@
+8H;@
+IS@y*
+i)8@S@y
+Thzy
+jh8?
+@y(}
+Tiv@y
+hr@y
+RhJ48i
+4sB(
+QjJi8_i
+TsB4
+9`*@
+TwV@y
+wV@ya.@
+xV@ywZ@y
+wZ@ya2@
+zZ@yhV@y
+wZ@y
+hV@yh
+4`.@
+hZ@y
+Tb.@
+cV@y
+cZ@y
+5i&A9
+hR@yiV@y
+4`*@
+??Hk
+Ta*@
+yhV@y
+*XhZ
+Xa"@
+?!(k
+hv@yh
+hV@y(
+Ta"@
+@9x=
+([*X
+h[*X
+HY*X
+(Y*X
+@9?A
+h"@9i&@9(
+i*@9j.@9I
+i2@9j6@9I
+j:@9k>@9j
+Tijh8
+ii8j
+Q)}@
+Ikh8
+_K(8
+Jki8J
+Jki8_
+ji8_
+mjh8
+j(88
+k(8 
+jji8_
+THik
+@9hU
+ih8)
+T`j(
+-@8?
+@8?q
+Lih8k
+ijw8
+4ijw8
+jaJJJ
+NaLJ
+LaLJ
+)!KJ
+j38s
++cZJk
+ij8o
+/cZJ
+i*8J
+.cLJ
+aKJk
+H!IJ
+SaNJs
+ijh8
+;@yH
+j(8!
+!@q(
+4a.@
+bZ@y
+iV@y
+i)8h.@
+iV@y(
+9h.@
+kV@yj
+9j.@
+Sj.@
+jV@yH
+jV@yI
+Si.@
+jZ@y)
+jV@y
+hV@y
+yhZ@y
+T@}@
+)@z`
+)!@QI
+!N@k
+!N`k
+Nih8Aid8
+`X`x
+3kkx
+S{*x)k+x
+Jl8k%
+3klx-9
+S[-x)k,x)
+Jk8j
+S{*x)k+xv
+3klx
+S[+x)k,x
+@y)y
+!@y)
+%@y)
+)@y)
+-@y)
+1@y)
+5@yI
+Minx
+Oi.x
+Hi)8
+hg'X
+*J!@y)
+y%{4
+RQ((P
+haxB
+h!xA
+h`x!
+h x@
+)G'X(
+X4X6Y4
+W4XL
+iI*8)}
+S*GB
+ii*8
++N4XL
+ii*8i
+I4X5J4
+H4XL
+kC4XL
+SjFB
+ ?4Xv?4
+=4XL
+Rv;4
+ii*8)
+TjFB
+i"8o
+TPyo
+hsxS
+hfx_
+hfx'
+Tu~@
+hwxWy
+hvxVy
+i&x_
+iqxc
+-@x_ ,k
+jqx#
+H)8i~
+3Ih8
+UYux
+yij8
+Hyj"
+*I(8J}
+*I(8
+ai*8()
+Qimx
+Pi-x
+y--B
+y-xm
+i-xm
+-j/8
+NCim
+T)-B
+M)@iJ
+?!@q
+THSB
+@yHSB
+@yj"
+Kilong option '%s' ambiguous
+long option '%s' not supported
+option %s not negatable
+option %s requires a value
+option %s does not allow a value
+option %s requires one character value
+option %s requires number value
+short option '%c' not supported
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+ABCDEFGHIJKLMNOPabcdefghijklmnopQRSTUVWXqrstuvwx
+MGiI
+Copyright (c) 1990-2008 Info-ZIP - Type '%s "-L"' for software license.
+This is %s %s (%s), by Info-ZIP.
+Currently maintained by E. Gordon.  Please send bug reports to
+the authors using the web page at www.info-zip.org; see README for details.
+Latest sources and executables are at ftp://ftp.info-zip.org/pub/infozip,
+as of above date; see http://www.info-zip.org/ for other sites.
+Encryption notice:
+The encryption code of this program is not copyrighted and is
+put in the public domain.  It was originally written in Europe
+and, to the best of our knowledge, can be freely distributed
+in both source and object forms from any country, including
+the USA under License Exception TSU of the U.S. Export
+Administration Regulations (section 740.13(e)) of 6 June 2002.
+Copyright (c) 1990-2008 Info-ZIP.  All rights reserved.
+For the purposes of this copyright and license, "Info-ZIP" is defined as
+the following set of individuals:
+   Mark Adler, John Bush, Karl Davis, Harald Denker, Jean-Michel Dubois,
+   Jean-loup Gailly, Hunter Goatley, Ed Gordon, Ian Gorman, Chris Herborth,
+   Dirk Haase, Greg Hartwig, Robert Heath, Jonathan Hudson, Paul Kienitz,
+   David Kirschbaum, Johnny Lee, Onno van der Linden, Igor Mandrichenko,
+   Steve P. Miller, Sergio Monesi, Keith Owens, George Petrov, Greg Roelofs,
+   Kai Uwe Rommel, Steve Salisbury, Dave Smith, Steven M. Schweda,
+   Christian Spieler, Cosmin Truta, Antoine Verheijen, Paul von Behren,
+   Rich Wales, Mike White
+This software is provided "as is," without warranty of any kind, express
+or implied.  In no event shall Info-ZIP or its contributors be held liable
+for any direct, indirect, incidental, special or consequential damages
+arising out of the use of or inability to use this software.
+Permission is granted to anyone to use this software for any purpose,
+including commercial applications, and to alter it and redistribute it
+freely, subject to the above disclaimer and the following restrictions:
+    1. Redistributions of source code (in whole or in part) must retain
+       the above copyright notice, definition, disclaimer, and this list
+       of conditions.
+    2. Redistributions in binary form (compiled executables and libraries)
+       must reproduce the above copyright notice, definition, disclaimer,
+       and this list of conditions in documentation and/or other materials
+       provided with the distribution.  The sole exception to this condition
+       is redistribution of a standard UnZipSFX binary (including SFXWiz) as
+       part of a self-extracting archive; that is permitted without inclusion
+       of this license, as long as the normal SFX banner has not been removed
+       from the binary or disabled.
+    3. Altered versions--including, but not limited to, ports to new operating
+       systems, existing ports with new graphical interfaces, versions with
+       modified or added functionality, and dynamic, shared, or static library
+       versions not from Info-ZIP--must be plainly marked as such and must not
+       be misrepresented as being the original source or, if binaries,
+       compiled from the original source.  Such altered versions also must not
+       be misrepresented as being Info-ZIP releases--including, but not
+       limited to, labeling of the altered versions with the names "Info-ZIP"
+       (or any variation thereof, including, but not limited to, different
+       capitalizations), "Pocket UnZip," "WiZ" or "MacZip" without the
+       explicit permission of Info-ZIP.  Such altered versions are further
+       prohibited from misrepresentative use of the Zip-Bugs or Info-ZIP
+       e-mail addresses or the Info-ZIP URL(s), such as to imply Info-ZIP
+       will provide support for the altered versions.
+    4. Info-ZIP retains the right to use the names "Info-ZIP," "Zip," "UnZip,"
+       "UnZipSFX," "WiZ," "Pocket UnZip," "Pocket Zip," and "MacZip" for its
+       own source and binary releases.
+zip I/O error: %s
+zip error: %s (%s)
+attempting to restore %s to its previous state
+%s%s
+zip warning: %s%s
+Verify password: 
+Enter password: 
+stderr is not a tty
+new zip file left as: 
+was replacing split file
+store
+compress-1
+compress 1
+compress-2
+compress 2
+compress-3
+compress 3
+compress-4
+compress 4
+compress-5
+compress 5
+compress-6
+compress 6
+compress-7
+compress 7
+compress-8
+compress 8
+compress-9
+compress 9
+adjust-sfx
+adjust self extractor offsets
+temp-path
+dir to use for temp archive
+entry-comments
+add comments for each entry
+delete
+delete entries from archive
+display-bytes
+display running bytes
+display-counts
+display running file count
+display-dots
+display dots as process each file
+display-globaldots
+display dots for archive instead of files
+dot-size
+set progress dot size - default 10M bytes
+display-usize
+display uncompressed size in bytes
+display-volume
+display volume (disk) number
+no-dir-entries
+no entries for dirs themselves (-x */)
+difference-archive
+create diff archive with changed/new files
+encrypt
+encrypt entries, ask for password
+fix mostly intact archive (try first)
+fixfix
+try harder to fix archive (not as reliable)
+fifo
+read Unix FIFO (zip will wait on open pipe)
+filesync
+add/delete entries to make archive match OS
+freshen
+freshen existing archive entries
+force-descriptors
+force data descriptors as if streaming
+grow
+grow existing archive instead of replace
+help
+more-help
+extended help
+include
+include only files matching patterns
+junk-paths
+strip paths and just store file names
+junk-sfx
+strip self extractor from archive
+DOS-names
+force use of 8.3 DOS names
+to-crlf
+convert text file line ends - LF->CRLF
+from-crlf
+convert text file line ends - CRLF->LF
+logfile-path
+log to log file at path (default overwrite)
+log-append
+append to existing log file
+log-info
+include informational messages in log
+license
+display license
+move
+add files to archive then delete files
+not used
+must-match
+error if in file not matched/not readable
+suffixes
+suffixes to not compress: .gz:.zip
+no-wild
+no wildcards during add or update
+latest-time
+use latest entry time as archive time
+output-file
+set out zipfile different than in zipfile
+paths
+store paths
+password
+encrypt entries, option value is password
+quiet
+recurse-paths
+recurse down listed paths
+recurse-patterns
+recurse current dir and match patterns
+regex
+allow [list] matching (regex)
+split-size
+do splits, set split size (-s=0 no splits)
+split-pause
+pause while splitting to select destination
+split-verbose
+be verbose about creating splits
+split-bell
+when pause for next split ring bell
+show-command
+show command line
+show-debug
+show debug
+show-files
+show files to operate on and exit
+show-options
+show options
+from-date
+exclude before date
+before-date
+include before date
+test
+test updates before replacing archive
+unzip-command
+unzip command to use, name is added to end
+update
+update existing entries and add new
+copy-entries
+select from archive instead of file system
+verbose
+display additional information
+version
+(if no other args) show version information
+wild-stop-dirs
+* stops at /, ** includes any /
+exclude
+exclude files matching patterns
+strip-extra
+-X- keep all ef, -X strip but critical ef
+symlinks
+store symbolic links
+archive-comment
+ask for archive comment
+compression-method
+compression method
+names-stdin
+get file names from stdin, one per line
+ZIPOPT
+specify just one action
+option -ds (--dot-size) has bad size:  '%s'
+dot size must be at least 32 KB:  '%s'
+-mm not supported, Must_Match is -MM
+do not specify both -r and -R
+bad split size:  '%s'
+minimum split size is 64 KB:  '%s'
+%4d-%2d-%2d
+%2d%2d%4d
+invalid date entered for -t option - use mmddyyyy or yyyy-mm-dd
+invalid date entered for -tt option - use mmddyyyy or yyyy-mm-dd
+deflate
+bzip2
+valid compression methods are:  store, deflate, bzip2
+unknown compression method found:  
+Option -Z (--compression-method):  unknown method
+can't use -- before archive name
+was processing arguments
+sd: Zipfile name '%s'
+can't read input (-) and filenames (-@) both from stdin
+no such option ID: %ld
+was getting encryption password
+zero length password not allowed
+was verifying encryption password
+password verification failed
+sd: Command line read
+command line:
+'%s'  
+ %-2s  %-18s %-4s %-3s %-30s
+long
+description
+----
+-----------
+ %-2s  %-18s 
+%-4s 
+list
+char
+%-3s 
+%-30s
+logpath
+.log
+could not open logfile '%s'
+---------
+Zip log opened %s
+command line arguments:
+"%s" 
+archive name must end in .zip for splits
+--out path must be different than in path: %s
+can't use --diff (-DF) with fix (-F or -FF)
+-U (--copy) requires -O (--out)
+fix options -F and -FF require --out:
+                     zip -F indamagedarchive --out outfixedarchive
+fix options require --out
+no other actions allowed when fixing archive (-F or -FF)
+-DF (--diff) requires -O (--out)
+can't use --diff (-DF) with -d or -U
+nothing to select from
+name not matched: 
+can't use - and -@ together
+sd: Zipping to stdout
+missing suffix list
+invalid option(s) used with -d; ignored.
+can't set method, move, recurse, or comments with copy mode.
+can't use -y with -k, -y ignored
+can't use -F with -A, -F ignored
+can't use -FF with -A, -FF ignored
+can't use -T on stdout, -T ignored
+can't create split archive while fixing or adjusting
+can't create split archive with -d or -g or on stdout
+can't use -d, -f, -u, -U, or -g with filesync -FS
+can't use -d, -f, -u, -U, or -g on stdout
+Fix archive (-F) - assume mostly intact archive
+Fix archive (-FF) - salvage what can
+sd: Reading archive
+sd: Open zip file and create temp file (-FF)
+sd: Creating new zip file (-FF)
+allocating temp filename
+ziXXXXXX
+sd: Writing central directory (-FF)
+zip file empty
+was replacing the original zip file
+Total %ld entries (
+ bytes)
+Done %s
+Could not get info for input split: 
+splitsize = 
+ not found or empty
+sd: Scanning archive entries
+not in archive: 
+sd: Scanning files
+current directory for -R
+sd: Applying filters
+sd: Checking dups
+cannot repeat names in zip file
+was processing list of files
+sd: Scanning files to update
+zip diagnostic: %s %s
+up to date
+missing or early
+sd: fcount = %u
+Scanning files 
+Archive contains:
+Would Delete:
+Would Freshen:
+Would Copy:
+Would Add/Update:
+  %s
+Total %s entries (%s bytes)
+try: zip
+ . -i
+Archive is current
+sd: Open zip file and create temp file
+cannot grow split archive
+sd: Creating new zip file
+could not open archive to read
+sd: Adding spanning/splitting signature at top of archive
+sd: Going through old zip file
+freshening: %s
+      ok: %s
+updating: %s
+ current: %s
+could not read local entry information: 
+was zipping %s
+was copying %s
+could not open for reading: 
+file and directory with the same name: 
+will just copy entry over: 
+ skipping: %s
+ copying: %s
+user requested abort
+(try -F to attempt to fix)
+could not seek in output file
+bad - skipping: 
+deleting: %s
+sd: Zipping up new entries
+was adding files to zip file
+  adding: %s
+zip warning
+zip warning: %s
+zip warning: Not all files were readable
+  files/entries read:  %lu
+ (%s bytes)
+  skipped:  %lu
+sd: Get comment if any
+was reading comment lines
+Enter comment for %s:
+current zip file comment is:
+was setting comments to null
+enter new zip file comment (end with .):
+sd: Writing central directory
+total bytes=%s, compressed=%s -> %d%% savings
+sd: Writing end of central directory
+sd: Replacing old zip file
+sd: Setting file type
+planned 
+ bytes, actual 
+Zip %s (%s). Usage:
+zip [-options] [-b path] [-t mmddyyyy] [-n suffixes] [zipfile list] [-xi list]
+  The default action is to add or replace zipfile entries from list, which
+  can include the special name - to compress standard input.
+  If zipfile and list are omitted, zip compresses stdin to stdout.
+  -f   freshen: only changed files  -u   update: only changed or new files
+  -d   delete entries in zipfile    -m   move into zipfile (delete OS files)
+  -r   recurse into directories     -j   junk (don't record) directory names
+  -0   store only                   -l   convert LF to CR LF (-ll CR LF to LF)
+  -1   compress faster              -9   compress better
+  -q   quiet operation              -v   verbose operation/print version info
+  -c   add one-line comments        -z   add zipfile comment
+  -@   read names from stdin        -o   make zipfile as old as latest entry
+  -x   exclude the following names  -i   include only the following names
+  -F   fix zipfile (-FF try harder) -D   do not add directory entries
+  -A   adjust self-extracting exe   -J   junk zipfile prefix (unzipsfx)
+  -T   test zipfile integrity       -X   eXclude eXtra file attributes
+  -y   store symbolic links as the link instead of the referenced file
+  -e   encrypt                      -n   don't compress these suffixes
+  -h2  show more help
+July 5th 2008
+USE_EF_UT_TIME       (store Universal Time)
+SYMLINK_SUPPORT      (symbolic links supported)
+STORE_UNIX_UIDs_GIDs (store UID/GID sizes/values using new extra field)
+UIDGID_16BIT         (old Unix 16-bit UID/GID extra field also used)
+Zip special compilation options:
+BZIP2_SUPPORT        (bzip2 library version %.32s)
+    bzip2 code and library copyright (c) Julian R Seward
+    (See the bzip2 license for terms of use)
+[encryption, version %d.%d%s of %s] (modified for Zip 3)
+05 Jan 2007
+Zip environment options:
+%16s:  %s
+[none]
+aborting
+zip file is empty, can't make it as old as latest entry
+zip file has only directories, can't make it as old as latest entry
+was deleting moved files and directories
+Extended Help for Zip
+See the Zip Manual for more detailed help
+Zip stores files in zip archives.  The default action is to add or replace
+zipfile entries.
+Basic command line:
+  zip options archive_name file file ...
+Some examples:
+  Add file.txt to z.zip (create z if needed):      zip z file.txt
+  Zip all files in current dir:                    zip z *
+  Zip files in current dir and subdirs also:       zip -r z .
+Basic modes:
+ External modes (selects files from file system):
+        add      - add new files/update existing files in archive (default)
+  -u    update   - add new files/update existing files only if later date
+  -f    freshen  - update existing files only (no files added)
+  -FS   filesync - update if date or size changed, delete if no OS match
+ Internal modes (selects entries in archive):
+  -d    delete   - delete files from archive (see below)
+  -U    copy     - select files in archive to copy (use with --out)
+Basic options:
+  -r        recurse into directories (see Recursion below)
+  -m        after archive created, delete original files (move into archive)
+  -j        junk directory names (store just file names)
+  -q        quiet operation
+  -v        verbose operation (just "zip -v" shows version information)
+  -c        prompt for one-line comment for each entry
+  -z        prompt for comment for archive (end with just "." line or EOF)
+  -@        read names to zip from stdin (one path per line)
+  -o        make zipfile as old as latest entry
+Syntax:
+  The full command line syntax is:
+    zip [-shortopts ...] [--longopt ...] [zipfile [path path ...]] [-xi list]
+  Any number of short option and long option arguments are allowed
+  (within limits) as well as any number of path arguments for files
+  to zip up.  If zipfile exists, the archive is read in.  If zipfile
+  is "-", stream to stdout.  If any path is "-", zip stdin.
+Options and Values:
+  For short options that take values, use -ovalue or -o value or -o=value
+  For long option values, use either --longoption=value or --longoption value
+  For example:
+    zip -ds 10 --temp-dir=path zipfile path1 path2 --exclude pattern pattern
+  Avoid -ovalue (no space between) to avoid confusion
+  In particular, be aware of 2-character options.  For example:
+    -d -s is (delete, split size) while -ds is (dot size)
+  Usually better to break short options across multiple arguments by function
+    zip -r -dbdcds 10m -lilalf logfile archive input_directory -ll
+  All args after just "--" arg are read verbatim as paths and not options.
+    zip zipfile path path ... -- verbatimpath verbatimpath ...
+  Use -nw to also disable wildcards, so paths are read literally:
+    zip zipfile -nw -- "-leadingdashpath" "a[path].c" "path*withwildcard"
+  You may still have to escape or quote arguments to avoid shell expansion
+Wildcards:
+  Internally zip supports the following wildcards:
+    ?       (or %% or #, depending on OS) matches any single character
+    *       matches any number of characters, including zero
+    [list]  matches char in list (regex), can do range [ac-f], all but [!bf]
+  If port supports [], must escape [ as [[] or use -nw to turn off wildcards
+  For shells that expand wildcards, escape (\* or "*") so zip can recurse
+    zip zipfile -r . -i "*.h"
+  Normally * crosses dir bounds in path, e.g. 'a*b' can match 'ac/db'.  If
+   -ws option used, * does not cross dir bounds but ** does
+  For DOS and Windows, [list] is now disabled unless the new option
+  -RE       enable [list] (regular expression) matching
+  is used to avoid problems with file paths containing "[" and "]":
+    zip files_ending_with_number -RE foo[0-9].c
+Include and Exclude:
+  -i pattern pattern ...   include files that match a pattern
+  -x pattern pattern ...   exclude files that match a pattern
+  Patterns are paths with optional wildcards and match paths as stored in
+  archive.  Exclude and include lists end at next option, @, or end of line.
+    zip -x pattern pattern @ zipfile path path ...
+Case matching:
+  On most OS the case of patterns must match the case in the archive, unless
+  the -ic option is used.
+  -ic       ignore case of archive entries
+  This option not available on case-sensitive file systems.  On others, case
+  ignored when matching files on file system but matching against archive
+  entries remains case sensitive for modes -f (freshen), -U (archive copy),
+  and -d (delete) because archive paths are always case sensitive.  With
+  -ic, all matching ignores case, but it's then possible multiple archive
+  entries that differ only in case will match.
+End Of Line Translation (text files only):
+  -l        change CR or LF (depending on OS) line end to CR LF (Unix->Win)
+  -ll       change CR LF to CR or LF (depending on OS) line end (Win->Unix)
+  If first buffer read from file contains binary the translation is skipped
+Recursion:
+  -r        recurse paths, include files in subdirs:  zip -r a path path ...
+  -R        recurse current dir and match patterns:   zip -R a ptn ptn ...
+  Use -i and -x with either to include or exclude paths
+  Path root in archive starts at current dir, so if /a/b/c/file and
+   current dir is /a/b, 'zip -r archive .' puts c/file in archive
+Date filtering:
+  -t date   exclude before (include files modified on this date and later)
+  -tt date  include before (include files modified before date)
+  Can use both at same time to set a date range
+  Dates are mmddyyyy or yyyy-mm-dd
+Deletion, File Sync:
+  -d        delete files
+  Delete archive entries matching internal archive paths in list
+    zip archive -d pattern pattern ...
+  Can use -t and -tt to select files in archive, but NOT -x or -i, so
+    zip archive -d "*" -t 2005-12-27
+  deletes all files from archive.zip with date of 27 Dec 2005 and later
+  Note the * (escape as "*" on Unix) to select all files in archive
+  -FS       file sync
+  Similar to update, but files updated if date or size of entry does not
+  match file on OS.  Also deletes entry from archive if no matching file
+  on OS.
+    zip archive_to_update -FS -r dir_used_before
+  Result generally same as creating new archive, but unchanged entries
+  are copied instead of being read and compressed so can be faster.
+      WARNING:  -FS deletes entries so make backup copy of archive first
+Compression:
+  -0        store files (no compression)
+  -1 to -9  compress fastest to compress best (default is 6)
+  -Z cm     set compression method to cm:
+              store   - store without compression, same as option -0
+              deflate - original zip deflate, same as -1 to -9 (default)
+            if bzip2 is enabled:
+              bzip2 - use bzip2 compression (need modern unzip)
+Encryption:
+  -e        use standard (weak) PKZip 2.0 encryption, prompt for password
+  -P pswd   use standard encryption, password is pswd
+Splits (archives created as a set of split files):
+  -s ssize  create split archive with splits of size ssize, where ssize nm
+              n number and m multiplier (kmgt, default m), 100k -> 100 kB
+  -sp       pause after each split closed to allow changing disks
+      WARNING:  Archives created with -sp use data descriptors and should
+                work with most unzips but may not work with some
+  -sb       ring bell when pause
+  -sv       be verbose about creating splits
+      Split archives CANNOT be updated, but see --out and Copy Mode below
+Using --out (output to new archive):
+  --out oa  output to new archive oa
+  Instead of updating input archive, create new output archive oa.
+  Result is same as without --out but in new archive.  Input archive
+  unchanged.
+      WARNING:  --out ALWAYS overwrites any existing output file
+  For example, to create new_archive like old_archive but add newfile1
+  and newfile2:
+    zip old_archive newfile1 newfile2 --out new_archive
+  Cannot update split archive, so use --out to out new archive:
+    zip in_split_archive newfile1 newfile2 --out out_split_archive
+  If input is split, output will default to same split size
+  Use -s=0 or -s- to turn off splitting to convert split to single file:
+    zip in_split_archive -s 0 --out out_single_file_archive
+      WARNING:  If overwriting old split archive but need less splits,
+                old splits not overwritten are not needed but remain
+Copy Mode (copying from archive to archive):
+  -U        (also --copy) select entries in archive to copy (reverse delete)
+  Copy Mode copies entries from old to new archive with --out and is used by
+  zip when either no input files on command line or -U (--copy) used.
+    zip inarchive --copy pattern pattern ... --out outarchive
+  To copy only files matching *.c into new archive, excluding foo.c:
+    zip old_archive --copy "*.c" --out new_archive -x foo.c
+  If no input files and --out, copy all entries in old archive:
+    zip old_archive --out new_archive
+Streaming and FIFOs:
+  prog1 | zip -ll z -      zip output of prog1 to zipfile z, converting CR LF
+  zip - -R "*.c" | prog2   zip *.c files in current dir and stream to prog2 
+  prog1 | zip | prog2      zip in pipe with no in or out acts like zip - -
+  If Zip is Zip64 enabled, streaming stdin creates Zip64 archives by default
+   that need PKZip 4.5 unzipper like UnZip 6.0
+  WARNING:  Some archives created with streaming use data descriptors and
+            should work with most unzips but may not work with some
+  Can use -fz- to turn off Zip64 if input not large (< 4 GB):
+    prog_with_small_output | zip archive -fz-
+  Zip now can read Unix FIFO (named pipes).  Off by default to prevent zip
+  from stopping unexpectedly on unfed pipe, use -FI to enable:
+    zip -FI archive fifo
+Dots, counts:
+  -db       display running count of bytes processed and bytes to go
+              (uncompressed size, except delete and copy show stored size)
+  -dc       display running count of entries done and entries to go
+  -dd       display dots every 10 MB (or dot size) while processing files
+  -dg       display dots globally for archive instead of for each file
+    zip -qdgds 10m   will turn off most output except dots every 10 MB
+  -ds siz   each dot is siz processed where siz is nm as splits (0 no dots)
+  -du       display original uncompressed size for each entry as added
+  -dv       display volume (disk) number in format in_disk>out_disk
+  Dot size is approximate, especially for dot sizes less than 1 MB
+  Dot options don't apply to Scanning files dots (dot/2sec) (-q turns off)
+Logging:
+  -lf path  open file at path as logfile (overwrite existing file)
+  -la       append to existing logfile
+  -li       include info messages (default just warnings and errors)
+Testing archives:
+  -T        test completed temp archive with unzip before updating archive
+  -TT cmd   use command cmd instead of 'unzip -tqq' to test archive
+             On Unix, to use unzip in current directory, could use:
+               zip archive file1 file2 -T -TT "./unzip -tqq"
+             In cmd, {} replaced by temp archive path, else temp appended.
+             The return code is checked for success (0 on Unix)
+Fixing archives:
+  -F        attempt to fix a mostly intact archive (try this first)
+  -FF       try to salvage what can (may get more but less reliable)
+  Fix options copy entries from potentially bad archive to new archive.
+  -F tries to read archive normally and copy only intact entries, while
+  -FF tries to salvage what can and may result in incomplete entries.
+  Must use --out option to specify output archive:
+    zip -F bad.zip --out fixed.zip
+  Use -v (verbose) with -FF to see details:
+    zip reallybad.zip -FF -v --out fixed.zip
+  Currently neither option fixes bad entries, as from text mode ftp get.
+Difference mode:
+  -DF       (also --dif) only include files that have changed or are
+             new as compared to the input archive
+  Difference mode can be used to create incremental backups.  For example:
+    zip --dif full_backup.zip -r somedir --out diff.zip
+  will store all new files, as well as any files in full_backup.zip where
+  either file time or size have changed from that in full_backup.zip,
+  in new diff.zip.  Output archive not excluded automatically if exists,
+  so either use -x to exclude it or put outside what is being zipped.
+DOS Archive bit (Windows only):
+  -AS       include only files with the DOS Archive bit set
+  -AC       after archive created, clear archive bit of included files
+      WARNING: Once the archive bits are cleared they are cleared
+               Use -T to test the archive before the bits are cleared
+               Can also use -sf to save file list before zipping files
+Show files:
+  -sf       show files to operate on and exit (-sf- logfile only)
+  -su       as -sf but show escaped UTF-8 Unicode names also if exist
+  -sU       as -sf but show escaped UTF-8 Unicode names instead
+  Any character not in the current locale is escaped as #Uxxxx, where x
+  is hex digit, if 16-bit code is sufficient, or #Lxxxxxx if 24-bits
+  are needed.  If add -UN=e, Zip escapes all non-ASCII characters.
+Unicode:
+  If compiled with Unicode support, Zip stores UTF-8 path of entries.
+  This is backward compatible.  Unicode paths allow better conversion
+  of entry names between different character sets.
+  New Unicode extra field includes checksum to verify Unicode path
+  goes with standard path for that entry (as utilities like ZipNote
+  can rename entries).  If these do not match, use below options to
+  set what Zip does:
+      -UN=Quit     - if mismatch, exit with error
+      -UN=Warn     - if mismatch, warn, ignore UTF-8 (default)
+      -UN=Ignore   - if mismatch, quietly ignore UTF-8
+      -UN=No       - ignore any UTF-8 paths, use standard paths for all
+  An exception to -UN=N are entries with new UTF-8 bit set (instead
+  of using extra fields).  These are always handled as Unicode.
+  Normally Zip escapes all chars outside current char set, but leaves
+  as is supported chars, which may not be OK in path names.  -UN=Escape
+  escapes any character not ASCII:
+    zip -sU -UN=e archive
+  Can use either normal path or escaped Unicode path on command line
+  to match files in archive.
+  Zip now stores UTF-8 in entry path and comment fields on systems
+  where UTF-8 char set is default, such as most modern Unix, and
+  and on other systems in new extra fields with escaped versions in
+  entry path and comment fields for backward compatibility.
+  Option -UN=UTF8 will force storing UTF-8 in entry path and comment
+  fields:
+      -UN=UTF8     - store UTF-8 in entry path and comment fields
+  This option can be useful for multi-byte char sets on Windows where
+  escaped paths and comments can be too long to be valid as the UTF-8
+  versions tend to be shorter.
+  Only UTF-8 comments on UTF-8 native systems supported.  UTF-8 comments
+  for other systems planned in next release.
+Self extractor:
+  -A        Adjust offsets - a self extractor is created by prepending
+             the extractor executable to archive, but internal offsets
+             are then off.  Use -A to fix offsets.
+  -J        Junk sfx - removes prepended extractor executable from
+             self extractor, leaving a plain zip archive.
+More option highlights (see manual for additional options and details):
+  -b dir    when creating or updating archive, create the temp archive in
+             dir, which allows using seekable temp file when writing to a
+             write once CD, such archives compatible with more unzips
+             (could require additional file copy if on another device)
+  -MM       input patterns must match at least one file and matched files
+             must be readable or exit with OPEN error and abort archive
+             (without -MM, both are warnings only, and if unreadable files
+             are skipped OPEN error (18) returned after archive created)
+  -nw       no wildcards (wildcards are like any other character)
+  -sc       show command line arguments as processed and exit
+  -sd       show debugging as Zip does each step
+  -so       show all available options on this system
+  -X        default=strip old extra fields, -X- keep old, -X strip most
+  -ws       wildcards don't span directory boundaries in paths
+bad flag to add_filter
+null pattern to add_filter
+missing file after @
+%c pattern file '%s'
+adding filter
+was creating pattern list
+cannot write zip file to terminal
+adding file
+building command string for testing archive
+unzip -t 
+-qq 
+test of %s FAILED
+original files unmodified
+test of %s OK
+%lu>%lu: 
+%3ld/%3ld 
+[%4s
+/%4s] 
+-%4s] 
+   /    
+     /      
+available options:
+.zip
+extra field copy
+reading archive fseek: 
+Did not find entry for 
+reading local entry: 
+reading entry
+Local Version Needed (%d) does not match CD (%d): 
+Local Entry Flag does not match CD: 
+Local Entry CRC does not match CD: 
+No .zip file found
+        
+(If all you have are splits (.z01, .z02, ...) and no .zip, try -FF)
+Illegal host system mapping in local header:  %d
+Skipping:  
+Illegal PK version mapping in local header:  %d
+Unrecognized compression method in local header:  %d
+Local Version Needed To Extract does not match CD: 
+Local Entry name does not match CD: 
+out of memory in zipcopy
+ copying: %s 
+Could not find split
+aborting: 
+seek failed on output file
+no end of stream entry found: 
+rewinding and scanning for later entries
+entry truncated: 
+expected compressed/stored size %s, actual %s
+zip diagnostic: deleting file %s
+error deleting 
+deleting directory %s (if empty)                
+if archive to fix is split archive, need to provide
+      path of the last split with .zip extension,
+      even if it doesn't exist (zip will ask for splits)
+could not open input archive: 
+input file requires Zip64 support: 
+unable to seek in input file 
+Missing end (EOCDR) signature - either this archive
+                     is not readable or the end is damaged
+End record (EOCDR) only %s bytes - assume truncated
+End record (EOCDR) has bad disk numbers - ignoring EOCDR
+zipfile comment truncated - ignoring
+ Found end record (EOCDR) - says expect %lu splits
+ Found end record (EOCDR) - says expect single disk archive
+  Found archive comment
+Is this a single-disk archive?  (y/n): 
+  Assuming single-disk archive
+Scanning for entries...
+could not find split: 
+user ended reading - closing archive
+skipping disk %lu ...
+EOCDR found (%2lu %6s)...
+Zip64 EOCDR found (%2lu %6s)...
+Zip64 EOCDL found (%2lu %6s)...
+ Local (%2lu %6s):
+reading central directory
+Entry after central directory found (%2lu %6s)...
+Central Directory found...
+ Cen   (%2lu %6s): 
+reading central directory: 
+bad archive - error reading central directory
+skipping this entry...
+zero-length name for entry #
+error reading entry:  
+local (%lu) and cen (%lu) crc mismatch
+writing archive seek: 
+Error rewriting local header
+write archive seek: 
+seek after local: 
+no local entry: %s
+  Found spanning marker, but did not expect split (multi-disk) archive...
+  Found spanning marker - expected as this is split (multi-disk) archive...
+  Found spanning marker - could be split archive...
+unexpected signature 
+%02x 
+on disk %lu at %s
+skipping this signature...
+made by version %d.%d on system type %d: 
+needs unzip %d.%d on system type %d: 
+local flags = 0x%04x, central = 0x%04x: 
+undefined bits used in flags = 0x%04x: 
+unknown compression method %u: 
+starts on disk %lu: 
+unknown internal attributes = 0x%04x: 
+could not open input archive
+bad archive - missing end signature
+(If downloaded, was binary mode used?  If not, the
+ archive may be scrambled and not recoverable)
+Can't use -F to fix (try -FF)
+missing end signature--probably not a zip file (did you
+remember to use binary mode when you transferred it?)
+(if you are trying to read a damaged archive try -F)
+Adjusting split archives not yet supported
+cannot update a split archive (use --out option)
+must use --out when fixing an archive
+could not seek back to start of central directory: 
+(try -FF)
+central dir not where expected - could not adjust offsets
+could not seek back to Zip64 EOCDL: 
+found Zip64 signature - this may be a Zip64 archive
+Need PKZIP 4.5 or later compatible zip
+Set ZIP64_SUPPORT in Zip 3
+Zip entry offsets appear off by %s bytes - correcting...
+Zip entry offsets do not need adjusting
+bad archive - could not seek back to Zip64 EOCDL: 
+reading archive: 
+bad archive - unexpected signature 
+unexpected signature on disk %lu at %s
+archive not in correct format: 
+(try -F to attempt recovery)
+central directory header signature on disk %lu at %s
+could not allocate memory: scanzipf_reg
+expected %s entries but found %s
+append_ulong_to_mem
+append_ushort_to_mem
+append_string_to_mem
+extra fields copy
+unexpected error on zip file
+last %s o %s
+seek wrap - zip file too big to write
+has binary so -l ignored
+has binary so -ll ignored
+-l used on binary file - corrupted?
+-ll used on binary file - corrupted?
+could not read input file: 
+ file size changed while zipping 
+can't rewrite method
+zip -0 not supported for I/O on pipes or devices
+ s=%s, actual=%s 
+incorrect compressed size
+(in=%s) (out=%s)
+ (bzipped %d%%)
+ (deflated %d%%)
+ (stored 0%%)
+output buffer too small for in-memory compression
+write error on zip file
+bzlib bzCompressEnd failed
+overflow in byte count
+allocating zlib/bzlib file-I/O buffers
+unexpected bzlib compress error %d
+error writing to zipfile
+zlib deflateReset failed
+cannot initialize bzlib compress
+bzlib bzCompressInit failure (%d)
+Cannot select stdin when selecting archive entries
+zip diagnostic: %scluding %s
+  first full name: %s
+ second full name: %s
+                     
+name in zip file repeated: %s
+                     this may be a result of using -j
+empty name without -j or -r
+excluding %s
+file matches zip file -- skipping
+ replace: can't open %s
+ fcopy: write error
+seek failed reading descriptor
+skipping split file: 
+split path
+(current directory)
+Could not find:
+Hit c      (change path to where this split file is)
+    q      (abort archive - quit)
+ or ENTER  (continue with this split): 
+    s      (skip this split)
+ or ENTER  (try reading this split again): 
+    e      (end this archive - no more splits)
+    z      (look for .zip split - the last split)
+Enter path where this split is (ENTER = same dir, . = current dir)
+Could not find or open
+Found:  %s
+Opening disk %d
+Hit ENTER to write to default path of
+or enter a new directory path (. for cur dir) and hit ENTER
+Path (or hit ENTER to continue): 
+Writing to:
+base path
+More than 99999 splits needed
+z%02lu
+Closing split 
+Could not write split
+Not enough space to write split
+Not enough room on disk
+'%s' (%s)
+'%s'
+Can't get memory for arguments
+Unable to read empty number in ReadNumString
+Unable to read number (must start with digit): 
+Number too long to read (8 characters max): 
+Normal successful completion
+Unexpected end of zip file
+FORM
+Zip file structure invalid
+Out of memory
+LOGIC
+Internal logic error
+Entry too big to split, read, or write
+NOTE
+Invalid comment format
+TEST
+Zip file invalid, could not spawn unzip, or wrong unzip
+ABORT
+Interrupted
+TEMP
+Temporary file failure
+READ
+Input file read failure
+NONE
+Nothing to do!
+NAME
+Missing or empty zip file
+WRITE
+Output file write failure
+CREAT
+Could not create output file
+PARMS
+Invalid command arguments
+OPEN
+File not found or no read permission
+COMPERR
+Not supported
+ZIP64
+Attempt to read unsupported Zip64 archive
+.Z:.zip:.zoo:.arc:.lzh:.arj
+/dev/tty
+(line too long--try again)
+Reading FIFO (Named Pipe): 
+ignoring FIFO (Named Pipe) - use -FI to read: 
+ignoring special file: 
+filetime
+fstat(stdin)
+set_extra_field
+Compiled with %s for Unix (%s)%s.
+gcc 4.2.1 Compatible Apple LLVM 11.0.3 (clang-1103.0.32.59)
+Mac OS X
+fatal error (code %d) in bzip2 library
+bad pack level
+block vanished
+`VA`GBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBSBp0p0RARARARARARARARARARARARARARARARARARARARAREp p
+SBSBp
+@__DefaultRuneLocale
+@___chkstk_darwin
+@___stack_chk_guard
+@___stderrp
+@___stdinp
+@___stdoutp
+@dyld_stub_binder
+@_BZ2_bzCompress
+@_BZ2_bzCompressEnd
+@_BZ2_bzCompressInit
+@_BZ2_bzlibVersion
+@___error
+@___maskrune
+@___sprintf_chk
+@___stack_chk_fail
+@___strcat_chk
+@___strcpy_chk
+@___strncat_chk
+@___toupper
+@_asctime
+@_atoi
+@_bzero
+@_chmod
+@_clearerr
+@_close
+@_closedir
+@_exit
+@_fclose
+@_fdopen
+@_feof
+@_ferror
+@_fflush
+@_fgets
+@_fileno
+@_fopen
+@_fprintf
+@_fputc
+@_fputs
+@_fread
+@_free
+@_fseek
+@_fstat
+@_ftell
+@_fwrite
+@_getc
+@_getenv
+@_getpid
+@_isatty
+@_localtime
+@_lstat
+@_malloc
+@_memcpy
+@_memset
+@_mkstemp
+@_mktime
+@_open
+@_opendir
+@_perror
+@_printf
+@_putc
+@_putchar
+@_puts
+@_qsort
+@_rand
+@_read
+@_readdir
+@_readlink
+@_realloc
+@_rename
+@_rewind
+@_rmdir
+@_setvbuf
+@_signal
+@_srand
+@_sscanf
+@_stat
+@_strchr
+@_strcmp
+@_strcpy
+@_strerror
+@_strlen
+@_strncmp
+@_strncpy
+@_strrchr
+@_strstr
+@_system
+@_tcgetattr
+@_tcsetattr
+@_time
+@_tzset
+@_ungetc
+@_unlink
+@_utime
+_mh_execute_header
+DisplayNumString
+WriteNumString
+Echo
+message
+warn
+copy
+64_eocd_
+ file
+"beg
+cr_passwd
+vargs
+able_permute
+name_split
+place
+curse
+wlicense
+can_
+kip_
+ekable
+arch
+fileattr
+filetype
+new_unix_extra_field
+extra_field
+sname
+tch_start
+#x_chain_length
+earch
+ood_
+in_split_path
+crc_table
+xtra_field
+f_ut_ztime
+heck_dup
+lose_split
+urrent_
+enbeg
+right
+nondup_extra_fields
+args
+only
+file_size
+lush_
+expel
+ree_args
+seekable
+ound
+local
+zipfile
+ercent
+count
+central
+xtended
+otal_
+nslate_eol
+text_buf
+outbuf
+block
+i_init
+ytes_
+efore
+lock_start
+compress_free
+internal_error
+evel
+inkput
+_archive_name
+name
+_match_case
+ewname
+amecmp
+ice_match
+ubledash_ends_options
+time
+2unixtime
+se_descriptors
+pper
+x2dostime
+code_
+ymlnk
+hexp
+letedir
+flate
+troy
+write
+sk_for_split_
+bbrevmatch
+djust
+llow_
+fter
+read_path
+write_path
+ut_split_path
+ption
+sert_arg
+it_upper
+match
+ow_files
+pand_args
+tra_fields
+to_stdout
+attributes
+zofft
+uzofft
+eadNumString
+decrypt_byte
+update_keys
+init_keys
+head
+note
+iles
+rstart
+arg_count
+olume_label
+bose
+on_local
+nfolines
+_32_tab
+init
+free
+ngest_match
+tally
+ptions
+split_archive
+hput
+terns
+thod
+rnames
+ff_mode
+_wild
+_splits
+put_seekable
+_path
+ecial
+lit_
+mismatch
+escape_all
+start
+last
+elay
+ot_time
+start_
+entries_this_disk
+disk
+offset
+lay_
+empty_archive
+ld_stop_at_dir
+ndow
+this_disk
+current_disk
+good
+usize
+size
+counts
+bytes
+globaldots
+volume
+so_far
+total
+files_so_far
+bytes_so_far
+prev_splits
+otal
+his_
+file
+append
+path
+line_started
+idden_files
+split_path
+disks
+cd_entries
+local_
+ disk
+ offset
+ tempname
+!offset
+split
+!entry
+method
+!size
+!bell
+_line_started
+_exists
+"unt
+ment
+"len
+_length
+_size
+_DisplayNumString
+_Echoff
+_Echon
+_Rcount
+_ReadNumString
+_WriteNumString
+__mh_execute_header
+_abbrevmatch
+_adjust
+_after
+_allow_empty_archive
+_allow_fifo
+_allow_regex
+_ask_for_split_read_path
+_ask_for_split_write_path
+_bad_bytes_so_far
+_bad_files_so_far
+_before
+_bfcopy
+_bfwrite
+_bi_init
+_block_start
+_bytes_prev_splits
+_bytes_so_far
+_bytes_this_entry
+_bytes_this_split
+_bytes_total
+_bz_compress_free
+_bz_internal_error
+_cd_entries_this_disk
+_cd_start_disk
+_cd_start_offset
+_cenbeg
+_check_dup
+_close_split
+_copy_args
+_copy_nondup_extra_fields
+_copy_only
+_copyright
+_crc32
+_crc_32_tab
+_crypthead
+_cryptnote
+_ct_init
+_ct_tally
+_current_disk
+_current_in_disk
+_current_in_offset
+_current_local_disk
+_current_local_file
+_current_local_offset
+_current_local_tempname
+_deflate
+_deletedir
+_des_crc
+_des_csize
+_des_good
+_des_usize
+_destroy
+_diff_mode
+_dirnames
+_display_bytes
+_display_counts
+_display_globaldots
+_display_usize
+_display_volume
+_dispose
+_dos2unixtime
+_dosify
+_dostime
+_dot_count
+_dot_size
+_doubledash_ends_options
+_enable_permute
+_encr_passwd
+_envargs
+_errbuf
+_error
+_ex2in
+_expand_args
+_extra_fields
+_fcopy
+_fcount
+_fexpel
+_ffile_size
+_filearg_count
+_filelist
+_files_so_far
+_files_total
+_filesync
+_filetime
+_filter
+_filter_match_case
+_filterlist
+_fix
+_flush_block
+_flush_outbuf
+_fnxt
+_found
+_free_args
+_fseekable
+_get_crc_table
+_get_ef_ut_ztime
+_get_extra_field
+_get_in_split_path
+_get_option
+_get_out_split_path
+_getfileattr
+_getnam
+_getp
+_good_bytes_so_far
+_good_match
+_head
+_hidden_files
+_icount
+_in2ex
+_in_file
+_in_path
+_in_split_path
+_init_upper
+_insert_arg
+_is_seekable
+_is_text_buf
+_isshexp
+_issymlnk
+_key
+_label
+_last
+_lastfile
+_lastfilter
+_level
+_linkput
+_lm_free
+_lm_init
+_logall
+_logfile
+_logfile_append
+_logfile_line_started
+_logfile_path
+_longest_match
+_lower
+_main
+_match_start
+_max_chain_length
+_mesg
+_mesg_line_started
+_method
+_msname
+_namecmp
+_newname
+_nice_match
+_no_wild
+_noisy
+_noisy_splits
+_options
+_out_path
+_output_seekable
+_pathput
+_patterns
+_pcount
+_percent
+_prev
+_prev_length
+_proc_archive_name
+_procname
+_putcentral
+_putend
+_putextended
+_putlocal
+_read_buf
+_read_split_archive
+_readlocal
+_readzipfile
+_recurse
+_rename_split
+_replace
+_scan_count
+_scan_delay
+_scan_dot_time
+_scan_last
+_scan_start
+_scan_started
+_search
+_seekable
+_set_extra_field
+_set_filetype
+_set_new_unix_extra_field
+_setfileattr
+_shmatch
+_show_files
+_skip_current_disk
+_skip_this_disk
+_special
+_split_bell
+_split_method
+_split_size
+_stamp
+_strstart
+_swlicense
+_tempath
+_tempname
+_tempzip
+_tempzn
+_total_cd_entries
+_total_disks
+_translate_eol
+_trash
+_unicode_escape_all
+_unicode_mismatch
+_unix2dostime
+_upper
+_use_descriptors
+_verbose
+_versinfolines
+_version_local
+_volume_label
+_wild_stop_at_dir
+_window
+_window_size
+_zcomlen
+_zcomment
+_zcount
+_zfiles
+_zfwrite
+_zip64_eocd_disk
+_zip64_eocd_offset
+_zip_attributes
+_zip_fuzofft
+_zip_fzofft
+_zip_to_stdout
+_zipbeg
+_zipcopy
+_ziperr
+_ziperrors
+_zipfile
+_zipfile_exists
+_zipmessage
+_zipmessage_nl
+_ziptyp
+_zipup
+_zipwarn
+_zp_decrypt_byte
+_zp_init_keys
+_zp_update_keys
+_zsearch
+_zsort
+_BZ2_bzCompress
+_BZ2_bzCompressEnd
+_BZ2_bzCompressInit
+_BZ2_bzlibVersion
+__DefaultRuneLocale
+___chkstk_darwin
+___error
+___maskrune
+___sprintf_chk
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+___stdinp
+___stdoutp
+___strcat_chk
+___strcpy_chk
+___strncat_chk
+___toupper
+_asctime
+_atoi
+_bzero
+_chmod
+_clearerr
+_close
+_closedir
+_exit
+_fclose
+_fdopen
+_feof
+_ferror
+_fflush
+_fgets
+_fileno
+_fopen
+_fprintf
+_fputc
+_fputs
+_fread
+_free
+_fseek
+_fstat
+_ftell
+_fwrite
+_getc
+_getenv
+_getpid
+_isatty
+_localtime
+_lstat
+_malloc
+_memcpy
+_memset
+_mkstemp
+_mktime
+_open
+_opendir
+_perror
+_printf
+_putc
+_putchar
+_puts
+_qsort
+_rand
+_read
+_readdir
+_readlink
+_realloc
+_rename
+_rewind
+_rmdir
+_setvbuf
+_signal
+_srand
+_sscanf
+_stat
+_strchr
+_strcmp
+_strcpy
+_strerror
+_strlen
+_strncmp
+_strncpy
+_strrchr
+_strstr
+_system
+_tcgetattr
+_tcsetattr
+_time
+_tzset
+_ungetc
+_unlink
+_utime
+dyld_stub_binder
+_freeup
+_help
+_version_info
+_handler
+_finish
+_add_filter
+_filterlist_to_patterns
+_add_name
+_check_zipfile
+_DisplayRunningStats
+_OUTLINED_FUNCTION_0
+_OUTLINED_FUNCTION_1
+_OUTLINED_FUNCTION_2
+_zbcmp
+_scanzipf_fixnew
+_zqcmp
+_ef_scan_ut_time
+_rqcmp
+_find_next_signature
+_zipoddities
+_file_read
+_fqcmp
+_fqcmpz
+_recmatch
+_fill_window
+_gen_codes
+_init_block
+_build_tree
+_copy_block
+_compress_block
+_bi_windup
+_send_tree
+_main.cold.1
+_main.cold.2
+_zipup.cold.1
+_long_op_ambig_err
+_long_op_not_sup_err
+_op_not_neg_err
+_op_req_val_err
+_op_no_allow_val_err
+_oco_req_val_err
+_num_req_val_err
+_sh_op_not_sup_err
+_crc_table
+_configuration_table
+_bl_order
+_help.text
+_help_extended.text
+__dyld_private
+_action
+_zipstate
+_zip_fzofft.fmt
+_zip_fuzofft.fmt
+_echofd
+_extra_lbits
+_extra_dbits
+_l_desc
+_d_desc
+_bl_desc
+_extra_blbits
+_ziperr.error_level
+_tempdir
+_comadd
+_junk_sfx
+_latest
+_test
+_unzip_path
+_zipedit
+_version_info.bz_opt_ver
+_version_info.bz_opt_ver2
+_version_info.bz_opt_ver3
+_sigbuf
+_file_binary
+_file_binary_final
+_ifile
+_isize
+_crc
+_f_obuf
+_f_ibuf
+_bzipInit
+_bstrm
+_file_outbuf
+_zipstatb
+_optionerrbuf
+_zip_fzofft.fzofft_buf
+_zip_fzofft.fzofft_index
+_zip_fuzofft.fuzofft_buf
+_zip_fuzofft.fuzofft_index
+_crypthead.calls
+_keys.0
+_keys.1
+_keys.2
+_sliding
+_max_lazy_match
+_lookahead
+_eofile
+_ins_h
+_file_type
+_file_method
+_cmpr_len_bits
+_cmpr_bytelen
+_static_dtree
+_base_length
+_length_code
+_base_dist
+_dist_code
+_bl_count
+_static_ltree
+_flags
+_flag_buf
+_last_flags
+_opt_len
+_static_len
+_dyn_ltree
+_dyn_dtree
+_l_buf
+_last_lit
+_d_buf
+_last_dist
+_flag_bit
+_out_buf
+_out_size
+_out_offset
+_flush_flg
+_bi_buf
+_bi_valid
+_bl_tree
+_heap
+_depth
+HMda
+Yvhy;=
+>!;MYx
+w=If
+2<-g
+QRqY=a7
+c99Xm
+h"!h
+ks(B
+gK8n-Vg
+LrBpC
+pI-H
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>platform-application</key>
+<true/>
+<key>com.apple.private.skip-library-validation</key>
+</dict>
+</plist>

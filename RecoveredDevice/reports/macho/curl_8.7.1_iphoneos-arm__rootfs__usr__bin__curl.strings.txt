@@ -1,0 +1,3030 @@
+__PAGEZERO
+__TEXT
+__text
+__stubs
+__const
+__cstring
+__unwind_info
+__DATA_CONST
+__got
+__DATA
+__data
+__bss
+__common
+__LINKEDIT
+/usr/lib/dyld
+/usr/lib/libcurl.4.dylib
+@rpath/libiosexec.1.dylib
+/usr/lib/libcares.2.dylib
+/usr/lib/libnghttp2.14.dylib
+/usr/lib/libidn2.0.dylib
+/usr/lib/librtmp.1.dylib
+/usr/lib/libgmp.10.dylib
+/usr/lib/libgnutls.30.dylib
+/usr/lib/libhogweed.6.dylib
+/usr/lib/libnettle.8.dylib
+/usr/lib/libssh2.1.dylib
+/usr/lib/libssl.3.dylib
+/usr/lib/libcrypto.3.dylib
+/usr/lib/libzstd.1.dylib
+/usr/lib/libbrotlidec.1.dylib
+/usr/lib/libz.1.dylib
+/usr/lib/libSystem.B.dylib
+/usr/lib
++ih8J
+(@F9H
+r)}*
+kC)u
+4`2@
+4`~@
+FS9h
+4hnC9
+4`r@
+RhjC9(
+r)}+
+4aZ@
+hnC9
+4hjC9
+hbC9h
+5h2@
+?!@q
+94@@
+L9h8
+hbG9
+h&A9H
+Ri"@
+h&A9h
+hbG9H
+h"R9
+hFG9
+hBS9
+hVG9
+hfG9
+hJG9
+hrG9h
+hvG9h
+hNG9
+Th>@
+5h6B
+hjG9
+hnG9
+hRG9
+h"A9h
+4h>@
+ThRA
+hJS9h
+Th>A
+4`"A
+4hbG9
+h*A9H
+h.A9H
+h"P9h
+h2A9h
+hbA9h
+4h*@
+4h2@
+h"R9h
+hBG9
+4t6@
+5a"@
+T(/@
+_8_%
+j:8Z
+@9_q
+@8_q
+K1@9
+X3@9Y
+Iyyx
+@9(t
+ZG9h
+@9Hg
+@9H_
+@9H]
+@z@3
+@9H#
+@9h"
+@9H,
+(#R9
+4(_G9
+('A9
+j(8y
+*)k(
+( A9h
+4(<@
+TjN@
+rk},
+TiJ@
+TxJ@
+Rhk6xi"X)
+*8*)
+*8)=
+(8aZ@
+@9_%
+Lii8
+?k;8
+Lii8k
+Hkx8
+T(#A9
+kt8?
+@9?5
+@9hp@
+&@9(
+@9_5
+ )Zzi
+ )Zzb
+ )YzH
+974@
+@9?%
+ii8_%
+@F9i
+R9}J
+)EV9?
+rJ}+
+T(|@
+r*}*
+$G9H
+Ikh8)
+@8?u
+@9?u
+T`jI
+KA_8L!_8
+_8K!
+H#_8
+Q,kh
+H)@9
+H'@8(
+THh@
+ji8J
+T6kh
+ih8*
+q`)Zz
+5hN@8
+lij8
+q@)Zz
+jj8)m
+jj8*
+jh8(
+>OADJM
+]]]]u
+pQML
+|^VMm
+U>.>
+L]q1
+Q4@i7(F
+9h/D]4y
+z</EI
+OM7)
+G]:>HU
+-p.a
+xlT9
+tXk30gs
+;}l!
+Ffa>
+LN`O>
+55Gg
+c754
+2VeY
+[ROF.
+qzrvN
+|T{wK
+YVy$
+wfsTe
+{stvf^
+]Thx
+}bQ;8>
+z"&o
+08TM
+5U9Z
+ZvIQ
+QGL`d3n
+DLt:7
+P(Ll
+[ONn<q 
+<"ST
+Y)Oc
+,#Gg
+.v>S@%
+C6=<]n
+D+nK
+1GjP[0
+K&WH
+h8Nt
+Y~Q6x
+=pJ5
+<jz]
+*IQ>
+6n!s
+DS Nx
+pHr~$
+LQC3vR.`
+:kit_
+OkQm
+ a+,d
+&wCYg
+)!nk
+LG]$
+v\NFy
+T*{o
+8@@yE
+n-Y:
+9#,h
+8VUz3
+`ZC>
+uq-$G
+i=0~s
+O0dg9
+Y, T
+(_"3V
+0j>8B
+p [A
+RBEb
+i33+
+Et,s
+?2p^
+a1'n
+FOtvl
+^=YK
+v,XIc
+R&>G
+4V4$wJ
+H.T7U)'}
+zgmJ5
+HAw\
+IW9r>(
+D$wU
+IYKP
+q}ePW
+}:=&
+:#s"
+A:,^f
+e.$c
+r^9B
+NZ?"
+%Na)
+@Vr$
+7'H>
+^8<=}~x~
+[?Dx
+RhT/
+2e]1'
+cA\Rz
+ojy2
+UUN%
+=LW4-
+yU`b
+F`2L-uU_`8
+|b:B
+}rn2rY
+a2`A
+&TzP
+|`[v
+:"s_
+VVG/.
+m9wY
+y@@y
+]rzv5
+/Bfrm
+`Y4e
+=oIf
+dzV 
+XsXO1
+GL_K
+(nh+4i2Rh$d
+6WXr
+)>C,
+,gL]3
+at`g
+IAPy
+&R]Z
+m7/x
+nr[6
+KmQco
+8Df&
+N6<M
+}/L&
+jxyC
+$](]
+1c9r\
+kKO@e
+^;M+
+?~lz
+T)7s
+cQ:?
+ngKb
+rFN1D
+K2?-MT
+.\UI
+&GZD
+nz [
+lC,01OJ,
+B]Bd,=
+g wV+E
+_wt,
+]~ok
+q"q1
+Zp4S|
+r8=[
+So/pt3
+.\$8
+&k3Wg
+m[4|
+G/#[
+=E>bK/
+gdAo
+hAFW
+G\{^
+OQEN
+<_w*
+diAu,h
+jmqO
+^Ak]
+\kd@
+YH&9f
+-JHt
+-IkmNx
+R6skO
+6%|F
+/I]{t
+L/fo8
+nE[5
+y`P$ZcGi
+*GIv
+&W. 
+}*qz
+{cE*
+kQI&
+W^Y&
+vrF.
+L[*/
+`WOzXZ9
+m#v<
+;mdq
+tXKV8
+c&nndm
+srL/
+s!a_I
+:52k,M
+#N~\$Ibd
+dtJz
+>`"z
+(pm~
+9f(1
+8\']E
+bg5(
+DeQCT
+oJ[[W~@@:
+Lsv<>
+\")sV
+[*8ZE
+glh9GWvQ
+n"[BkIf
+*g47
+CTD -q
+zNGB1b
+dAV[}s
+wH|0
+xd6m
+~]b+
+^Dy*
+/a)i
+R$Qv8
+tndT2E
+#$aM
+Y_8E
+_tuJ
+)IdQ
+6pd|
+i?&l
+|:~=
+6Jn:
+raLZ,
+ee)a
+:>xZ
+2{?+
+TkKL-
+2>O_
+m)B6
+(V}?a
+S%i_
+L'l-
+?w>r
+x?z{M~/[m
+2G_6~
+70.'#
+l5H3
+Y%0A
+J[|I
+mE^z
+H_i*o|
+sfy}o
+EXW?o
+aMUc
+Ouv|~d
+6VE~
+(Ef:fr8tRKe
+L639U
+%LAZ
+ib-[
+Ph!A
+,;Deg~
+kk=X
+''VW
+1Xa=
+EItu
+}!(W
+88L}
+43:x
+\ZtES57
+XVti
++!qa
+t+fxO
+SVhw{
+}9Tj
+l+9"
+hLSy
+k^_.
+nS+h+
+KDKO
+U,e1
+qZLI
+8nj]
+E6AW
+.iHF
+Az)/
+^??zn
+vv@J@6^
+lTp]
+aR}s
+6'zs
+|Cus
+[qqh
+.frJ(I
+L8.<,
+ntlXQ
+\T)8
+>>3!J
+fVX<J
+#!C~
+g_Q~
+F\E=
+k'*x0
+TfB3
+vR4x%
+9cFG
+D_Qc+x
+45BfGS
+<48n
+\?v"
+TQv~
+){mW
+mxVb
+?;?s
+!>Ia
+&yLR
+DgG[X
+Jx74
+x6^r
+o9\!
+xA9C
+b?a!
+ks-)l
+M]Y_o@
+O$Wk
+P~QR
+(#l;
+XtmJ
+{\/F
+>8,`P?]\*
+>iojc
+?Bc_
+u2!B,x
+.Escl;
+T19]
+Mh4Th
+(Uhk
+6#?+:{w
+HsE#
+9$$u
+U9y$b
+@E\d
+q49Q
+K>VJ
+u6|z
+BnO@
+#i#"lO
+`ryD
+MJtd
+0_qG
+Jj)Pb
+FQ(u
+a8BI
+/;ht
+ua-"
+iAv2;
+eYmn
+V_VvW 
+Vx23/A
+gBdp
+mY$ 
+nWYUH
+5&gX
+aPg"Y
+x@ i
+E@^e
+U*jv
+rwhE0
+,G#P&
+q`<x<
+L5nY
+JGZA-
+Kw,m
+,+l|
+?LgT
+KZiO
+a\~]
+E p){
+e52'
+A.um
+^vL]
+fak^
+1RxgxU
+v)-Bp
+"uE0K
+xZXx
+q;*F
+sFa1
+l m+
+5NAU
+{{<.>
+i.93
+c{wg
+;:I3
+e*zv*8Kq
+]PFx
+r><1
+A+!ak
+**b=
+PR!%
+3<:]JZ
+[cD%
+g6]qf
+&b]4
+gY)d
+I4=\2
+6m>W
+x:=w
+(dFE
+*n$D
+(f=]
+=~}(
+vv"A"
+JqgK
+MTKg
+c}+}
+Tpc>
+4K2^
+@M2@
+8Z]Gk
+;]vE
+ZwTR
+2*)6
+o%ax
+m)l9UM
+&W$D[47
+Xf~-
+EIwZ*
+a#f\C
+@/$s
+#la1[
+q}b.
+un=*)5
+8:YIVC_RH1
+g2-5h
+L"JL
+~2Nb%
+D)LFd
+g:R2Q
+PV%8&
+F;&a
+t0`P
+PH,_!U
+bU]w|
+adbl
+cTVl
+&]YT
+ _H/<
+,Q5Y
+.w0X
+r-V"
+DS.O
+3fXQ
+%LnW
+"-hx
+0[bLS
+:uRH
+mt04
+)qlE
+4d8]
+\8}09
+MTi)
+0Oy;~
+xa}o
+}4V%
+jcU0
+Zkt>
+/0N;
+:8FeE
+lX.*
+R>+Kge
+*F+#
+Cu=M
+VqQ#
+="9t
+i6Hw
+BXaE
+J2Nz
+$kN+~
+k4S(
+0Hu.
+5^-q%
+!V:Z
+^8eT
+eu/R
+Jj4_
+*~N!I
+1jIb
+uP&!3
+,W9a%
+Uu|"zE$X
+k@|G(B]
+i6<9
+38w7
+Ee!_=
+C=xL
+*yCu
++o96
+nu-[G
+~ E,:)
+_(8s
+2L-D
+G9|_?
+e_*7x
+,A72
+!f`^
+d6J5
+Kh0!
+ <?yv
+p|Mt
+rf?d)
+1DGuqA
+@\0y
+\Q!p
+u(tJ
+WTgcd
+z\dQh
+gC1O
+2Na)"
+$QD`BW
+8WHRw
+|E}W
+do^^
+&U49
+1ThY
+piXV
+tz)$
+'cmQ!0"a
+Bqf;
+wxA;
+,~Jf
+]C/m
+xl?u
+Gle2
+KG}|
+xZQk
+e=e&
+D|/*W
+H%*4
+gWEU
+XAvH
+k}{'b
+F%45
+unPw
+o9+>
+^klz
+~%g=t8d
+(?R|
+Kk!o
+^d(R
+FVd-
+PAsl%
+T,W!
+ZpH,9
+,TVb\
+ysM7
+:Kv@m
+E#xd*
+E.7[
+OW7G:
+"1&)~
+8ysdR
+]<Bn
+5Zvj
+"FeQ
+6v}3kP
+a,."
+Nv)j
+O&\0
+^p*F
+'HTg#
+/O9-)
+Ej\>
+Dk9'
+;ojG
+EMHo
+hIKv
+=iuxqsi
+WdL]/
+C^kt
+k$_d^
+*S6m
+w\\,
+Qfi*
+W+69
+czo6
+F&-4
+5Nu{
+m{Ew
+)D U0
+AtS9
+PfD+
+ucI{d
+Ib5W
+I!v,
+g9^b
+;YA@
+z_M|
+W9gH
+1wb.
+'x9n
+:<#`m
+qrcx
+Ib#1
+[t4*l
+NC7p
+[Vs]kV
+I@G'K
+`IusF
+&[!7
+#%S<
+>o~?
+WIg1
+,XxT
+Vpy&
+srz~|
+XP;p
+Q.0WS
+OFg~=
+Z7xi
+zOl5
+)gKY3
+3G}R.G
+vj) @
+2iO(
+bIm(>
+EHrt
+iLJ<
+2#-.
+E<aA
+m~16
+W.Xo
+Zw&6
+qJ?z
+Z$CLS
+@LOL
+c*pl
+*H^\
+r&`=qY
+D Yf
+?Hc6
+q04]
+M.J8
+u?"/s
+CV[|V
+KF2q
+Gy*1
+HSfT(T%
+e4a?cJ
+#Y#7
+Eew]
+Q-Cxl
+]SU/
+sj/L
+jZWXiu
+$)b~
+:JxfK
+Z|7$
+mQ0M
+[j|F
+[A1*
+v&7[.
+Vz_Y
+uXVT
+mN8$!
+gW@^
+Po) 
+>vf]
+]hf[Um
+XmZ{
+%K!F5J
+:*q|
+g!L!B
+Ro:h6
+ZF'r
+#.{y
+:PZi
+Pe+&*`
+Z=1L
+hew5~oy
+Yg0e
+PrAP
+L^gg/
+ngt2}{txv
+O@IJ\
+s:u<:
+F %"Y
+MP58J
+0+Q}
+2o`?
++FX6
+`"@a
+KBtA
+aN2{
+/8[B]
+VgyhlM?=
+OtkW=
+|yXj
+OYO[
+IjJy
+d[>U!&)g
+CJw/
+#|.F
+=;os
+G@'Q
+MJvy
+@Pf%Q
+_W6tLk
+U.T)
+-Xm8
+Fcx2
+0/x]
+iKpj
+Skk)
+X40)
+Mq-)^S
+Mc;j
+$&W+
+gC1a
+8zsv|
+P^H<
+BGbs
+6Ow2M
+h$}^6
+;<:{
+VhT%
+[Y%p
+:F4vF
+QS+p
+YQeX
+Akcj
+@UGG-WU%
+}|QZ
+&byi
+rTzT
+yW&R
+_`i@
+]Iml
+K(N_
+'c-]
+L1{_'\#7
+akGe
+:aN}
+L61L
+M;J;
+3lkS
+h8Gz\
+H^yK
+*l(DX
+Y'b!`
+Uy%6
+>BnHss2G)c
+5eO_
+*UPI
+GB5~
+Pmv6
+56c[]
+NY*M
+$&.J]{
+sc}$t
+w%s5
+{/VBb
+F8d2
+9;;=
+A1CG
+]@YMU
+w/:mj
+<R00
+3:k@
+&:(s;
+N:GF
+}Kd3
+Sv8z
+1urd+r
+QV@U
+Xk6ESZ
+>x3!
+6LZ?
+a'^Y
+r.k8
+lVGx+05(C$i
+L/:K
+%h_5um
+~>{!W
+M*(>j
+rVqv
+m96z
+F/*z
+L57mC_
+Ob)\
+6X)W
+H#:F
+;)oA%
+^=:L
+ycyW
+`Bbl
+&.o.
+1w%p
+SL#<w1
+=)0Q
+z:5]
+yD-P8Z 
+@W|7
+Y$A)
+Dl>J 
+0Q*"
+O(\g
+@S,"\
+13TQ-0
+0 -5
+:\gS
+HFGJ`
+}r `
+#6do{ge
+Ul(zN
+*~w*z8ZZ
+QHeO
+PrX?h
+OV/1
+9w?w
+Z_J,)UL
+m0[)
+h4GM
+Nc46
+Z4}T
+2_*?
+3*oP
+p<8ls
+x;"L
+PAH5
+!(&m
+{i^Vh
+|He$
+>?!w
+o]fo
+,&VN
+'[QZ
+@:)!
+zL+ 
+SJ7i
+i^}J
+_JlI}Hw$
+U6>W
+#.dW
+eh#y
+wDcOk
+A-ms
+0g[u
+xjv{
+\3;NI-]:
+r2W4
+^S?|
+/fDz
+-dg:'d
+`r!|
+=@Pd9
+Oq$$l:
+K]!'
+\f7p
+IG3wP
+6oeO
+sd,&^
+ikBe
+9sP-
+2z=z^
+K I3a
+VQD>[
+,9'<
+G?d@
+8.>.g
+'xo!
+9spf
+0 hD
+OyS`@x
++J||@ =
+' o'
+hgxL=
+g)*F
+CkzS
+zDmX
+_O4KcJ
+sU*SG
+y6b,
+N0Jp
+|riO
+lF//
+n3GJ
+'wEG
+Lf'n
+-]OK
+GL9W
+rg%5-
+\maL
+9A:Ub
+f}j5
+LFh+>
+;)S1%
+i$DV
+ouuuquv
+`fffbfg
+Mb@C
+\t\r\n\?\"\\
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=
+    --abstract-unix-socket <path>
+Connect via abstract Unix domain socket
+    --alt-svc <filename>
+Enable alt-svc with this cache file
+    --anyauth
+Pick any authentication method
+-a, --append
+Append to target file when uploading
+    --aws-sigv4 <provider1[:prvdr2[:reg[:srv]]]>
+AWS V4 signature auth
+    --basic
+HTTP Basic Authentication
+    --ca-native
+Load CA certs from the OS
+    --cacert <file>
+CA certificate to verify peer against
+    --capath <dir>
+CA directory to verify peer against
+-E, --cert <certificate[:password]>
+Client certificate file and password
+    --cert-status
+Verify server cert status OCSP-staple
+    --cert-type <type>
+Certificate type (DER/PEM/ENG/P12)
+    --ciphers <list of ciphers>
+SSL ciphers to use
+    --compressed
+Request compressed response
+    --compressed-ssh
+Enable SSH compression
+-K, --config <file>
+Read config from a file
+    --connect-timeout <seconds>
+Maximum time allowed to connect
+    --connect-to <HOST1:PORT1:HOST2:PORT2>
+Connect to host
+-C, --continue-at <offset>
+Resumed transfer offset
+-b, --cookie <data|filename>
+Send cookies from string/load from file
+-c, --cookie-jar <filename>
+Save cookies to <filename> after operation
+    --create-dirs
+Create necessary local directory hierarchy
+    --create-file-mode <mode>
+File mode for created files
+    --crlf
+Convert LF to CRLF in upload
+    --crlfile <file>
+Certificate Revocation list
+    --curves <list>
+(EC) TLS key exchange algorithms to request
+-d, --data <data>
+HTTP POST data
+    --data-ascii <data>
+HTTP POST ASCII data
+    --data-binary <data>
+HTTP POST binary data
+    --data-raw <data>
+HTTP POST data, '@' allowed
+    --data-urlencode <data>
+HTTP POST data URL encoded
+    --delegation <LEVEL>
+GSS-API delegation permission
+    --digest
+HTTP Digest Authentication
+-q, --disable
+Disable .curlrc
+    --disable-eprt
+Inhibit using EPRT or LPRT
+    --disable-epsv
+Inhibit using EPSV
+    --disallow-username-in-url
+Disallow username in URL
+    --dns-interface <interface>
+Interface to use for DNS requests
+    --dns-ipv4-addr <address>
+IPv4 address to use for DNS requests
+    --dns-ipv6-addr <address>
+IPv6 address to use for DNS requests
+    --dns-servers <addresses>
+DNS server addrs to use
+    --doh-cert-status
+Verify DoH server cert status OCSP-staple
+    --doh-insecure
+Allow insecure DoH server connections
+    --doh-url <URL>
+Resolve hostnames over DoH
+-D, --dump-header <filename>
+Write the received headers to <filename>
+    --egd-file <file>
+EGD socket path for random data
+    --engine <name>
+Crypto engine to use
+    --etag-compare <file>
+Load ETag from file
+    --etag-save <file>
+Parse incoming ETag and save to a file
+    --expect100-timeout <seconds>
+How long to wait for 100-continue
+-f, --fail
+Fail fast with no output on HTTP errors
+    --fail-early
+Fail on first transfer error
+    --fail-with-body
+Fail on HTTP errors but save the body
+    --false-start
+Enable TLS False Start
+-F, --form <name=content>
+Specify multipart MIME data
+    --form-escape
+Escape form fields using backslash
+    --form-string <name=string>
+    --ftp-account <data>
+Account data string
+    --ftp-alternative-to-user <command>
+String to replace USER [name]
+    --ftp-create-dirs
+Create the remote dirs if not present
+    --ftp-method <method>
+Control CWD usage
+    --ftp-pasv
+Send PASV/EPSV instead of PORT
+-P, --ftp-port <address>
+Send PORT instead of PASV
+    --ftp-pret
+Send PRET before PASV
+    --ftp-skip-pasv-ip
+Skip the IP address for PASV
+    --ftp-ssl-ccc
+Send CCC after authenticating
+    --ftp-ssl-ccc-mode <active/passive>
+Set CCC mode
+    --ftp-ssl-control
+Require TLS for login, clear for transfer
+-G, --get
+Put the post data in the URL and use GET
+-g, --globoff
+Disable URL globbing with {} and []
+    --happy-eyeballs-timeout-ms <ms>
+Time for IPv6 before IPv4
+    --haproxy-clientip <ip>
+Set address in HAProxy PROXY
+    --haproxy-protocol
+Send HAProxy PROXY protocol v1 header
+-I, --head
+Show document info only
+-H, --header <header/@file>
+Pass custom header(s) to server
+-h, --help <category>
+Get help for commands
+    --hostpubmd5 <md5>
+Acceptable MD5 hash of host public key
+    --hostpubsha256 <sha256>
+Acceptable SHA256 hash of host public key
+    --hsts <filename>
+Enable HSTS with this cache file
+    --http0.9
+Allow HTTP 0.9 responses
+-0, --http1.0
+Use HTTP 1.0
+    --http1.1
+Use HTTP 1.1
+    --http2
+Use HTTP/2
+    --http2-prior-knowledge
+Use HTTP 2 without HTTP/1.1 Upgrade
+    --http3
+Use HTTP v3
+    --http3-only
+Use HTTP v3 only
+    --ignore-content-length
+Ignore the size of the remote resource
+-i, --include
+Include response headers in output
+-k, --insecure
+Allow insecure server connections
+    --interface <name>
+Use network INTERFACE (or address)
+    --ipfs-gateway <URL>
+Gateway for IPFS
+-4, --ipv4
+Resolve names to IPv4 addresses
+-6, --ipv6
+Resolve names to IPv6 addresses
+    --json <data>
+HTTP POST JSON
+-j, --junk-session-cookies
+Ignore session cookies read from file
+    --keepalive-time <seconds>
+Interval time for keepalive probes
+    --key <key>
+Private key filename
+    --key-type <type>
+Private key file type (DER/PEM/ENG)
+    --krb <level>
+Enable Kerberos with security <level>
+    --libcurl <file>
+Generate libcurl code for this command line
+    --limit-rate <speed>
+Limit transfer speed to RATE
+-l, --list-only
+List only mode
+    --local-port <range>
+Use a local port number within RANGE
+-L, --location
+Follow redirects
+    --location-trusted
+Like --location, but send auth to other hosts
+    --login-options <options>
+Server login options
+    --mail-auth <address>
+Originator address of the original email
+    --mail-from <address>
+Mail from this address
+    --mail-rcpt <address>
+Mail to this address
+    --mail-rcpt-allowfails
+Allow RCPT TO command to fail
+-M, --manual
+Display the full manual
+    --max-filesize <bytes>
+Maximum file size to download
+    --max-redirs <num>
+Maximum number of redirects allowed
+-m, --max-time <seconds>
+Maximum time allowed for transfer
+    --metalink
+Process given URLs as metalink XML file
+    --negotiate
+Use HTTP Negotiate (SPNEGO) authentication
+-n, --netrc
+Must read .netrc for username and password
+    --netrc-file <filename>
+Specify FILE for netrc
+    --netrc-optional
+Use either .netrc or URL
+-:, --next
+Make next URL use its separate set of options
+    --no-alpn
+Disable the ALPN TLS extension
+-N, --no-buffer
+Disable buffering of the output stream
+    --no-clobber
+Do not overwrite files that already exist
+    --no-keepalive
+include
+Disable TCP keepalive on the connection
+    --no-npn
+Disable the NPN TLS extension
+    --no-progress-meter
+Do not show the progress meter
+    --no-sessionid
+Disable SSL session-ID reusing
+    --noproxy <no-proxy-list>
+List of hosts which do not use proxy
+    --ntlm
+HTTP NTLM authentication
+    --ntlm-wb
+HTTP NTLM authentication with winbind
+    --oauth2-bearer <token>
+OAuth 2 Bearer Token
+-o, --output <file>
+Write to file instead of stdout
+    --output-dir <dir>
+Directory to save files in
+-Z, --parallel
+Perform transfers in parallel
+    --parallel-immediate
+Do not wait for multiplexing (with --parallel)
+    --parallel-max <num>
+Maximum concurrency for parallel transfers
+    --pass <phrase>
+Pass phrase for the private key
+    --path-as-is
+Do not squash .. sequences in URL path
+    --pinnedpubkey <hashes>
+FILE/HASHES Public key to verify peer against
+    --post301
+Do not switch to GET after a 301 redirect
+    --post302
+Do not switch to GET after a 302 redirect
+    --post303
+Do not switch to GET after a 303 redirect
+    --preproxy [protocol://]host[:port]
+Use this proxy first
+-#, --progress-bar
+Display transfer progress as a bar
+    --proto <protocols>
+Enable/disable PROTOCOLS
+    --proto-default <protocol>
+Use PROTOCOL for any URL missing a scheme
+    --proto-redir <protocols>
+Enable/disable PROTOCOLS on redirect
+-x, --proxy [protocol://]host[:port]
+Use this proxy
+    --proxy-anyauth
+Pick any proxy authentication method
+    --proxy-basic
+Use Basic authentication on the proxy
+    --proxy-ca-native
+Load CA certs from the OS to verify proxy
+    --proxy-cacert <file>
+CA certificates to verify proxy against
+    --proxy-capath <dir>
+CA directory to verify proxy against
+    --proxy-cert <cert[:passwd]>
+Set client certificate for proxy
+    --proxy-cert-type <type>
+Client certificate type for HTTPS proxy
+    --proxy-ciphers <list>
+SSL ciphers to use for proxy
+    --proxy-crlfile <file>
+Set a CRL list for proxy
+    --proxy-digest
+Digest auth with the proxy
+    --proxy-header <header/@file>
+Pass custom header(s) to proxy
+    --proxy-http2
+Use HTTP/2 with HTTPS proxy
+    --proxy-insecure
+Skip HTTPS proxy cert verification
+    --proxy-key <key>
+Private key for HTTPS proxy
+    --proxy-key-type <type>
+Private key file type for proxy
+    --proxy-negotiate
+HTTP Negotiate (SPNEGO) auth with the proxy
+    --proxy-ntlm
+NTLM authentication with the proxy
+    --proxy-pass <phrase>
+Pass phrase for the private key for HTTPS proxy
+    --proxy-pinnedpubkey <hashes>
+FILE/HASHES public key to verify proxy with
+    --proxy-service-name <name>
+SPNEGO proxy service name
+    --proxy-ssl-allow-beast
+Allow security flaw for interop for HTTPS proxy
+    --proxy-ssl-auto-client-cert
+Auto client certificate for proxy
+    --proxy-tls13-ciphers <ciphersuite list>
+TLS 1.3 proxy cipher suites
+    --proxy-tlsauthtype <type>
+TLS authentication type for HTTPS proxy
+    --proxy-tlspassword <string>
+TLS password for HTTPS proxy
+    --proxy-tlsuser <name>
+TLS username for HTTPS proxy
+    --proxy-tlsv1
+TLSv1 for HTTPS proxy
+-U, --proxy-user <user:password>
+Proxy user and password
+    --proxy1.0 <host[:port]>
+Use HTTP/1.0 proxy on given port
+-p, --proxytunnel
+HTTP proxy tunnel (using CONNECT)
+    --pubkey <key>
+SSH Public key filename
+-Q, --quote <command>
+Send command(s) to server before transfer
+    --random-file <file>
+File for reading random data from
+-r, --range <range>
+Retrieve only the bytes within RANGE
+    --rate <max request rate>
+Request rate for serial transfers
+    --raw
+Do HTTP raw; no transfer decoding
+-e, --referer <URL>
+Referrer URL
+ssl-auto-client-cert
+-J, --remote-header-name
+Use the header-provided filename
+-O, --remote-name
+Write output to file named as remote file
+    --remote-name-all
+Use the remote filename for all URLs
+-R, --remote-time
+Set remote file's time on local output
+    --remove-on-error
+Remove output file on errors
+-X, --request <method>
+Specify request method to use
+    --request-target <path>
+Specify the target for this request
+    --resolve <[+]host:port:addr[,addr]...>
+Resolve host+port to address
+    --retry <num>
+Retry request if transient problems occur
+    --retry-all-errors
+Retry all errors (with --retry)
+    --retry-connrefused
+Retry on connection refused (with --retry)
+    --retry-delay <seconds>
+Wait time between retries
+    --retry-max-time <seconds>
+Retry only within this period
+    --sasl-authzid <identity>
+Identity for SASL PLAIN authentication
+    --sasl-ir
+Initial response in SASL authentication
+    --service-name <name>
+SPNEGO service name
+-S, --show-error
+Show error even when -s is used
+-s, --silent
+Silent mode
+    --socks4 <host[:port]>
+SOCKS4 proxy on given host + port
+    --socks4a <host[:port]>
+SOCKS4a proxy on given host + port
+    --socks5 <host[:port]>
+SOCKS5 proxy on given host + port
+    --socks5-basic
+Username/password auth for SOCKS5 proxies
+    --socks5-gssapi
+Enable GSS-API auth for SOCKS5 proxies
+    --socks5-gssapi-nec
+Compatibility with NEC SOCKS5 server
+    --socks5-gssapi-service <name>
+SOCKS5 proxy service name for GSS-API
+    --socks5-hostname <host[:port]>
+SOCKS5 proxy, pass hostname to proxy
+-Y, --speed-limit <speed>
+Stop transfers slower than this
+-y, --speed-time <seconds>
+Trigger 'speed-limit' abort after this time
+    --ssl
+Try enabling TLS
+    --ssl-allow-beast
+Allow security flaw to improve interop
+    --ssl-auto-client-cert
+Use auto client certificate (Schannel)
+    --ssl-no-revoke
+Disable cert revocation checks (Schannel)
+    --ssl-reqd
+Require SSL/TLS
+    --ssl-revoke-best-effort
+Ignore missing cert CRL dist points
+-2, --sslv2
+SSLv2
+-3, --sslv3
+SSLv3
+    --stderr <file>
+Where to redirect stderr
+    --styled-output
+Enable styled output for HTTP headers
+    --suppress-connect-headers
+Suppress proxy CONNECT response headers
+    --tcp-fastopen
+Use TCP Fast Open
+    --tcp-nodelay
+Set TCP_NODELAY
+-t, --telnet-option <opt=val>
+Set telnet option
+    --tftp-blksize <value>
+Set TFTP BLKSIZE option
+    --tftp-no-options
+Do not send any TFTP options
+-z, --time-cond <time>
+Transfer based on a time condition
+    --tls-max <VERSION>
+Maximum allowed TLS version
+    --tls13-ciphers <list>
+TLS 1.3 cipher suites to use
+HTTP and HTTPS protocol options
+    --tlsauthtype <type>
+TLS authentication type
+    --tlspassword <string>
+TLS password
+    --tlsuser <name>
+TLS username
+-1, --tlsv1
+TLSv1.0 or greater
+    --tlsv1.0
+    --tlsv1.1
+TLSv1.1 or greater
+    --tlsv1.2
+TLSv1.2 or greater
+    --tlsv1.3
+TLSv1.3 or greater
+    --tr-encoding
+smtp
+Request compressed transfer encoding
+    --trace <file>
+Write a debug trace to FILE
+    --trace-ascii <file>
+Like --trace, but without hex output
+    --trace-config <string>
+Details to log in trace/verbose output
+    --trace-ids
+Transfer + connection ids in verbose output
+upload
+    --trace-time
+Add time stamps to trace/verbose output
+    --unix-socket <path>
+Connect through this Unix domain socket
+-T, --upload-file <file>
+had unsupported trailing garbage
+Transfer local FILE to destination
+    --url <url>
+URL to work with
+is badly used here
+    --url-query <data>
+Add a URL query part
+the installed libcurl version doesn't support this
+-B, --use-ascii
+out of memory
+Use ASCII/text transfer
+too large number
+-u, --user <user:password>
+showing headers and --remote-header-name cannot be combined
+Server user and password
+error encountered when reading a file
+-A, --user-agent <name>
+blank argument where content is expected
+Send User-Agent <name> to server
+    --variable <[%]name=text/@file>
+HEAD (-I, --head)
+Set variable
+POST (-d, --data)
+-v, --verbose
+You can only select one HTTP request method! You asked for both %s and %s.
+Make the operation more talkative
+HEAD
+-V, --version
+=> Send SSL data
+CURL_TIMECOND_LASTMOD
+--metalink is disabled
+curl/8.7.1
+curl_mime_subparts(part%d, mime%d);
+\x%02x
+Largefile
+SSPI
+CURLOPT_PROXY_SSLCERTTYPE
+The file name argument '%s' looks like a flag.
+A specified range MUST include at least one dash (-). Appending one for you
+proxy-ca-native
+--disable
+type=
+Out of memory for field header
+skip unknown form field: %s
+%s:%s
+%4ldP
+CURLSSLOPT_NATIVE_CA
+part%d = curl_mime_addpart(mime%d);
+\%03o
+bad range specification
+user.xdg.origin.url
+num_certs
+Store metadata in extended file attributes
+All options related to proxies
+SFTP protocol options
+abstract-unix-socket
+cert-status
+CURLOPT_UPLOAD
+;auto
+unsupported range point
+rate
+CURL_SSLVERSION_SSLv3
+Out of memory for field headers
+egd-file
+max-time
+%s/%c%s
+Enter %s password for user '%s' on URL #%zu:
+%4ldT
+CURL_HTTP_VERSION_2TLS
+CURL_SSLVERSION_MAX_TLSv1_3
+CURLSSLOPT_REVOKE_BEST_EFFORT
+curl_easy_setopt(hnd, %s, slist%d);
+curl_mimepart *part%d;
+CURLOPT_SSL_VERIFYHOST
+CURLOPT_SOCKS5_AUTH
+bad range
+Warning: 
+Variable '%s' import fail, not set
+Bad --variable syntax, skipping: %s
+Overwriting variable '%s'
+curl: unknown --write-out variable: '%.*s'
+output{
+    --xattr
+SSL_CERT_FILE
+haproxy-protocol
+http_connect
+%s%s%s, %zu bytes (0x%zx)
+curl: 
+=> Send header
+<= Recv data
+%02x 
+Failed creating file for saving etags: "%s". Skip this transfer
+<stdin>
+ftp-port
+retry-all-errors
+sessionid
+curl_easy_setopt(hnd, %s, (long)%s);
+CURLOPT_SSH_HOST_PUBLIC_KEY_MD5
+CURLOPT_PROXY_CAINFO
+CURLOPT_PROXY_CRLFILE
+form
+IPFS_GATEWAY
+/********* Sample code generated by the curl command line tool **********
+threadsafe
+progress-meter
+proxy-basic
+error initializing curl library
+parallel-max
+certs
+exitcode
+CURLOPT_UNIX_SOCKET_PATH
+key-type
+mail-auth
+Content-Type
+default
+Enter %s password for user '%s':
+%s:%d: '%s' %s
+%4ldG
+int main(int argc, char *argv[])
+CURLAUTH_DIGEST_IE
+CURL_HTTP_VERSION_2_0
+CURL_SSLVERSION_TLSv1_1
+CURL_SSLVERSION_MAX_TLSv1_2
+CURLUSESSL_NONE
+CURLSSLOPT_NO_PARTIALCHAIN
+curl_easy_setopt(hnd, %s, 
+curl_easy_setopt(hnd, %s, mime%d);
+curl_easy_setopt(hnd, %s, "%s");
+curl_mime_free(mime%d);
+curl_mime_name(part%d, "%s");
+CURLOPT_SSL_VERIFYPEER
+CURLOPT_PROXY_SSL_VERIFYHOST
+auth
+%c-%c%c
+ftp_entry_path
+method
+ca-native
+expected a positive numerical parameter
+misc
+sftp
+Bad variable name length (%zd), skipping
+Note: 
+IPv6
+Unicode
+basic
+trim
+unknown variable function in '%.*s'
+Output FORMAT after completion
+error initializing curl
+Transfer aborted due to critical error in another transfer
+SSL_CERT_DIR
+The directory name %s is too long
+content_type
+http_code
+cacert
+ftp-ssl
+bad variable name: %s
+MultiSSL
+insecure
+out of file descriptors
+alt-svc
+service-name
+(%d) no URL specified
+Failed to create/open output
+[%zu bytes data]
+NTLM_WB
+Ignores instruction to use SSLv3
+[%ld-x] 
+No space left on the file system that will contain the directory %s
+CURLOPT_NOPROXY
+-v, --verbose overrides an earlier trace/verbose option
+NTLM
+ftp-pasv
+SPNEGO
+CURLOPT_MIME_OPTIONS
+proxy-service-name
+CURLOPT_KEYPASSWD
+tlspassword
+   as source easily. You may choose to either not use them or implement
+ - %6s
+zstd
+CURL_SSLVERSION_MAX_NONE
+--npn is no longer supported
+ftp-ssl-ccc-mode
+proxy-key
+TLS-SRP
+CURL_HTTP_VERSION_1_0
+CURL_SSLVERSION_TLSv1_0
+proxy-cert
+CURLOPT_XFERINFODATA
+File %s line %d: header too long (truncated)
+etag-compare
+proto
+error retrieving curl library information
+eprt
+CURL_CA_BUNDLE
+buffer
+clobber
+http3-only
+krb4
+login-options
+mail-from
+oauth2-bearer
+%s/%s
+junk-session-cookies
+mail-rcpt
+netrc
+proxy-ssl-auto-client-cert
+resolve
+unrecognized ftp file method '%s', using default
+none
+unrecognized delegation method '%s', using none
+host
+%.*s=%s
+This may cause side-effects. Consider using double quotes?
+%2ld:%02ld:%02ld
+%4ldk
+%2ld.%0ldG
+CURLPROXY_SOCKS4A
+CURLAUTH_BASIC
+CURLAUTH_NTLM
+CURL_HTTP_VERSION_NONE
+CURL_HTTP_VERSION_1_1
+CURL_SSLVERSION_TLSv1
+CURL_SSLVERSION_TLSv1_3
+CURL_SSLVERSION_MAX_DEFAULT
+CURL_SSLVERSION_MAX_TLSv1_1
+CURL_TIMECOND_NONE
+CURLFTPSSL_CCC_ACTIVE
+CURLSSLOPT_ALLOW_BEAST
+CURLSSLOPT_NO_REVOKE
+CURL_NETRC_IGNORED
+CURL_NETRC_REQUIRED
+curl_easy_setopt(hnd, %s, (long)(%s | %s));
+%s%luUL);
+(curl_off_t)%ld
+mime%d = curl_mime_init(hnd);
+ssl-revoke-best-effort
+curl_mime_data_cb(part%d, -1, (curl_read_callback) fread, \
+curl_mime_filename(part%d, "%s");
+struct curl_slist *slist%d;
+slist%d = curl_slist_append(slist%d, "%s");
+CURLOPT_PROXY_SSL_VERIFYPEER
+HTTP3
+%0*ld
+unmatched brace
+unexpected close bracket
+header
+conn_id
+filename_effective
+http_version
+local_port
+verbose
+is ambiguous
+\u%04x
+haproxy-clientip
+speed-limit
+expected a proper numerical parameter
+missing close '}}' in '%s'
+bad variable name length '%s'
+unknown error
+happy-eyeballs-timeout-ms
+Show version number and quit
+ipns
+All options for uploads
+Kerberos
+user.mime_type
+variable contains null byte
+curl: try 'curl --help' or 'curl --manual' for more information
+-w, --write-out <format>
+ftp-ssl-control
+socks5-gssapi
+Remote filename has no length
+SCP protocol options
+the given option can't be reversed with a --no- prefix
+user.xdg.referrer.url
+alpn
+anyauth
+ftp-skip-pasv-ip
+ftp-ssl-ccc
+mail-rcpt-allowfails
+netrc-file
+next
+noproxy
+ntlm
+ntlm-wb
+pass
+path-as-is
+proxy-cacert
+socks4
+%s%s== Info: %.*s
+=> Send data
+<= Recv header
+<= Recv SSL data
+%02d:%02d:%02d
+Got more output options than URLs
+If-None-Match: %s
+If-None-Match: ""
+Failed to allocate memory for custom etag header
+Failed to extract a sensible file name from the URL to use for storage
+Remote file name has no length
+CURLOPT_BUFFERSIZE
+retry-delay
+form-string
+[%ld-%ld] 
+Failed to read %s
+CURLOPT_PROXYUSERPWD
+ret = curl_easy_perform(hnd);
+hnd = NULL;
+referer
+%ld-
+Invalid character is found in given range. A specified range MUST have only digits in 'start'-'stop'. The server's response to this request is uncertain.
+quote
+show-error
+CURLOPT_RANGE
+proxy-user
+sasl-ir
+CURLAUTH_ONLY
+CURLOPT_POSTFIELDS
+cannot read config from '%s'
+ftp-create-dirs
+proxy-tlsauthtype
+retry
+sasl-authzid
+CURLUSESSL_CONTROL
+CURLUSESSL_ALL
+CURL_NETRC_OPTIONAL
+Ignores instruction to use SSLv2
+tftp
+proxy-http2
+error while reading standard input
+CURL_TIMECOND_IFUNMODSINCE
+CURLFTPSSL_CCC_PASSIVE
+libz
+CURLAUTH_NONE
+--%s is an insecure option, consider --ssl-reqd instead
+CURL_HTTP_VERSION_3ONLY
+CURLOPT_DOH_SSL_VERIFYHOST
+CURLOPT_SSL_OPTIONS
+Header file %s read error: %s
+CURL_SSLVERSION_MAX_TLSv1_0
+--trace overrides an earlier trace/verbose option
+missing URL before --next
+fail-early
+Trailing data after quoted form parameter
+CURLOPT_QUOTE
+CURLOPT_COOKIESESSION
+Field encoder not allowed here: %s
+CURL_SSLVERSION_DEFAULT
+expect100-timeout
+Field content type not allowed here: %s
+proto-default
+AsynchDNS
+encoder=
+epsv
+brotli
+Cannot read from %s: %s
+--url
+request
+CURLOPT_READDATA
+CURLOPT_VERBOSE
+%127[^/ ]/%127[^;, 
+headers=
+CURLOPT_LOCALPORTRANGE
+parallel-immediate
+progress-bar
+CURLOPT_HTTP_TRANSFER_DECODING
+IPFS_PATH
+CURLOPT_HEADERFUNCTION
+Illegally formatted input field
+CURLOPT_TLSAUTH_USERNAME
+garbage at end of field specification: %s
+Illegally formatted content-type field
+Field headers not allowed here: %s
+doh-cert-status
+CharConv
+ignore-content-length
+dns-ipv4-addr
+fail
+fail-with-body
+ftp-method
+ftp-pret
+https://
+%s%s
+HOME
+nocwd
+multicwd
+active
+unrecognized ftp CCC method '%s', using default
+always
+Accept
+Accept: application/json
+proxy
+Failed to get filetime: %s
+/**** End of sample code ****/
+http2-prior-knowledge
+%s:%d: warning: '%s' uses unquoted whitespace
+Overrides previous HTTP version option
+%-3s %-3s %s %s %5ld %5ld  %s %s %s %s %5s
+--:--:--
+%7ldd
+%5ld
+%4ldM
+http2
+CURLPROXY_HTTP_1_0
+CURLPROXY_SOCKS4
+CURLPROXY_SOCKS5
+CURLAUTH_ANY
+CURLAUTH_ANYSAFE
+CURLAUTH_GSSNEGOTIATE
+ * https://curl.se/libcurl/c/curl_easy_setopt.html
+function pointer
+object pointer
+%s was set to a%s %s
+curl_mime *mime%d;
+mime%d = NULL;
+hostpubsha256
+proxy-capath
+proxy-cert-type
+proxy-ciphers
+proxy-digest
+proxy-header
+proxy-insecure
+proxy-key-type
+proxy-negotiate
+proxy-pinnedpubkey
+proxy-tls13-ciphers
+proxy-tlspassword
+proxy-tlsuser
+proxy-tlsv1
+proxytunnel
+pubkey
+random-file
+range
+remote-time
+retry-connrefused
+retry-max-time
+silent
+socks4a
+socks5
+socks5-basic
+socks5-gssapi-nec
+speed-time
+Error creating directory %s
+curl_mime_filedata(part%d, "%s");
+curl_mime_filename(part%d, NULL);
+curl_mime_encoder(part%d, "%s");
+curl_mime_headers(part%d, slist%d, 1);
+slist%d = NULL;
+curl_slist_free_all(slist%d);
+CURLOPT_SSL_ENABLE_ALPN
+CURLOPT_TCP_NODELAY
+ipfs
+file
+rtsp
+help
+Warning: Failed to open %s
+internal error: invalid pattern type (%d)
+unmatched close brace/bracket
+too many globs
+empty string within braces
+config
+%header{
+local_ip
+%%-%ds %%5.1f%%%%
+COLUMNS
+SSH protocol options
+TFTP protocol options
+%.*s
+]8;;%s
+\%.*s
+]8;;
+bad output glob
+output glob produces empty string
+Can't open '%s'
+Using --anyauth or --proxy-anyauth with upload from stdin involves a big risk of it not working. Use a temporary file or a fixed auth type instead
+fcntl failed on fd=%d: %s
+(%d) Could not parse the URL, failed to set query
+ftps
+1.2.12
+globoff
+https
+http
+is unknown
+VTE_VERSION
+Location
+option %s: %s
+[1m%.*s
+[0m:
+--continue-at and --remote-header-name cannot be combined
+filename=
+append
+Content-disposition:
+%s%s%s
+etag:
+--ipfs-gateway was given a malformed URL
+%s.%06ld 
+%04zx: 
+CURLOPT_TCP_FASTOPEN
+CURLOPT_WRITEDATA
+CURLOPT_INTERLEAVEDATA
+CURLOPT_WRITEFUNCTION
+CURLOPT_READFUNCTION
+CURLOPT_SEEKDATA
+CURLOPT_SEEKFUNCTION
+CURLOPT_URL
+CURLOPT_NOPROGRESS
+CURLOPT_NOBODY
+CURLOPT_XOAUTH2_BEARER
+CURLOPT_PROXY
+proxy support is disabled in this libcurl
+CURLOPT_PROXYTYPE
+CURLOPT_HTTPPROXYTUNNEL
+CURLOPT_PRE_PROXY
+CURLOPT_PROXYAUTH
+CURLOPT_SUPPRESS_CONNECT_HEADERS
+CURLOPT_FAILONERROR
+CURLOPT_REQUEST_TARGET
+CURLOPT_DIRLISTONLY
+CURLOPT_APPEND
+CURLOPT_NETRC
+CURLOPT_NETRC_FILE
+CURLOPT_TRANSFERTEXT
+CURLOPT_LOGIN_OPTIONS
+CURLOPT_USERPWD
+CURLOPT_ERRORBUFFER
+CURLOPT_TIMEOUT_MS
+cannot mix --continue-at with --data
+CURLOPT_POSTFIELDSIZE_LARGE
+cannot mix --continue-at with --form
+CURLOPT_MIMEPOST
+CURLOPT_HTTPAUTH
+CURLOPT_HTTPHEADER
+CURLOPT_REFERER
+CURLOPT_USERAGENT
+CURLOPT_FOLLOWLOCATION
+CURLOPT_UNRESTRICTED_AUTH
+CURLOPT_AWS_SIGV4
+Illegal date format for -z, --time-cond (and not a file name). Disabling time condition. See curl_getdate(3) for valid date syntax.
+socks5-gssapi-service
+socks5-hostname
+ssl-allow-beast
+CURLOPT_AUTOREFERER
+CURLOPT_PROXYHEADER
+CURLOPT_HEADEROPT
+CURLOPT_MAXREDIRS
+Failed to open %s
+preproxy
+request-target
+CURLOPT_HTTP_VERSION
+CURLOPT_POSTREDIR
+CURLOPT_ACCEPT_ENCODING
+CURLOPT_TRANSFER_ENCODING
+CURLOPT_IPRESOLVE
+You must select either --fail or --fail-with-body, not both.
+ftp-alternative-to-user
+pinnedpubkey
+post303
+remove-on-error
+CURLOPT_HTTP09_ALLOWED
+HTTP/0.9 is not supported in this build
+CURLOPT_FTPPORT
+CURLOPT_LOW_SPEED_LIMIT
+CURLOPT_LOW_SPEED_TIME
+CURLOPT_MAX_SEND_SPEED_LARGE
+CURLOPT_MAX_RECV_SPEED_LARGE
+CURLOPT_RESUME_FROM_LARGE
+CURLOPT_PROXY_KEYPASSWD
+CURLOPT_SSH_PRIVATE_KEYFILE
+CURLOPT_SSH_PUBLIC_KEYFILE
+CURLOPT_SSH_HOST_PUBLIC_KEY_SHA256
+CURLOPT_SSH_COMPRESSION
+CURLOPT_CAINFO
+CURLOPT_CAPATH
+ignoring %s, not supported by libcurl
+SSL_CERT_DIR environment variable
+--capath
+CURLOPT_PROXY_CAPATH
+ignoring --proxy-capath, not supported by libcurl
+CURLOPT_CRLFILE
+CURLOPT_PINNEDPUBLICKEY
+CURLOPT_SSL_EC_CURVES
+CURLOPT_CERTINFO
+CURLOPT_SSLCERT
+CURLOPT_PROXY_SSLCERT
+CURLOPT_SSLCERTTYPE
+CURLOPT_SSLKEY
+CURLOPT_PROXY_SSLKEY
+CURLOPT_SSLKEYTYPE
+CURLOPT_PROXY_SSLKEYTYPE
+CURLOPT_DOH_SSL_VERIFYPEER
+CURLOPT_SSL_VERIFYSTATUS
+remote-name
+remote-name-all
+ssl-no-revoke
+TrackMemory
+max-filesize
+--test-event is ignored unless a debug build
+list
+false-start
+form-escape
+ftp-account
+proxy-pass
+proxy-ssl-allow-beast
+proxy1.0
+remote-header-name
+CURLOPT_DOH_SSL_VERIFYSTATUS
+CURLOPT_SSL_FALSESTART
+CURLOPT_SSLVERSION
+CURLOPT_PROXY_SSLVERSION
+CURLOPT_PROXY_SSL_OPTIONS
+CURLOPT_PATH_AS_IS
+.ssh/known_hosts
+CURLOPT_SSH_KNOWNHOSTS
+Couldn't find a known_hosts file
+CURLOPT_FILETIME
+CURLOPT_CRLF
+CURLOPT_POSTQUOTE
+CURLOPT_PREQUOTE
+--trace-ascii overrides an earlier trace/verbose option
+proxy-ntlm
+skipped provided cookie, the cookie header would go over %u bytes
+CURLOPT_COOKIE
+CURLOPT_COOKIEFILE
+CURLOPT_COOKIEJAR
+CURLOPT_TIMECONDITION
+CURLOPT_TIMEVALUE_LARGE
+CURLOPT_CUSTOMREQUEST
+CURLOPT_STDERR
+CURLOPT_INTERFACE
+CURLOPT_KRBLEVEL
+CURLOPT_XFERINFOFUNCTION
+CURLOPT_DNS_SERVERS
+CURLOPT_DNS_INTERFACE
+CURLOPT_DNS_LOCAL_IP4
+expand-
+proxy-crlfile
+CURLOPT_DNS_LOCAL_IP6
+CURLOPT_TELNETOPTIONS
+CURLOPT_CONNECTTIMEOUT_MS
+CURLOPT_DOH_URL
+etag-save
+proxy-anyauth
+CURLOPT_SSL_CIPHER_LIST
+CURLOPT_PROXY_SSL_CIPHER_LIST
+CURLOPT_TLS13_CIPHERS
+CURLOPT_PROXY_TLS13_CIPHERS
+CURLOPT_FTP_USE_EPSV
+CURLOPT_FTP_USE_EPRT
+CURLOPT_DEBUGFUNCTION
+CURLOPT_DEBUGDATA
+CURLOPT_SSLENGINE
+CURLOPT_FTP_CREATE_MISSING_DIRS
+CURLOPT_MAXFILESIZE_LARGE
+CURLOPT_USE_SSL
+CURLOPT_FTP_SSL_CCC
+CURLOPT_SOCKS5_GSSAPI_NEC
+post302
+proto-redir
+CURLOPT_PROXY_SERVICE_NAME
+CURLOPT_SERVICE_NAME
+CURLOPT_FTP_ACCOUNT
+CURLOPT_IGNORE_CONTENT_LENGTH
+CURLOPT_FTP_SKIP_PASV_IP
+CURLOPT_FTP_FILEMETHOD
+CURLOPT_LOCALPORT
+CURLOPT_FTP_ALTERNATIVE_TO_USER
+CURLOPT_SSL_SESSIONID_CACHE
+CURLOPT_HTTP_CONTENT_DECODING
+CURLOPT_TCP_KEEPALIVE
+CURLOPT_TCP_KEEPIDLE
+CURLOPT_TCP_KEEPINTVL
+post301
+Field file name not allowed here: %s
+engine
+output-dir
+parallel
+CURLOPT_TFTP_BLKSIZE
+CURLOPT_MAIL_FROM
+CURLOPT_MAIL_RCPT
+CURLOPT_MAIL_RCPT_ALLOWFAILS
+CURLOPT_FTP_USE_PRET
+CURLOPT_NEW_FILE_PERMS
+CURLOPT_PROTOCOLS_STR
+CURLOPT_REDIR_PROTOCOLS_STR
+CURLOPT_HEADERDATA
+CURLOPT_RESOLVE
+CURLOPT_CONNECT_TO
+CURLOPT_TLSAUTH_PASSWORD
+CURLOPT_TLSAUTH_TYPE
+CURLOPT_PROXY_TLSAUTH_USERNAME
+output
+%s%s/%s%s
+dump-header
+netrc-optional
+CURLOPT_PROXY_TLSAUTH_PASSWORD
+CURLOPT_PROXY_TLSAUTH_TYPE
+CURLOPT_GSSAPI_DELEGATION
+CURLOPT_MAIL_AUTH
+CURLOPT_SASL_AUTHZID
+CURLOPT_SASL_IR
+CURLOPT_ABSTRACT_UNIX_SOCKET
+CURLOPT_DEFAULT_PROTOCOL
+CURLOPT_EXPECT_100_TIMEOUT_MS
+CURLOPT_TFTP_NO_OPTIONS
+UnixSockets
+doh-url
+max-redirs
+metalink
+negotiate
+CURLOPT_HAPPY_EYEBALLS_TIMEOUT_MS
+CURLOPT_HAPROXYPROTOCOL
+CURLOPT_HAPROXY_CLIENT_IP
+CURLOPT_DISALLOW_USERNAME_IN_URL
+CURLOPT_ALTSVC
+CURLOPT_HSTS
+CURLOPT_INFILESIZE_LARGE
+no transfer performed
+Transfer took %ld ms, waits %ldms as set by --rate
+curl: (%d) %s
+More details here: https://curl.se/docs/sslcerts.html
+curl failed to verify the legitimacy of the server and therefore could not
+establish a secure connection to it. To learn more about this situation and
+how to fix it, please visit the web page mentioned above.
+doh-insecure
+manual
+curl: (%d) The requested URL returned error: %ld
+Error setting extended attributes on '%s': %s
+Failed writing body
+(retrying all errors)
+location-trusted
+no multipart to terminate
+location
+: timeout
+: connection refused
+: HTTP error
+: FTP error
+dns-servers
+list-only
+local-port
+The Retry-After: time would make this command line exceed the maximum allowed time for retries.
+Problem %s. Will retry in %ld seconds. %ld retries left.
+Throwing away %ld bytes
+Failed to truncate file
+Failed seeking to end of file
+curl: (%d) Failed writing body
+Removed output file: %s
+Failed removing: %s
+Skipping removal; not a regular file: %s
+limit-rate
+stdin: %s
+libcurl
+Setting custom HTTP method to HEAD with -X/--request may not work the way you want. Consider using -I/--head instead.
+malformed target URL
+dns-ipv6-addr
+Debug
+http://
+keepalive-time
+/.config
+dns-interface
+keepalive
+unrecognized protocol '%s'
+json
+singlecwd
+ipv6
+XDG_CONFIG_HOME
+ipv4
+passive
+ipfs-gateway
+CURL_HOME
+interface
+policy
+disallow-username-in-url
+ftp-ssl-reqd
+This is not the full help, this menu is stripped into categories.
+Use "--help category" to get an overview of all categories.
+For all options use the manual or "--help all".
+Content-Type: application/json
+Usage: curl [options...] <url>
+Failed to set filetime %ld on '%s': %s
+http3
+/dev/tty
+disable-epsv
+pkcs11:
+%s/.ipfs/
+disable-eprt
+%s&%s
+gsasl
+.curlrc
+disable
+  return (int)ret;
+DL% UL%  Dled  Uled  Xfers  Live Total     Current  Left    Speed
+%3ld
+time
+  CURL *hnd;
+%3ldd %02ldh
+  CURLcode ret;
+%2ld.%0ldM
+delegation
+digest
+unsupported %s unit. Use G, M, K or B
+unsupported --rate unit
+GSS-API
+CURLPROXY_HTTP
+invalid number specified for %s
+CURLPROXY_HTTPS
+xattr
+#include <curl/curl.h>
+write-out
+CURLPROXY_SOCKS5_HOSTNAME
+version
+ ************************************************************************/
+CURLAUTH_DIGEST
+data-urlencode
+user-agent
+variable
+CURLAUTH_NTLM_WB
+user
+ * All curl_easy_setopt() options are documented at:
+data-raw
+http1.1
+url-query
+use-ascii
+CURL_HTTP_VERSION_3
+upload-file
+   them yourself.
+unix-socket
+CURL_SSLVERSION_SSLv2
+data-binary
+trace-ids
+trace-time
+CURL_SSLVERSION_TLSv1_2
+trace-config
+/* Here is a list of options the curl code used that cannot get generated
+data-ascii
+http1.0
+tr-encoding
+trace
+trace-ascii
+CURL_TIMECOND_IFMODSINCE
+tlsv1.3
+  %s
+tlsv1.2
+CURLFTPSSL_CCC_NONE
+data
+tlsv1.0
+tlsv1.1
+CURLUSESSL_TRY
+tlsv1
+Failed to open %s to write libcurl code
+http0.9
+tlsuser
+HSTS
+curves
+tlsauthtype
+CURLSSLOPT_AUTO_CLIENT_CERT
+tls13-ciphers
+tls-max
+curl_easy_setopt(hnd, %s, %ldL);
+crlfile
+tftp-no-options
+time-cond
+%s(long)%s%s
+tftp-blksize
+curl_easy_cleanup(hnd);
+crlf
+hsts
+tcp-nodelay
+telnet-option
+test-event
+%ldL
+tcp-fastopen
+suppress-connect-headers
+blob pointer
+create-file-mode
+stderr
+styled-output
+curl_easy_setopt(hnd, %s, %s);
+sslv3
+hnd = curl_easy_init();
+sslv2
+%sgateway
+HTTP2
+create-dirs
+ssl-reqd
+curl_mime_data(part%d, "%s", CURL_ZERO_TERMINATED);
+Cannot create directory %s because you exceeded your quota
+FTP protocol options
+                  (curl_seek_callback) fseek, NULL, stdin);
+cookie-jar
+FILE protocol options
+curl_mime_type(part%d, "%s");
+%s resides on a read-only file system
+General DNS options
+hostpubmd5
+cookie
+The command line tool itself
+CURLOPT_SSL_ENABLE_NPN
+curl
+You don't have permission to create %s
+Low level networking operations
+IPFS automatic gateway detection failed
+connection
+continue-at
+Different types of authentication methods
+connect-to
+ %-11s %s
+%s in URL position %zu:
+%*s^
+ %-*s  %s
+Binary output can mess up your terminal. Use "--output -" to tell curl to output it to your terminal anyway, or consider "--output <FILE>" to save to a file.
+  <none>
+Failed to open the file %s: %s
+Build-time engines:
+nested brace
+WARNING: curl and libcurl versions do not match. Functionality may be affected.
+connect-timeout
+8.7.1
+HTTPS-proxy
+Features:
+ ipfs ipns
+header{
+overflow in filename generation
+rtmp
+%output{
+Protocols:
+errormsg
+compressed-ssh
+2024-03-27
+header_json
+Release-Date: %s
+File size larger in the end than when started. Dropping at least %ld bytes
+curl 8.7.1 (aarch64-apple-darwin) %s
+head
+WARNING: this libcurl is Debug-enabled, do not use in production
+compressed
+category
+Invalid category provided, here is a list of all categories:
+capath
+%s: %s
+ciphers
+post
+HTTP Post specific options
+Options related to any kind of command line output of curl
+"curl_version":
+POP3 protocol options
+requires parameter
+pop3
+cert-type
+imap
+IMAP protocol options
+Options that don't fit into any other category
+Filesystem output
+SMTP protocol options
+All TLS/SSL related options
+cert
+a specified protocol is unsupported by libcurl
+used '--no-' for option that isn't a boolean
+variable expansion failure
+GET (-G, --get)
+aws-sigv4
+TELNET protocol options
+multipart formpost (-F, --form)
+PUT (-T, --upload-file)
+POST
+Unnecessary use of -X or --request, %s is already inferred.
+telnet
+debug
+num_connects
+num_headers
+num_redirects
+onerror
+proxy_ssl_verify_result
+proxy_used
+redirect_url
+remote_ip
+remote_port
+response_code
+scheme
+size_download
+size_header
+size_request
+size_upload
+speed_download
+speed_upload
+ssl_verify_result
+stdout
+time_appconnect
+time_connect
+time_namelookup
+time_pretransfer
+time_redirect
+time_starttransfer
+time_total
+url.scheme
+url.user
+url.password
+url.options
+url.host
+url.port
+url.path
+url.query
+url.fragment
+url.zoneid
+urle.scheme
+urle.user
+urle.password
+urle.options
+urle.host
+urle.port
+urle.path
+urle.query
+urle.fragment
+urle.zoneid
+url_effective
+urlnum
+xfer_id
+cert:
+"%s":
+"%s":null
+"%s":%ld
+%03ld
+%lu.%06lu
+___chkstk_darwin
+___darwin_check_fd_set_overflow
+___error
+___memcpy_chk
+___memset_chk
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+___stdinp
+___stdoutp
+___strncpy_chk
+_bsearch
+_bzero
+_calloc
+_clock_gettime
+_close
+_curl_easy_cleanup
+_curl_easy_escape
+_curl_easy_getinfo
+_curl_easy_header
+_curl_easy_init
+_curl_easy_nextheader
+_curl_easy_pause
+_curl_easy_perform
+_curl_easy_setopt
+_curl_easy_strerror
+_curl_free
+_curl_getdate
+_curl_getenv
+_curl_global_cleanup
+_curl_global_init
+_curl_global_trace
+_curl_maprintf
+_curl_mfprintf
+_curl_mime_addpart
+_curl_mime_data
+_curl_mime_data_cb
+_curl_mime_encoder
+_curl_mime_filedata
+_curl_mime_filename
+_curl_mime_free
+_curl_mime_headers
+_curl_mime_init
+_curl_mime_name
+_curl_mime_subparts
+_curl_mime_type
+_curl_mprintf
+_curl_msnprintf
+_curl_multi_add_handle
+_curl_multi_cleanup
+_curl_multi_info_read
+_curl_multi_init
+_curl_multi_perform
+_curl_multi_poll
+_curl_multi_remove_handle
+_curl_mvaprintf
+_curl_mvfprintf
+_curl_share_cleanup
+_curl_share_init
+_curl_share_setopt
+_curl_slist_append
+_curl_slist_free_all
+_curl_strequal
+_curl_strnequal
+_curl_url
+_curl_url_cleanup
+_curl_url_get
+_curl_url_set
+_curl_version
+_curl_version_info
+_fclose
+_fcntl
+_fdopen
+_feof
+_ferror
+_fflush
+_fgets
+_fileno
+_fopen
+_fputc
+_fputs
+_fread
+_free
+_freopen
+_fseek
+_fsetxattr
+_fstat
+_ftell
+_ftruncate
+_fwrite
+_getc
+_getenv
+_geteuid
+_gettimeofday
+_ie_getpwuid
+_inflate
+_inflateEnd
+_inflateInit2_
+_ioctl
+_isatty
+_localtime
+_lseek
+_malloc
+_memchr
+_memcpy
+_memmove
+_mkdir
+_open
+_pipe
+_putchar
+_puts
+_qsort
+_read
+_realloc
+_select
+_setlocale
+_signal
+_sscanf
+_stat
+_strcasecmp
+_strchr
+_strcmp
+_strcpy
+_strcspn
+_strdup
+_strerror
+_strlen
+_strncmp
+_strncpy
+_strpbrk
+_strrchr
+_strstr
+_strtod
+_strtok
+_strtol
+_strtoul
+_tcgetattr
+_tcsetattr
+_time
+_unlink
+_utimes
+dd_file_name_to_url
+ll_xfers
+free
+Linit
+addf
+rvaddf
+dyn_
+~nonblock
+strtoofft
+info
+stomrequest_helper
+lean_getout
+Fonfig_
+Xreate_dir_hierarchy
+elegation
+umpeasysrc
+lean
+mime_count
+perform
+slist_count
+toohard
+asysrc_
+rrorf
+sproxy
+ames
+pnego
+altsvc
+tls_srp
+memory
+string
+ndfile
+cccmethod
+filemethod
+eature_
+ormparse
+write_xattr
+args
+libcurl_info
+url_file_name
+rameter
+ss_r
+filetime
+cleanup
+match_url
+next_url
+lob_
+text
+aderJSON
+ugehelp
+WriteString
+quoted
+ew_getout
+otef
+JSON
+rWriteOut
+tput_expected
+perate
+_args
+am2text
+finalize
+meter
+barinit
+oken
+count
+2num
+gress
+_MAX
+HTTP_VERSION
+NETRC
+SSLVERSION
+TIMECOND
+AUTH
+FTPSSL_CCC
+PROXY
+SSLOPT
+USESSL
+opt_nv_CURL
+cs2ms
+free_all
+offset
+tls_max
+uplocompare4sort
+din_upload
+ingle_transfer_cleanup
+list_wc_
+ader_cb
+busy_cb
+bitmask
+enum
+mimepost
+slist
+_stderr_file
+ek_cb
+tderr
+create_output_file
+debug_cb
+list_engines
+mime_free
+progress_cb
+read
+version_info
+write_cb
+2curlmime
+ransfers
+vnow
+expand
+SetHTTPrequest
+_mh_execute_header
+built_in_protos
+ipfs_url_rewrite
+main
+warnf
+xferinfo_cb
+f$lXL
+_SetHTTPrequest
+__mh_execute_header
+_add_file_name_to_url
+_all_xfers
+_built_in_protos
+_clean_getout
+_config_free
+_config_init
+_create_dir_hierarchy
+_curlinfo
+_curlx_dyn_addf
+_curlx_dyn_vaddf
+_curlx_nonblock
+_curlx_strtoofft
+_customrequest_helper
+_delegation
+_dumpeasysrc
+_easysrc_add
+_easysrc_addf
+_easysrc_clean
+_easysrc_cleanup
+_easysrc_code
+_easysrc_data
+_easysrc_decl
+_easysrc_mime_count
+_easysrc_perform
+_easysrc_slist_count
+_easysrc_toohard
+_errorf
+_feature_altsvc
+_feature_brotli
+_feature_hsts
+_feature_http2
+_feature_http3
+_feature_httpsproxy
+_feature_libz
+_feature_names
+_feature_ntlm
+_feature_ntlm_wb
+_feature_spnego
+_feature_ssl
+_feature_tls_srp
+_feature_zstd
+_file2memory
+_file2string
+_findfile
+_formparse
+_ftpcccmethod
+_ftpfilemethod
+_fwrite_xattr
+_get_args
+_get_libcurl_info
+_get_url_file_name
+_getfiletime
+_getparameter
+_getpass_r
+_glob_cleanup
+_glob_match_url
+_glob_next_url
+_glob_url
+_headerJSON
+_helpf
+_helptext
+_hugehelp
+_ipfs_url_rewrite
+_jsonWriteString
+_jsonquoted
+_main
+_new_getout
+_notef
+_operate
+_ourWriteOut
+_ourWriteOutJSON
+_output_expected
+_param2text
+_parse_args
+_parseconfig
+_progress_finalize
+_progress_meter
+_progressbarinit
+_proto2num
+_proto_count
+_proto_file
+_proto_ftp
+_proto_ftps
+_proto_http
+_proto_https
+_proto_ipfs
+_proto_ipns
+_proto_rtsp
+_proto_scp
+_proto_sftp
+_proto_tftp
+_proto_token
+_secs2ms
+_setfiletime
+_setopt_nv_CURLAUTH
+_setopt_nv_CURLFTPSSL_CCC
+_setopt_nv_CURLPROXY
+_setopt_nv_CURLSSLOPT
+_setopt_nv_CURLUSESSL
+_setopt_nv_CURL_HTTP_VERSION
+_setopt_nv_CURL_NETRC
+_setopt_nv_CURL_SSLVERSION
+_setopt_nv_CURL_SSLVERSION_MAX
+_setopt_nv_CURL_TIMECOND
+_setvariable
+_single_transfer_cleanup
+_slist_wc_append
+_slist_wc_free_all
+_stdin_upload
+_str2offset
+_str2tls_max
+_struplocompare4sort
+_tool2curlmime
+_tool_create_output_file
+_tool_debug_cb
+_tool_header_cb
+_tool_help
+_tool_list_engines
+_tool_mime_free
+_tool_progress_cb
+_tool_read_cb
+_tool_readbusy_cb
+_tool_seek_cb
+_tool_set_stderr_file
+_tool_setopt
+_tool_setopt_SSLVERSION
+_tool_setopt_bitmask
+_tool_setopt_enum
+_tool_setopt_mimepost
+_tool_setopt_slist
+_tool_stderr
+_tool_version_info
+_tool_write_cb
+_transfers
+_tvnow
+_varcleanup
+_varexpand
+_warnf
+_xferinfo_cb
+___memmove_chk
+___strcpy_chk
+_memcmp
+radr://5614542
+X')t
+6>-.
+3{]T2
+8S22
+rdYB4
+7:pK
+(3vF
+LTpU
+T^Nm
+>#tC
+/i2K
+nI=%K
+O\xF
+hk_/U
+~Dy'u
+=P.C
+mk:9
+gZL*
+TCu$
+NAsy
+W"7h@
+[1|p
+dm0K
+Ayxq
+7l+%
+subject.CN
+j<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>platform-application</key>
+<true/>
+<key>com.apple.private.security.no-container</key>
+<key>com.apple.private.skip-library-validation</key>
+</dict>
+</plist>
+platform-application
+'com.apple.private.security.no-container
+)com.apple.private.skip-library-validation

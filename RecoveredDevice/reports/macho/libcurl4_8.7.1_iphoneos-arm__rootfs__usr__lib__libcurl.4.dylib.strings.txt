@@ -1,0 +1,4447 @@
+__TEXT
+__text
+__stubs
+__stub_helper
+__cstring
+__const
+__unwind_info
+__eh_frame
+__DATA_CONST
+__got
+__DATA
+__la_symbol_ptr
+__data
+__common
+__bss
+__LINKEDIT
+/usr/lib/libcurl.4.dylib
+/usr/lib/libcares.2.dylib
+/usr/lib/libnghttp2.14.dylib
+/usr/lib/libidn2.0.dylib
+/usr/lib/librtmp.1.dylib
+/usr/lib/libgmp.10.dylib
+/usr/lib/libgnutls.30.dylib
+/usr/lib/libhogweed.6.dylib
+/usr/lib/libnettle.8.dylib
+/usr/lib/libssh2.1.dylib
+/usr/lib/libssl.3.dylib
+/usr/lib/libcrypto.3.dylib
+/usr/lib/libzstd.1.dylib
+/usr/lib/libbrotlidec.1.dylib
+/usr/lib/libz.1.dylib
+@rpath/libiosexec.1.dylib
+/usr/lib/libSystem.B.dylib
+/usr/lib
+)c6P
+kb6p
+Af60
+I>X)
+hB>X
+xP6p
+YP60
+J@6P
+O3@y
+U)E/@
+)0>X)
+TA36
+&>X)
+@9?u
+q@)Zz
+h"60
+i88?
+@9?5
+@9?%
+{@X4
+k;8|
+?k:8y
+K)}8
+h}=X
+jh8?
+Jn=XJ
+@9)m
+@9)u
+jh8(
+@9Ho
+jyhx)
+Th&A
+Rhjh8(/(7H
+4h&A
++@9*
+/@9K
+3@9k
+7(cM9(
+(%?X`
++ih8J
+T"~40
+T"|4p
+b{4p
+A9ib4p
+4A}4P
+b~4P
+J{hx)
+a~4p
+bx4p
+T!l40
+bZ40
+6h?A
+"T40
+Th#A
+TH#A
+T(0@9
+4HK@
+jh8K
+(s;X
+6@9)
+6@9*
+f;X)
+ie;X)
+T)S@
+=X`F@
+7y3P
+!r3p
+jp3p
+an30
+SA9h
+SA9H
+4(3@
+(SA9
+TB=3P
+B730
+r)}*
+(lM9h
+( =X
+r)}+
+HX:X
+iV:X)
+(EG9
+EG9)y
+EG9)
+)6:X)
+6h"@
+aM9*
+(aM9i
+)D20
+"g20
+R).<
+"#20
+aG2P
+}9X)
+p9X)
+Bz! 
+E9)y
+h-9X
+i)9X)
+I"9X)
+J!@9j
+)aM9
+Tbz(
+T`J5
+a@9)
+)v8X)
+jjh8+ij8kj(8
+Rhj@
+)f8X)
+4hj@
+KaM9
+r)}.
+=I`@
+(`M9
+9`_@
+Th+@
+7wc@
+Al0P
+)1B9
+A.0P
+5('A
+Ta*@
+TH%7
+4Hky8
+4Hky8h
+4a.@
+jh8)
+(n9X
+(h9X
+@9?}
+@9?-
+@9_!
+HP9X
+H89X
+'9X 
+4Av/0
+4Wt/p
+aV/p
+AT/0
+i|8?%
+j`8hK
+A15p
+j`8h
+!J/P
+A4/p
+9a'/p
+8&/p
+kh8)
+!H9H
+=h~A
+&H9i
+"H9(
+@8li
+H}8X 
+(z8X
+Hy8X
+hx8X
+(v8X
+kz8(
+!S8X
+hK8X
+iA8X
+(;8X
+H88X
+J|.P
+l{.0
+4i{.P
+#8Xi
+Hn5X
+4a].
+i5X)
+@9Ie
+)Y5X)
+@8mil8M
+IQ5X)
+7X@?.P
+@8+ik8
+H?5X
+55X)
+i05X)
+jy8_
+Ji8K
+jI(89
+i 8h
+?i(8
+?I(8
+!@9j
+Ri6@y(
+yIp@y
+x@9)
+hz@9
+yh2@yi6@y(
+h:@yi2@y(
+yhz@9
+RJy3
+Lii8k
+h:@y@
+u@yh
+*EG9J
+7jf@
+HEG9
+9h2A
+Rhjh8
+ix4X)
+Hv4X
+"n-p
+j(x#}@
+p4X)
+hn4X
+(x#}@
+)e4X)
+a\-P
+1B9(
+Rh*A
+5a$-P
+Thj@
+Th&D
+ThJD
+Th2A
+Ji8L
+Jh8+
+ZJAI
+ThCB
+ic3X)
+ao,0
+vo,0
+Ak,p
+RBk,
+iO3X)
+Txjt8
+4tjh8
+TaB(
+T|2@
+@9Lik8
+hy6X
+4h:D
+9hb@
+FG9h
+h@5X
+H65X
+7hf@
+(6hZ@
+Rij(8`b@
+7`b@
+4hf@
+EG9h
+Thf@
+ThB@9
+ )Zz#
+Lil8l
+Lil8b
+hh8h
+Rhb@
+ii8_
+({4X 
+{ixJ
+c4X 
+[4X 
+(24X6
+4X@/@
+4X@3@
+CA9)
+j68S
+3X`6@
+ar+P
+J\9h
+S9)y
+9h&E
+9h*E
+zL+0
+hB\9
+i)8hZ
+jh8h
+)!@9i
+;@9H
+1B9H
+4`JB
+!e*p
+Taa*P
+THW*p
+hJ\9
+4HA*P
+hF\9
+B5*P
+!9*p
+b1*P
+a)*P
+A!*0
+B *p
+(aM9H
+86(IB
+4*QB
+(7(MB
+H?0X
+*0X)
+Rhjh8)
+*S(0
+R6Ah
+ht2X
+bM9J
+'I)(!
+Hl2X
+Riji8
+Riji8?
+_@9(
+iM9h
+7Hc)p
+B\)p
+X7bV)
+TBO)
+"E)p
+aG)p
+86(LB
+hh8)
+T(LB
+4(LB
+Riji8i
+Rhjh8I2)
+*2)0
+"1)P
+T/X)
+lii8
+RLi)8)
+jM9(
+5h:A
+9h:A
+T`b@
+Hn1X 
+hm1X
+j68(SB
+(i1X
+k78(SB
+Hc1X
+Rhjh8h
+S96y
+9hB\9
+)cM9I
+h[1X
+(Y1X
+">1X 
+Iu-\
+Nb-\
+@t-\
+21X 
+ii8J
+@9?)
+yixJ
+@9_)
+)!@9?
+T`.@
+Lih8k
+TjzC
+Lyhxk
+Lyixk
+DQJy
+,ij8k
+iRm9I
+iRm9
+Tj>J
+(}0X
+hy0X
+(p0X
+Th*@
+T(+@
+4h*@
+@9?+
+H!0X
+i<8aRI
+@9_%
+9hJM
+h&C)
+VC,P
+4`Z@
+TA`'
+Rhjh8H
+T!['
+4-X)
+ij8j
+4a)'
+_8?u
+mM9H
+H!/X 
+?k88
+h,X)
+?k78
+{Z%P
++O)J
+IJ,X)
+hF,X
+I:,X)
+1,X)
+TJ!@9j
+!^&P
+I+$0
+)*$p
+ S&p
+`(&0
+a`&p
+86![&0
+@9I0&P
+5aW&p
+x4$0
+aF&p
+@=&0
+w9)y
+x9)y
+7hfM9(
+(`M9h
+hj8j
+T`"7
+6h&A
+S.X`
+S.X`&I
+(Q.X`&I
+bM9h
+aM9H
+4(`M9
+hb@9
+Rhb@9
+ThC@9(
+Aw#0
+!x#P
+iA+X)
+h>+X
+@8?%
+'+X)
+i +X)
+hi8?
+iW%0
+iW%p
+ P%P
+AD%0
+5`2I
+#'#p
+T9?)
+-X`6I
+!_%P
+7a(%P
+Th2I
+TA$%0
+5Aa$P
+C-X`
+hB-X`
+Tk!@9k
+r?-Aq
+5hrF
+Thb@
+7HcM9hC07H
+Th.A
+4`~C
+T(#@9
+T*/@9K
+*3@9h
+R{nF
+jyix
+TkJ)P
+T9hQ
+E1Jy
+f(6h
+HYP7
+@9HX86
+T@x"0
+ w"0
+I(6h
+Tk'@9l
+j+@9_%
+HcM9H
+06h&A
+5h&A
+7J[C
+T@]$
+aO"P
+RcO"P
+Ti#@9?
+Tk/@9l
+j3@9_%
+AG"P
+R#u$0
+T@9"p
+,X`&I
+a5"0
+aa$P
+!Z$0
+A%$P
+5bnF
+Ak$p
+a!$P
+T!c$
+Ri*A
+87crF
+AP$0
+R+hh8l
+e,X 
+_k88
+hW,X 
+HT,X
+5AA$0
+h#,X 
+Pe)X
+ A9h
+hkj8
+(#A9(
+B)X)
+h-)X
+R)`@
+R)I@
+)%)X)
+H#)X
+ )X)
+jAE9
+hAE9
+7h!@
+ThMA
+@9h,(6
+Az#p
+BE9(
+"c#P
+!a#p
+T)XC
+4Ai P
+1(X)
+4ib@
+THOA
+ThZ 0
+(CE9
+!+ P
++yhxJ
+6@9(
+C9)y
+C9I}"p
+Bz"P
+T"h"p
+HM*X
+HD*X
+hC*X
+TAS"P
+"9"0
+B7"0
+"6"p
+(w'X
+Ip'X)
+hBE9
+ji8l
+ThNA
+TI$&P
+)2'X)
+0'X)
+H@E9
+THLA
+irj9#
+BE9I
+I@E9
+k78h
+kj8+
+CL9I
+(ih8
+kh8?%
+9a"I
+km8m
+kl8l
+ij8+
+*ij8
++ij8
+([&X
+V&X)
+ )Zzi
+ )Yz)
+@9(ih8
+AL!0
+*kh8)
+@9?A
+4hn@8
+kn(X;
+Hc@9i
+(k(X
+Hc@9
+b@9J
+hG(X
+*eM9
+T 5@
+eM9i
+h$(X
+ @9H
+X@9)
+(G%X
+=%X)
+RhZC
+!j P
+7ibC
+!L 0
+aI 0
+nS9)
+7hfM9
+h:Iy
+zixJ
+T"!B
+T(oS9
+y(oS9
+Th#B
+ThoS9
+J)3@
+5hoS9
+hoS9
+Th3Iy
+T:#B
+(hb8
+?'X@
+(7'X gB
+nS9h
+jS9)
+(lS9
+6Iy)
+TJ!B
+-ik8
+j58`
+*7 @
+*6(@
+*90@
+*4<@
+hR@9
+6t*@
+j48t:
+h2&X
+h/&X
+6v*@
+H"&X
+4(3@9
+yD"0
+y9"0
+94"0
+4H3@9
+4HO@9
+4(g@9
+i)8J
+7jP@
+Th0J
+mim8
+mim8M
+hih8H
+9lil8H
+yj$J
+B9)]
+Lil8
+9kEL
+Kik8
+9k0J
+Iii8
+9hP@
+hkh8
+9ih8?
+*ij8_
+e@9(ih8
+TiF@
+TX+@
+iR@9I
+ThF@
+9 ;@
+ij8k
+yjx)
+hi8J
+ki}|
+T*}|
+ih8)
+Z)(7h
+:- 7
+#@9H
+Hv$X 
+3mi*8T
+(l$X
+#@9J
+@9H#
+(k)8
+3Mi)87
+3Mi)85
+(k!X
+h!X)
+hFG9
+9`f@
+5hZ@
+y,qA
+ThFG9
+=cB9
+DG9h
+T))@
+=hFG9
+Tub@
+hh8H
+&H)?
+ThB@
+iFG9)
+5hB@
+9cF@
+(Y#X
+Riji8h
+67{{
+a@9k
+a@9l
+ThFG9H
+Rbj@
+DG9H
+*{hx)
+!(6h
+?A9H
+9hRA
+3A9(?
+9I'A
+Riji8I
+3A9(
+)eM9)
+aM9(
+"X`&I
+=bj@
+FG9)
+BQ?y,qa
+EG9*
+EG9?
+(%"X
+R+ij8k
+EG9j
+rJ}+
+Mz!!
+jih8)
+ji8kki8l
+j68X
+)iu8(
+)@z 
+Jz`)Yz
+Tl=@8
+9vVD
+5hN@
+5h6@
+hjIy
+T)7B
+T(#B
+Hk{8
+T(cIy
+4)'A
+87A#B
+5H'B
+?@9i
+5hRm9
+r)}1
+hRm9
+ 7h.A
+9h.A
+9h*A
+r9)y
+T(|@
+r*}*
+Kh8h
+6h6@
+=tn@
+=`n@
+mij8
+RhzD
+RP9H
+7hn@
+j58vv
+ik8L!
+Kki8J
+ThBJ
+RJik8I%
+)QP9
+*hi)
+*ii(
+4h~@
+XA(@
+Tjv@
+9h6A
+?@9H
+j{8?)
+06`b(
+Rhjh8(
+X`&I
+X`*I
+X`6I
+A@9H
+6`b!
+A@9(
+5`~F
+V9)y
+X`ZD
+w9ky
+x9ky
+Y9)y
+W9)y
+X`f@
+T`f@
+@9?q
+X`*@
+A@yh
+ji8i
+%@yI
+JQBxI
+HyH@
+y( @yH8
+9ivE
+7hbC
+4hvE
+h;Iy(
+ki8J
+!@9k
+5Iy)
+?@9I
+j{8*k|8?
+j{8?5
+bM9H
+cM9(
+F@9h
++ih8Ki(8
+F@98
+rk}/
+TH(@
+TI(@
+HIh8Kik8
+ik8?
+Ii8*
+ij8?
+@9*ij8
+@9)y
+9iw8
+4TcN
+R(#B
+Qyy)
+UyyJ
+2@x)
+Z?AJk
+"(ka
+Rhz@
+4h*A
+4hb@
+7in@
+*h*A
+)aM9i
+7h*A
+87in@
+ThJM
+Rh&A
+Th>J
+Th&I
+RhVK
+ibM9I
+!@q`
+T+%B
+Rhjh8u
+r*9`FE
+hrj9
+hr*9hj@
+5`B!
+T(XC
+hi8Ki
+js8H
+yhb@
+9h&I
+=i*[9
+iVDy
+yiRDy
+yiJA
+9hfE
+7`fE
+7b&I
+jIj8
+jh8+ij8
+)5B9
+5hBw9
+J5B9_
+86Hu
+hr*9u
+*qj9J
+*q*9
+*hr*9
+X`fD
+4h^D
+1B9h
+ThZC
+ )Zz
+2@yi
+7hj@
+9bZF
+JJya
+KJy?
+oM9(
+9hj@
+c@9h
+r)}/
+6i2J
+7?h)8
+il8mim8Mi,8
+@9?m
+?k88y
+ji8)
+iki8
+iii8
+hih8
+)Yz(
+&@9H
+i68"
+Rhj68 
+(-@8
+Thi)8Hii8)
+(k{8
+k(8I
+Kil8+
+kj,8Ni
+J680
+Rvf@
+r)}-
+@9[i
+(H\9
+RA9H
+Rjj)xs
+EG9H
+@9(,
+?@9hj@
+A9J}
+AQ9i
+hBQ9
+ 7hjC
+RiJJ
+@9Kik8
+R(hh8IXC
+X)=@
+xj98
+j98y&
+aM95
+2_A@q
+b]9h
+b]9H
+P9h+
+P9h&
+@9iQ
+@9h187
+@9(A(6
+CE9h
+jh8H
+4`FB
+@9H|/6
+@9hz/6
+@9(y/6
+P9HO
+ikh8
+AQ)}
+# Your alt-svc cache. https://curl.se/docs/alt-svc.html
+# This file was generated by libcurl! Edit at your own risk.
+Excessive alt-svc header, ignoring.
+clear
+0123456789abcdefABCDEF:.
+Excessive alt-svc host name, ignoring.
+Unknown alt-svc port number, ignoring.
+persist
+Added alt-svc: %s:%d over %s
+%10s %512s %u %10s %512s %u "%64[^"]" %u %u
+%s %s%s%s %u %s %s%s%s %u "%d%02d%02d %02d:%02d:%02d" %u %d
+H1-PROXY
+destroy
+new tunnel state 'init'
+new tunnel state 'connect'
+new tunnel state 'receive'
+new tunnel state 'response'
+new tunnel state 'established'
+CONNECT phase completed
+new tunnel state 'failed'
+connect
+%s cannot be done over CONNECT
+allocate connect buffer
+Proxy CONNECT aborted due to timeout
+CONNECT start
+CONNECT send
+CONNECT receive
+CONNECT response
+CONNECT need to close+open
+Connect me again please
+CONNECT tunnel failed, response %d
+CONNECT tunnel established, response %d
+Establish HTTP proxy tunnel to %s
+Failed sending CONNECT to proxy
+Proxy CONNECT connection closed
+Proxy CONNECT aborted
+chunk reading DONE
+CONNECT response too large
+Ignore %ld bytes of response-body
+Ignore chunked response-body
+CONNECT: no content-length or chunked
+WWW-Authenticate:
+Proxy-authenticate:
+CONNECT: fwd auth header '%s'
+Content-Length:
+Ignoring Content-Length in CONNECT %03d response
+Connection:
+close
+Transfer-Encoding:
+Ignoring Transfer-Encoding in CONNECT %03d response
+chunked
+CONNECT responded chunked
+Proxy-Connection:
+HTTP/1.
+H2-PROXY
+Couldn't initialize nghttp2 callbacks
+Couldn't initialize nghttp2
+nghttp2_submit_settings() failed: %s(%d)
+nghttp2_session_set_local_window_size() failed: %s(%d)
+[0] init proxy ctx -> %d
+%s%s%s:%d
+Failed sending HTTP2 data
+[0] nw_out_writer(len=%zu) -> %zd, %d
+[%d] <- %s
+[%d] rcvd FRAME not for tunnel
+[%d] got http status: %d
+FRAME[DATA, len=%d, eos=%d, padlen=%d]
+FRAME[HEADERS, len=%d, hend=%d, eos=%d]
+FRAME[PRIORITY, len=%d, flags=%d]
+FRAME[RST_STREAM, len=%d, flags=%d, error=%u]
+FRAME[SETTINGS, ack=1]
+FRAME[SETTINGS, len=%d]
+FRAME[PUSH_PROMISE, len=%d, hend=%d]
+FRAME[PING, len=%d, ack=%d]
+FRAME[GOAWAY, error=%d, reason='%s', last_stream=%d]
+FRAME[WINDOW_UPDATE, incr=%d]
+FRAME[%d, len=%d, flags=%d]
+[%d] DRAIN select_bits=%x
+[%d] -> %s
+[%d] proxy_h2_on_stream_close, %s (err %d)
+[%d] header for non-tunnel stream: %.*s: %.*s
+:status
+[%d] status: HTTP/2 %03d
+[%d] header: %.*s: %.*s
+[0] CONNECT start for %s
+Establish HTTP/2 proxy tunnel to %s
+[%d] send, nghttp2_submit_request error: %s
+nghttp2_session_upgrade2() failed: %s(%d)
+[%d] tunnel_send_callback -> %zd
+[%d] new tunnel state 'init'
+[%d] new tunnel state 'connect'
+[%d] new tunnel state 'response'
+[%d] new tunnel state 'established'
+[%d] new tunnel state 'failed'
+[0] process %zu bytes in connection buffer
+[0] read %zu bytes nw data -> %zd, %d
+Failed receiving HTTP2 data
+[0] %zu bytes to nghttp2 -> %zd
+process_pending_input: nghttp2_session_mem_recv() returned %zd:%s
+[0] all data in connection buffer processed
+[0] process_pending_input: %zu bytes left in connection buffer
+[0] nw_in_reader(len=%zu) -> %zd, %d
+[0] nghttp2_session_send error (%s)%d
+[0] flush nw send buffer(%zu) -> EAGAIN
+[0] nw send buffer flushed
+WWW-Authenticate
+Proxy-Authenticate
+[0] CONNECT: fwd auth header '%s'
+HTTP/2 proxy, send again with decreased length
+[%d] remote flow window is exhausted
+[%d] cf_send(len=%zu) BLOCK: win %u/%zu blocked_len=%zu
+[0] send: nothing to do in this session
+[%d] cf_send(len=%zu) -> %zd, %d, h2 windows %d-%d (stream-conn), buffers %zu-%zu (stream-conn)
+[%d] increase window by %zd
+[%d] egress blocked, DRAIN
+[%d] cf_recv(len=%zu) -> %zd %d
+[%d] tunnel_recv(len=%zu) -> %zd, %d
+[%d] REFUSED_STREAM, try again on a new connection
+HTTP/2 stream %u was not closed cleanly: %s (err %u)
+HTTP/2 stream %u was reset
+[%d] handle_tunnel_close -> %zd, %d
+[0] conn alive -> %d, input_pending=%d
+HAPROXY
+PROXY UNKNOWN
+TCP6
+TCP4
+PROXY %s %s %s %i %i
+HTTPS-CONNECT
+connect, init
+connect, check h21
+connect, all failed
+connect -> %d, done=%d
+connect+handshake %s: %dms, 1st data: %dms
+using HTTP/3
+using HTTP/2
+using HTTP/1.x
+hard timeout of %dms reached, starting h21
+soft timeout of %dms reached, h3 has not seen any data, starting h21
+adjust_pollset -> %d socks
+data_pending
+UNIX
+TCP-ACCEPT
+Curl_conn_tcp_listen_set(%d)
+accepted_set(sock=%d, remote=%s port=%d)
+local address %s port %d...
+not connected yet
+connected
+connect to %s port %u from %s port %d failed: %s
+  Trying [%s]:%d...
+  Trying %s:%d...
+cf_socket_open() -> %d, fd=%d
+sa_addr inet_ntop() failed with errno %d: %s
+Could not set TCP_NODELAY: %s
+Could not set SO_NOSIGPIPE: %s
+Failed to set SO_KEEPALIVE on fd %d: errno %d
+Failed to set TCP_KEEPALIVE on fd %d: errno %d
+Failed to set TCP_KEEPINTVL on fd %d: errno %d
+host!
+Couldn't bind to interface '%s'
+Local Interface %s is ip %s using address family %i
+Name '%s' family %i resolved to '%s' family %i
+Couldn't bind to '%s'
+getsockname() failed with errno %d: %s
+Local port: %hu
+Bind to local port %d failed, trying next
+bind failed with errno %d: %s
+Immediate connect fail for %s: %s
+cf_socket_close(%d)
+adjust_pollset, !connected, POLLOUT fd=%d
+adjust_pollset, !active, POLLIN fd=%d
+Send failure: %s
+send(len=%zu) -> %d, err=%d
+recv from buffer
+partial read: empty buffer first
+buffered %zd additional bytes
+recv(len=%zu) -> %d, err=%d
+Recv failure: %s
+nw_in_read(len=%zu, fd=%d) -> %d, err=%d
+is_alive: poll error, assume dead
+is_alive: poll timeout, assume alive
+is_alive: err/hup/etc events, assume dead
+is_alive: valid events, looks alive
+cf_udp_connect(), open failed -> %d
+cf_udp_connect(), opened socket=%d (%s:%d)
+cf_udp_connect(), opened socket=%d (unconnected)
+%s socket %d connected: [%s:%d] -> [%s:%d]
+QUIC
+ssloc inet_ntop() failed with errno %d: %s
+getpeername() failed with errno %d: %s
+ssrem inet_ntop() failed with errno %d: %s
+recv: no filter connected
+send: no filter connected
+added
+Connection cache is full, closing the oldest one
+%u/%ld/%s
+HAPPY-EYEBALLS
+SETUP
+Connection time-out
+created %s (timeout %ldms)
+ipv4
+ipv6
+%s connect -> %d, connected=%d
+%s done
+%s trying next
+Connection timeout after %ld ms
+%s starting (timeout=%ldms)
+all eyeballers failed
+%s assess started=%d, result=%d
+Failed to connect to %s port %u after %ld ms: %s
+%s connect timeout after %ldms, move on!
+%s failed
+query connect reply: %dms
+haproxy protocol not support with SSL encryption in place (QUIC?)
+unsupported transport type %d
+identity
+Reject response due to more than %u content encodings
+none
+deflate
+1.2.12
+Error while processing content unencoding: %s
+Error while processing content unencoding: Unknown failure within decompression software.
+gzip
+x-gzip
+1.2.0.4
+zstd
+ce-error
+Unrecognized content encoding type. libcurl understands %s content encodings.
+ignoring failed cookie_init for %s
+cookie contains TAB, dropping
+oversized cookie dropped, name/val %zu + %zu bytes
+__Secure-
+__Host-
+invalid octets in name/value, cookie dropped
+secure
+httponly
+path
+domain
+skipped cookie with bad tailmatch domain: %s
+version
+max-age
+expires
+#HttpOnly_
+TRUE
+FALSE
+cookie '%s' for domain '%s' dropped, would overlay an existing cookie
+%s cookie %s="%s" for domain %s, path %s, expire %ld
+Replaced
+Added
+WARNING: failed to open cookie file "%s"
+Set-Cookie:
+Included max number of cookies (%zu) in request!
+WARNING: failed to save cookies in %s: %s
+localhost
+%s%s%s
+unknown
+# Netscape HTTP Cookie File
+# https://curl.se/docs/http-cookies.html
+%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c
+RTMP
+RTMPT
+RTMPE
+RTMPTE
+RTMPS
+RTMPTS
+EXTERNAL
+DIGEST-MD5
+CRAM-MD5
+NTLM
+OAUTHBEARER
+XOAUTH2
+PLAIN
+LOGIN
+Unsupported SASL authentication mechanism
+GSSAPI
+SCRAM-SHA-1
+SCRAM-SHA-256
+[%s] 
+[%s-%d] 
+cw-out
+Write callback asked for PAUSE when not supported
+Failure writing output to destination, passed %zu returned %zd
+DICT
+/MATCH:
+/FIND:
+lookup word is missing
+default
+CLIENT libcurl 8.7.1
+MATCH %s %s %s
+QUIT
+Failed sending DICT request
+/DEFINE:
+/LOOKUP:
+DEFINE %s %s
+Content-Type: application/dns-message
+Could not DoH-resolve: %s
+DoH: %s type %s for %s
+[DoH] Host name: %s
+Failed to encode DoH packet [%d]
+https
+a DoH request is completed, %u to go
+DoH request %s
+bad error code
+Bad label
+Out of range
+Label loop
+Too small
+Out of memory
+RDATA length
+Malformat
+Bad RCODE
+Unexpected TYPE
+Unexpected CLASS
+No content
+Bad ID
+Name too long
+AAAA
+[DoH] TTL: %u seconds
+[DoH] A: %u.%u.%u.%u
+[DoH] AAAA: 
+%s%02x%02x
+CNAME: %s
+%.*s: %.*s
+easy handle already used in multi handle
+CONNECT_ONLY is required
+Failed to get recent socket
+ABSTRACT_UNIX_SOCKET
+ACCEPTTIMEOUT_MS
+ACCEPT_ENCODING
+ADDRESS_SCOPE
+ALTSVC
+ALTSVC_CTRL
+APPEND
+AUTOREFERER
+AWS_SIGV4
+BUFFERSIZE
+CAINFO
+CAINFO_BLOB
+CAPATH
+CA_CACHE_TIMEOUT
+CERTINFO
+CHUNK_BGN_FUNCTION
+CHUNK_DATA
+CHUNK_END_FUNCTION
+CLOSESOCKETDATA
+CLOSESOCKETFUNCTION
+CONNECTTIMEOUT
+CONNECTTIMEOUT_MS
+CONNECT_ONLY
+CONNECT_TO
+CONV_FROM_NETWORK_FUNCTION
+CONV_FROM_UTF8_FUNCTION
+CONV_TO_NETWORK_FUNCTION
+COOKIE
+COOKIEFILE
+COOKIEJAR
+COOKIELIST
+COOKIESESSION
+COPYPOSTFIELDS
+CRLF
+CRLFILE
+CURLU
+CUSTOMREQUEST
+DEBUGDATA
+DEBUGFUNCTION
+DEFAULT_PROTOCOL
+DIRLISTONLY
+DISALLOW_USERNAME_IN_URL
+DNS_CACHE_TIMEOUT
+DNS_INTERFACE
+DNS_LOCAL_IP4
+DNS_LOCAL_IP6
+DNS_SERVERS
+DNS_SHUFFLE_ADDRESSES
+DNS_USE_GLOBAL_CACHE
+DOH_SSL_VERIFYHOST
+DOH_SSL_VERIFYPEER
+DOH_SSL_VERIFYSTATUS
+DOH_URL
+EGDSOCKET
+ENCODING
+ERRORBUFFER
+EXPECT_100_TIMEOUT_MS
+FAILONERROR
+FILE
+FILETIME
+FNMATCH_DATA
+FNMATCH_FUNCTION
+FOLLOWLOCATION
+FORBID_REUSE
+FRESH_CONNECT
+FTPAPPEND
+FTPLISTONLY
+FTPPORT
+FTPSSLAUTH
+FTP_ACCOUNT
+FTP_ALTERNATIVE_TO_USER
+FTP_CREATE_MISSING_DIRS
+FTP_FILEMETHOD
+FTP_RESPONSE_TIMEOUT
+FTP_SKIP_PASV_IP
+FTP_SSL
+FTP_SSL_CCC
+FTP_USE_EPRT
+FTP_USE_EPSV
+FTP_USE_PRET
+GSSAPI_DELEGATION
+HAPPY_EYEBALLS_TIMEOUT_MS
+HAPROXYPROTOCOL
+HAPROXY_CLIENT_IP
+HEADER
+HEADERDATA
+HEADERFUNCTION
+HEADEROPT
+HSTS
+HSTSREADDATA
+HSTSREADFUNCTION
+HSTSWRITEDATA
+HSTSWRITEFUNCTION
+HSTS_CTRL
+HTTP09_ALLOWED
+HTTP200ALIASES
+HTTPAUTH
+HTTPGET
+HTTPHEADER
+HTTPPOST
+HTTPPROXYTUNNEL
+HTTP_CONTENT_DECODING
+HTTP_TRANSFER_DECODING
+HTTP_VERSION
+IGNORE_CONTENT_LENGTH
+INFILE
+INFILESIZE
+INFILESIZE_LARGE
+INTERFACE
+INTERLEAVEDATA
+INTERLEAVEFUNCTION
+IOCTLDATA
+IOCTLFUNCTION
+IPRESOLVE
+ISSUERCERT
+ISSUERCERT_BLOB
+KEEP_SENDING_ON_ERROR
+KEYPASSWD
+KRB4LEVEL
+KRBLEVEL
+LOCALPORT
+LOCALPORTRANGE
+LOGIN_OPTIONS
+LOW_SPEED_LIMIT
+LOW_SPEED_TIME
+MAIL_AUTH
+MAIL_FROM
+MAIL_RCPT
+MAIL_RCPT_ALLLOWFAILS
+MAIL_RCPT_ALLOWFAILS
+MAXAGE_CONN
+MAXCONNECTS
+MAXFILESIZE
+MAXFILESIZE_LARGE
+MAXLIFETIME_CONN
+MAXREDIRS
+MAX_RECV_SPEED_LARGE
+MAX_SEND_SPEED_LARGE
+MIMEPOST
+MIME_OPTIONS
+NETRC
+NETRC_FILE
+NEW_DIRECTORY_PERMS
+NEW_FILE_PERMS
+NOBODY
+NOPROGRESS
+NOPROXY
+NOSIGNAL
+OPENSOCKETDATA
+OPENSOCKETFUNCTION
+PASSWORD
+PATH_AS_IS
+PINNEDPUBLICKEY
+PIPEWAIT
+PORT
+POST
+POST301
+POSTFIELDS
+POSTFIELDSIZE
+POSTFIELDSIZE_LARGE
+POSTQUOTE
+POSTREDIR
+PREQUOTE
+PREREQDATA
+PREREQFUNCTION
+PRE_PROXY
+PRIVATE
+PROGRESSDATA
+PROGRESSFUNCTION
+PROTOCOLS
+PROTOCOLS_STR
+PROXY
+PROXYAUTH
+PROXYHEADER
+PROXYPASSWORD
+PROXYPORT
+PROXYTYPE
+PROXYUSERNAME
+PROXYUSERPWD
+PROXY_CAINFO
+PROXY_CAINFO_BLOB
+PROXY_CAPATH
+PROXY_CRLFILE
+PROXY_ISSUERCERT
+PROXY_ISSUERCERT_BLOB
+PROXY_KEYPASSWD
+PROXY_PINNEDPUBLICKEY
+PROXY_SERVICE_NAME
+PROXY_SSLCERT
+PROXY_SSLCERTTYPE
+PROXY_SSLCERT_BLOB
+PROXY_SSLKEY
+PROXY_SSLKEYTYPE
+PROXY_SSLKEY_BLOB
+PROXY_SSLVERSION
+PROXY_SSL_CIPHER_LIST
+PROXY_SSL_OPTIONS
+PROXY_SSL_VERIFYHOST
+PROXY_SSL_VERIFYPEER
+PROXY_TLS13_CIPHERS
+PROXY_TLSAUTH_PASSWORD
+PROXY_TLSAUTH_TYPE
+PROXY_TLSAUTH_USERNAME
+PROXY_TRANSFER_MODE
+QUICK_EXIT
+QUOTE
+RANDOM_FILE
+RANGE
+READDATA
+READFUNCTION
+REDIR_PROTOCOLS
+REDIR_PROTOCOLS_STR
+REFERER
+REQUEST_TARGET
+RESOLVE
+RESOLVER_START_DATA
+RESOLVER_START_FUNCTION
+RESUME_FROM
+RESUME_FROM_LARGE
+RTSPHEADER
+RTSP_CLIENT_CSEQ
+RTSP_REQUEST
+RTSP_SERVER_CSEQ
+RTSP_SESSION_ID
+RTSP_STREAM_URI
+RTSP_TRANSPORT
+SASL_AUTHZID
+SASL_IR
+SEEKDATA
+SEEKFUNCTION
+SERVER_RESPONSE_TIMEOUT
+SERVER_RESPONSE_TIMEOUT_MS
+SERVICE_NAME
+SHARE
+SOCKOPTDATA
+SOCKOPTFUNCTION
+SOCKS5_AUTH
+SOCKS5_GSSAPI_NEC
+SOCKS5_GSSAPI_SERVICE
+SSH_AUTH_TYPES
+SSH_COMPRESSION
+SSH_HOSTKEYDATA
+SSH_HOSTKEYFUNCTION
+SSH_HOST_PUBLIC_KEY_MD5
+SSH_HOST_PUBLIC_KEY_SHA256
+SSH_KEYDATA
+SSH_KEYFUNCTION
+SSH_KNOWNHOSTS
+SSH_PRIVATE_KEYFILE
+SSH_PUBLIC_KEYFILE
+SSLCERT
+SSLCERTPASSWD
+SSLCERTTYPE
+SSLCERT_BLOB
+SSLENGINE
+SSLENGINE_DEFAULT
+SSLKEY
+SSLKEYPASSWD
+SSLKEYTYPE
+SSLKEY_BLOB
+SSLVERSION
+SSL_CIPHER_LIST
+SSL_CTX_DATA
+SSL_CTX_FUNCTION
+SSL_EC_CURVES
+SSL_ENABLE_ALPN
+SSL_ENABLE_NPN
+SSL_FALSESTART
+SSL_OPTIONS
+SSL_SESSIONID_CACHE
+SSL_VERIFYHOST
+SSL_VERIFYPEER
+SSL_VERIFYSTATUS
+STDERR
+STREAM_DEPENDS
+STREAM_DEPENDS_E
+STREAM_WEIGHT
+SUPPRESS_CONNECT_HEADERS
+TCP_FASTOPEN
+TCP_KEEPALIVE
+TCP_KEEPIDLE
+TCP_KEEPINTVL
+TCP_NODELAY
+TELNETOPTIONS
+TFTP_BLKSIZE
+TFTP_NO_OPTIONS
+TIMECONDITION
+TIMEOUT
+TIMEOUT_MS
+TIMEVALUE
+TIMEVALUE_LARGE
+TLS13_CIPHERS
+TLSAUTH_PASSWORD
+TLSAUTH_TYPE
+TLSAUTH_USERNAME
+TRAILERDATA
+TRAILERFUNCTION
+TRANSFERTEXT
+TRANSFER_ENCODING
+UNIX_SOCKET_PATH
+UNRESTRICTED_AUTH
+UPKEEP_INTERVAL_MS
+UPLOAD
+UPLOAD_BUFFERSIZE
+USERAGENT
+USERNAME
+USERPWD
+USE_SSL
+VERBOSE
+WILDCARDMATCH
+WRITEDATA
+WRITEFUNCTION
+WRITEHEADER
+WS_OPTIONS
+XFERINFODATA
+XFERINFOFUNCTION
+XOAUTH2_BEARER
+0123456789ABCDEF
+0123456789abcdef
+Couldn't open file %s
+Content-Length: %ld
+Last-Modified: %s, %02d %s %4d %02d:%02d:%02d GMT
+Can't get the size of file.
+failed to resume file:// transfer
+Can't open %s for writing
+Can't get the size of %s
+%s%s.tmp
+multipart/form-data
+application/octet-stream
+FTPS
+FTP response timeout
+FTP response aborted due to select/poll error: %d
+We got a 421 - timeout
+Got a %03d ftp-server response when 220 was expected
+unsupported parameter to CURLOPT_FTPSSLAUTH: %d
+AUTH %s
+PROT %c
+Failed to clear the command channel (CCC)
+SYST
+Entry path is '%s'
+Failed to figure out path
+OS/400
+SITE NAMEFMT 1
+QUOT command failed with %03d
+MKD %s
+Server denied you to change to the given directory
+CWD %s
+Failed to MKD dir: %03d
+PRET command not accepted: %03d
+PASS %s
+ACCT %s
+ACCT requested but none available
+Access denied: %03d
+PBSZ %d
+USER %s
+ACCT rejected by server: %03d
+RETR %s
+SIZE %s
+Maximum file size exceeded
+ftp server doesn't support SIZE
+Offset (%ld) was beyond file size (%ld)
+File already completely downloaded
+Instructs server to resume from offset %ld
+REST %ld
+Could not seek stream
+Failed to read data
+File already completely uploaded
+APPE %s
+STOR %s
+MDTM %s
+TYPE %c
+REST %d
+PRET %s
+NLST
+LIST
+PRET STOR %s
+PRET RETR %s
+getsockname() failed: %s
+failed to resolve the address provided to PORT: %s
+socket failure: %s
+bind(port=%hu) on non-local address failed: %s
+bind(port=%hu) failed: %s
+bind() failed, we ran out of ports
+%s |%d|%s|%hu|
+Failure sending EPRT command: %s
+,%d,%d
+%s %s
+Failure sending PORT command: %s
+%04d%02d%02d %02d:%02d:%02d GMT
+unsupported MDTM reply format
+MDTM failed: file does not exist or permission problem, continuing
+The requested document is not new enough
+The requested document is not old enough
+Skipping time comparison
+Couldn't set desired mode
+Got a %03d response code instead of the assumed 200
+The file does not exist
+Couldn't use REST
+Connect data stream passively
+Illegal port number in EPSV reply
+Weirdly formatted EPSV reply
+Couldn't interpret the 227-response
+Skip %u.%u.%u.%u for data connection, reuse %s instead
+%u.%u.%u.%u
+Bad PASV/EPSV response: %03d
+Can't resolve proxy host %s:%hu
+Can't resolve new host %s:%hu
+Failed EPSV attempt, exiting
+Failed EPSV attempt. Disabling EPSV
+PASV
+Connecting to %s (%s) port %d
+disabling EPRT usage
+Failed to do PORT
+Connect data stream actively
+ bytes
+Maxdownload = %ld
+Getting file with size: %ld
+Data conn was not available immediately
+RETR response: %03d
+Preparing for accepting server on data port
+Accept timeout occurred while waiting server connect
+Checking for server connect
+There is negative response in cache while serv connect
+Error while waiting for server connect
+Ready to accept data connection from server
+Ctrl conn has data while waiting for data conn
+Got 226 before data activity
+FTP code: %03d
+Error accept()ing server connect
+Connection accepted from server
+Failed FTP upload: %0d
+Remembering we are in dir "%s"
+ABOR
+Failure sending ABOR command: %s
+control connection looks dead
+partial download completed, closing connection
+Exceeded storage allocation
+server did not report OK, got %d
+Uploaded unaligned file size (%ld out of %ld bytes)
+Received only partial file: %ld bytes
+No data was received
+QUOT string not accepted: %s
+ftp-lineconv
+%s%s
+Wildcard - START of "%s"
+Wildcard - "%s" skipped by user
+Wildcard - Parsing started
+path contains control characters
+Uploading to a URL without a file name
+Request has same path as previous transfer
+ftp_perform ends with SECONDARY: %d
+Failure sending QUIT command: %s
+;type=
+total 
+rwx-tTsS
+APM0123456789:
+<DIR>
+ -> 
+HEAD
+/etc/ssl/certs/cacert.pem
+GOPHER
+GOPHERS
+%s?%s
+Failed sending Gopher request
+hds-collect
+.onion
+.onion.
+Not resolving .onion address (RFC 7686)
+Hostname %s was found in DNS cache
+.localhost
+Bad syntax CURLOPT_RESOLVE removal entry '%s'
+Resolve address '%s' found illegal
+Couldn't parse CURLOPT_RESOLVE entry '%s'
+RESOLVE %.*s:%d - old addresses discarded
+Added %.*s:%d:%s to DNS cache%s
+ (non-permanent)
+RESOLVE *:%d using wildcard
+proxy
+host
+Could not resolve %s: %s
+Hostname in DNS cache was stale, zapped
+Hostname in DNS cache doesn't have needed family, zapped
+Shuffling %i addresses
+127.0.0.1
+Host %s:%d was resolved.
+(none)
+too many IP, can't show
+IPv6: %s
+IPv4: %s
+max-age=
+includesubdomains
+# Your HSTS cache. https://curl.se/docs/hsts.html
+%s%s "%d%02d%02d %02d:%02d:%02d"
+%s%s "%s"
+unlimited
+%d%02d%02d %02d:%02d:%02d
+%256s "%64[^"]"
+HTTP
+HTTPS
+Forcing HTTP/1.1 for NTLM
+The requested URL returned error: %d
+Authentication problem. Ignoring this.
+Digest
+Ignoring duplicate digest auth header.
+Basic
+Bearer
+Empty reply from server
+Host:
+Content-Type:
+Authorization:
+Cookie:
+Invalid TIMEVALUE
+If-Modified-Since
+If-Unmodified-Since
+Last-Modified
+%s: %s, %02d %s %4d %02d:%02d:%02d GMT
+User-Agent
+Host
+Host:%s
+Host: %s%s%s
+Host: %s%s%s:%d
+http
+;type=%c
+Transfer-Encoding
+Chunky upload is not supported by HTTP 1.0
+Transfer-Encoding: chunked
+Content-Length
+Content-Type
+Content-Type: application/x-www-form-urlencoded
+Cookie
+Cookie: 
+Restricted outgoing cookies due to header size, '%s' not sent
+%s%s=%s
+Range
+Range: bytes=%s
+Content-Range
+Content-Range: bytes 0-%ld/%ld
+Content-Range: bytes %s%ld/%ld
+Content-Range: bytes %s/%ld
+Ignoring the response-body
+The entire document is already downloaded
+HTTP server doesn't seem to support byte ranges. Cannot resume.
+Simulate an HTTP 304 response
+Connection
+Connection: %s%sTE
+TE: gzip
+Referer
+Referer: %s
+Accept-Encoding
+Accept-Encoding: %s
+Accept
+Accept: */*
+Alt-Used
+Alt-Used: %s:%d
+ HTTP/%s
+%s%s%s%s%s%s%s%s%s%s%s%s
+Proxy-Connection
+Proxy-Connection: Keep-Alive
+HTTP request too large
+Alt-Svc:
+Overflow Content-Length: value
+Invalid Content-Length: value
+Content-Encoding:
+keep-alive
+HTTP/1.0 connection set to keep alive
+Content-Range:
+Last-Modified:
+Location:
+HTTP/1.0 proxy connection set to keep alive
+HTTP/1.1 proxy connection set close
+Retry-After:
+Strict-Transport-Security:
+Illegal STS header skipped
+Unsupported HTTP version (%u.%d) in response
+HTTP 1.0, assume close after body
+Too large response headers: %zu > %u
+CONNECT
+:scheme
+set pseudo header %s to %s
+:method
+:authority
+:path
+Need to rewind upload for next request
+NTML
+%s%sclose instead of sending %ld more bytes
+ send, 
+%s%sclose instead of sending unknown amount of more bytes
+Proxy-authorization
+Authorization
+%s auth using %s with user '%s'
+Proxy
+Server
+%s:%s
+%sAuthorization: Basic %s
+Proxy-
+Authorization: Bearer %s
+Unable to resume from offset %ld
+Expect
+Expect:
+100-continue
+Expect: 100-continue
+Invalid status line
+Received HTTP/0.9 when not allowed
+HTTP/
+Unsupported HTTP/1 subversion in response
+Unsupported HTTP version in response
+RTSP/
+Lying server, not serving HTTP/2
+Unsupported response code in HTTP response
+Received 101, Switching to HTTP/2
+unexpected 101 response code
+no chunk, no close, no size. Assume close to signal end
+Connection closure while negotiating auth (HTTP 1.0?)
+Got HTTP failure 417 while waiting for a 100
+Got HTTP failure 417 while sending data
+HTTP error before end of send, keep sending
+HTTP error before end of send, stop sending
+Keep sending data to get tossed away
+Nul byte in header
+Header without colon
+Upgrade
+Keep-Alive
+cr-exp100
+Done waiting for 100-continue
+%s %s%s%s%s HTTP/1.%d
+nghttp2/%s
+nghttp2 unexpectedly failed on pack_settings_payload
+Connection: Upgrade, HTTP2-Settings
+Upgrade: %s
+HTTP2-Settings: %s
+HTTP/2
+Ignoring HTTP/2 prior knowledge due to proxy
+error on copying HTTP Upgrade response: %d
+connection buffer size could not take all data from HTTP Upgrade response header: copied=%zd, datalen=%zu
+Copied HTTP/2 data in stream buffer to connection buffer after upgrade: len=%zu
+cf_connect() -> %d, %d, 
+http/2: failed to set user_data for stream %u
+created session via Upgrade
+[0] created h2 session%s
+ (via h1 upgrade)
+[0] egress: wrote %zd bytes
+[0] MAX_CONCURRENT_STREAMS: %d
+[0] ENABLE_PUSH: %s
+false
+[0] notify MAX_CONCURRENT_STREAMS: %u
+received GOAWAY, error=%d, last_stream=%u
+[%d] No Curl_easy associated
+[%d] No stream_ctx set
+[%d] DATA, window=%d/%d
+[%d] fail in PUSH_PROMISE received
+[%d] PUSH_PROMISE received
+failed to duplicate handle
+Got PUSH_PROMISE, ask application
+Internal NULL stream
+error setting up stream: %d
+failed to add handle to multi
+failed to set user_data for stream %u
+Got PUSH_PROMISE, ignore it
+[%d] premature DATA_DONE, RST stream
+[%d] Data for unknown
+[%d] on_stream_close, no easy set on stream
+[%d] on_stream_close, not a GOOD easy on stream
+[%d] on_stream_close, GOOD easy but no stream
+[%d] RESET: %s (err %d)
+[%d] CLOSED
+http/2: failed to clear user_data for stream %u
+%s:%d
+Too many PUSH_PROMISE headers
+[%d] trailer: %.*s: %.*s
+:status:%u
+HTTP/2 
+%.*s
+initialization failure, transfer not http initialized
+Process %zu bytes in connection buffer
+Failed receiving HTTP2 data: %d(%s)
+[0] ingress: connection closed
+[0] ingress: read %zd bytes
+process_pending_input: %zu bytes left in connection buffer
+[%d] Queuing PRIORITY
+nghttp2_session_send error (%s)%d
+flush nw send buffer(%zu) -> EAGAIN
+HTTP/2 send again with decreased length (%zd vs %zd)
+[%d] discarding dataon closed stream with response
+stream %u closed
+[%d] cf_send(len=%zu) BLOCK: win %u/%zu hds_len=%zu blocked_len=%zu
+send: nothing to do in this session
+[%d] cf_send(len=%zu) -> %zd, %d, upload_left=%ld, h2 windows %d-%d (stream-conn), buffers %zu-%zu (stream-conn)
+cf_send(len=%zu) -> %zd, %d, connection-window=%d, nw_send_buffer(%zu)
+send request NOT allowed (via nghttp2)
+send: nghttp2_submit_request error (%s)%u
+[HTTP/2] [%d] OPENED stream for %s
+[HTTP/2] [%d] [%.*s: %.*s]
+[HTTP/2] Warning: The cumulative length of all headers exceeds %d bytes and that could cause the stream to be rejected.
+[%d] submit -> %zd, %d
+[%d] req_body_read(len=%zu) left=%ld -> %zd, %d
+HTTP/2 stream %u was closed cleanly, but before getting  all response header fields, treated as error
+handle_stream_close -> %zd, %d
+[%zd-%zd], http/2 recv on a transfer never opened or already cleared
+[%d] cf_recv(len=%zu) -> %zd %d, window=%d/%d, connection %d/%d
+[%d] returning CLOSE
+[%d] returning ERR
+[%d] stream_recv(len=%zu) -> %zd, %d
+[%d] data done send
+conn alive -> %d, input_pending=%d
+%zd bytes stray data read before trying h2 connection
+nghttp2_submit_ping() failed: %s(%d)
+nghttp2_session_send() failed: %s(%d)
+aws:amz
+%64[^:]:%64[^:]:%64[^:]:%64s
+first aws-sigv4 provider can't be empty
+aws-sigv4: service missing in parameters and hostname
+aws-sigv4: service too long in hostname
+aws_sigv4: picked service %s from host
+aws-sigv4: region missing in parameters and hostname
+aws-sigv4: region too long in hostname
+aws_sigv4: picked region %s from host
+%Y%m%dT%H%M%SZ
+%s4_request
+%s/%s/%s/%s
+%s4-HMAC-SHA256
+%s4%s
+Authorization: %s4-HMAC-SHA256 Credential=%s/%s, SignedHeaders=%s, Signature=%s
+x-%s-content-sha256
+UNSIGNED-PAYLOAD
+x-%s-content-sha256: %s
+X-%s-Date
+x-%s-date:%s
+host:%s
+%s: %s
+Date
+aws-sigv4: too many query pairs in URL
+chunk hex-length longer than %d
+chunk hex-length char not a hex digit: 0x%x
+chunk hex-length not valid: '%s'
+Failed reading the chunked-encoded stream
+%s in chunked-encoding
+Leftovers after chunking: %zu bytes
+transfer closed with outstanding read data remaining
+Too long hexadecimal number
+Illegal or missing hexadecimal sequence
+Malformed encoding found
+Bad content-encoding found
+operation aborted by trailing headers callback
+Malformatted trailing header, skipping trailer
+%sAuthorization: Digest %s
+NTLM auth restarted
+NTLM handshake rejected
+NTLM handshake failure (internal error)
+%sAuthorization: NTLM %s
+HTTP-PROXY
+installing subfilter for HTTP/1.1
+CONNECT tunnel: HTTP/1.%d negotiated
+installing subfilter for HTTP/2
+CONNECT tunnel: HTTP/2 negotiated
+CONNECT tunnel: unsupported ALPN(%d) negotiated
+2.3.7
+%%%u
+IMAP
+IMAPS
+CAPABILITY
+%c%03d
+PREAUTH connection, already authenticated
+Got unexpected imap-server response
+STARTTLS
+LOGINDISABLED
+SASL-IR
+AUTH=
+STARTTLS not available.
+No known authentication mechanisms supported
+LOGIN %s %s
+() {%*]\"
+STARTTLS denied
+Authentication cancelled
+Access denied. %c
+OK [UIDVALIDITY 
+Mailbox UIDVALIDITY has changed
+Select failed
+LIST "%s" *
+Cannot SEARCH without a query string.
+SEARCH %s
+UID FETCH %s BODY[%s]<%s>
+UID FETCH %s BODY[%s]
+FETCH %s BODY[%s]<%s>
+FETCH %s BODY[%s]
+Cannot FETCH without a UID.
+Found %ld bytes to download
+Written %zu bytes, %lu bytes are left for transfer
+Failed to parse FETCH response.
+PREAUTH
+STORE
+FETCH
+SELECT
+EXAMINE
+SEARCH
+EXPUNGE
+LSUB
+GETQUOTAROOT
+NOOP
+Unexpected continuation response
+imap
+AUTHENTICATE %s %s
+AUTHENTICATE %s
+AUTH=+LOGIN
+UIDVALIDITY
+MAILINDEX
+SECTION
+PARTIAL
+Cannot APPEND without a mailbox.
+Mime-Version
+Mime-Version: 1.0
+Cannot APPEND with unknown input file size
+APPEND %s (\Seen) {%ld}
+Cannot SELECT without a mailbox.
+SELECT %s
+LOGOUT
+.gif
+image/gif
+.jpg
+image/jpeg
+.jpeg
+.png
+image/png
+.svg
+image/svg+xml
+.txt
+text/plain
+.htm
+text/html
+.html
+.pdf
+application/pdf
+.xml
+application/xml
+multipart/mixed
+Content-Disposition
+multipart/
+attachment
+Content-Disposition: %s%s%s%s%s%s%s
+; name="
+; filename="
+Content-Transfer-Encoding
+8bit
+Content-Transfer-Encoding: %s
+form-data
+binary
+7bit
+base64
+quoted-printable
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
+"%22
+Content-Type: %s%s%s
+; boundary=
+cr-mime
+client mime read EOF fail, only only %ld/%ld of needed bytes read
+operation aborted by callback
+read function returned funny value
+Could only read %ld bytes from the mime post
+Mime post already completely uploaded
+Cannot rewind mime/post data
+(nil)
+0123456789abcdefghijklmnopqrstuvwxyz
+0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ
+MQTT
+Error %d sending MQTT CONNECT request
+Client ID length mismatched: [%zu]
+Using client id '%s'
+Username is too large: [%zu]
+Password is too large: [%zu]
+mqtt_doing: state [%d]
+Connection disconnected
+Got DISCONNECT
+State not handled yet
+Expected %02x%02x but got %02x%02x
+Too long MQTT topic
+No MQTT topic found. Forgot to URL encode it?
+Remaining length: %zu bytes
+EEEE AAAAGAIN
+server disconnected
+Internal error removing splay node = %d
+Internal error clearing splay node = %d
+transfer has no multi handle
+transfer buffer size is 0
+attempt to borrow xfer_buf when already borrowed
+could not allocate xfer_buf of %zu bytes
+transfer upload buffer size is 0
+attempt to borrow xfer_ulbuf when already borrowed
+could not allocate xfer_ulbuf of %zu bytes
+Connection #%ld to host %s left intact
+multi_getsock: unexpected multi state %d
+Transfer was pending, now try another
+Hostname '%s' was found in DNS cache
+operation aborted by pre-request callback
+Downgrades to HTTP/1.1
+Resolving timed out after %ld milliseconds
+Connection timed out after %ld milliseconds
+Operation timed out after %ld milliseconds with %ld out of %ld bytes received
+Operation timed out after %ld milliseconds with %ld bytes received
+HOME
+%s%s.netrc
+macdef
+machine
+login
+password
+Monday
+Tuesday
+Wednesday
+Thursday
+Friday
+Saturday
+Sunday
+server response timeout
+select/poll error
+response reading failed (errno: %d)
+POP3
+POP3S
+CAPA
+Got unexpected pop3-server response
+STLS
+USER
+SASL 
+STLS not supported.
+%02x
+APOP %s %s
+Authentication failed: %d
+-ERR
+AUTH %s %s
++APOP
+RETR
+Callback aborted
+** Resuming transfer from byte position %ld
+  %% Total    %% Received %% Xferd  Average Speed   Time    Time     Time  Current
+                                 Dload  Upload   Total   Spent    Left  Speed
+%3ld %s  %3ld %s  %3ld %s  %s  %s %s %s %s %s
+--:--:--
+%2ld:%02ld:%02ld
+%3ldd %02ldh
+%7ldd
+%5ld
+%4ldk
+%2ld.%0ldM
+%4ldM
+%2ld.%0ldG
+%4ldG
+%4ldT
+%4ldP
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789
+WARNING: using weak random seed
+abort upload after having sent %ld bytes
+abort upload
+upload completely sent off: %ld bytes
+We are completely uploaded and fine
+Request completely sent off
+RTSP
+CSeq:
+Unable to read the CSeq header: [%s]
+Session:
+Got a blank Session ID
+Got RTSP Session ID Line [%s], but wanted ID [%s]
+Transport:
+The CSeq of this request %ld did not match the response %ld
+Got an RTP Receive with a CSeq of %ld
+Got invalid RTSP request
+OPTIONS
+DESCRIBE
+ANNOUNCE
+PLAY
+PAUSE
+TEARDOWN
+GET_PARAMETER
+SET_PARAMETER
+RECORD
+Got invalid RTSP request: RTSPREQ_LAST
+Refusing to issue an RTSP request [%s] without a session ID.
+Transport
+Transport: %s
+Refusing to issue an RTSP SETUP without a Transport: header.
+Accept: application/sdp
+Range: %s
+CSeq
+CSeq cannot be set as a custom header.
+Session
+Session ID cannot be set as a custom header.
+%s %s RTSP/1.0
+CSeq: %ld
+Session: %s
+%s%s%s%s%s%s%s%s
+Content-Type: text/parameters
+Content-Type: application/sdp
+Failed sending RTSP request
+Cannot write a 0 size RTP packet.
+Cannot pause RTP
+Failed writing RTP data
+interleaved=
+Unable to read the interleaved parameter from Transport header: [%s]
+rewind of client reader '%s' failed: %d
+download
+Excess found writing body: excess = %zu, size = %ld, maxdownload = %ld, bytecount = %ld
+Exceeded the maximum allowed file size (%ld) with %ld bytes
+cr-in
+client read function EOF fail, only only %ld/%ld of needed bytes read
+Read callback asked for PAUSE when not supported
+Could only read %ld bytes from the input
+seek callback returned error %d
+ioctl callback returned error %d
+necessary data rewind wasn't possible
+cr-lineconv
+cr-null
+cr-buf
+SESS
+FLUSH
+RELOAD
+SMBS
+missing share in URL path for SMB
+aarch64-apple-darwin
+curl
+SMB upload needs to know the size up front
+Invalid input packet
+?????
+SMTP
+SMTPS
+EHLO %s
+Got unexpected smtp-server response: %d
+Remote access denied: %d
+SIZE
+SMTPUTF8
+AUTH 
+STARTTLS not supported.
+Unexpectedly short EHLO response
+HELO %s
+STARTTLS denied, code %d
+Command failed: %d
+VRFY %s%s%s%s
+ SMTPUTF8
+EXPN
+%s %s%s
+HELP
+MAIL failed: %d
+RCPT TO:<%s@%s>
+RCPT TO:<%s>
+RCPT failed: %d
+RCPT failed: %d (last error)
+DATA
+DATA failed: %d
+smtp
+<%s@%s>
+<%s>
+MAIL FROM:%s%s%s%s%s%s
+ AUTH=
+ SIZE=
+cr-smtp-eob
+SOCKS-PROXYY
+unknown proxytype option given
+SOCKS5: connecting to HTTP proxy %s port %d
+SOCKS5: the destination hostname is too long to be resolved remotely by the proxy.
+warning: unsupported value passed to CURLOPT_SOCKS5_AUTH: %u
+initial SOCKS5 request
+initial SOCKS5 response
+Received invalid version in initial SOCKS5 response.
+SOCKS5 GSSAPI per-message authentication is not supported.
+No authentication method was acceptable.
+Undocumented SOCKS5 mode attempted to be used by server.
+Excessive user name length for proxy auth
+Excessive password length for proxy auth
+SOCKS5 sub-negotiation request
+SOCKS5 sub-negotiation response
+User was rejected by the SOCKS5 server (%d %d).
+SOCKS5: hostname '%s' found
+Failed to resolve "%s" for SOCKS5 connect.
+SOCKS5 connect to %s:%d (locally resolved)
+SOCKS5 connect to [%s]:%d (locally resolved)
+SOCKS5 connection to %s not supported
+SOCKS5 connect to %s:%d (remotely resolved)
+SOCKS5 connect request
+SOCKS5 connect request ack
+SOCKS5 reply has wrong version, version should be 5.
+Can't complete SOCKS5 connection to %s. (%d)
+SOCKS5 reply has wrong address type.
+SOCKS5 connect request address
+SOCKS5 request granted.
+connection to proxy closed
+Failed to send %s: %s
+SOCKS: Failed receiving %s: %s
+SOCKS4%s: connecting to HTTP proxy %s port %d
+SOCKS4 communication to %s:%d
+SOCKS4 non-blocking resolve of %s
+Hostname '%s' was found
+SOCKS4 connect to IPv4 %s (locally resolved)
+SOCKS4 connection to %s not supported
+Failed to resolve "%s" for SOCKS4 connect.
+Too long SOCKS proxy user name
+SOCKS4: too long host name
+SOCKS4 connect request
+connect request ack
+SOCKS4 reply has wrong version, version should be 0.
+SOCKS4%s request granted.
+Can't complete SOCKS4 connection to %d.%d.%d.%d:%d. (%d), request rejected or failed.
+Can't complete SOCKS4 connection to %d.%d.%d.%d:%d. (%d), request rejected because SOCKS server cannot connect to identd on the client.
+Can't complete SOCKS4 connection to %d.%d.%d.%d:%d. (%d), request rejected because the client program and identd report different user-ids.
+Can't complete SOCKS4 connection to %d.%d.%d.%d:%d. (%d), Unknown.
+Operation too slow. Less than %ld bytes/sec transferred the last %ld seconds
+No error
+Unsupported protocol
+Failed initialization
+URL using bad/illegal format or missing URL
+A requested feature, protocol or option was not found built-in in this libcurl due to a build-time decision.
+Couldn't resolve proxy name
+Couldn't resolve host name
+Couldn't connect to server
+Weird server reply
+Access denied to remote resource
+FTP: The server failed to connect to data port
+FTP: Accepting server connect has timed out
+FTP: The server did not accept the PRET command.
+FTP: unknown PASS reply
+FTP: unknown PASV reply
+FTP: unknown 227 response format
+FTP: can't figure out the host in the PASV response
+Error in the HTTP2 framing layer
+FTP: couldn't set file type
+Transferred a partial file
+FTP: couldn't retrieve (RETR failed) the specified file
+Quote command returned error
+HTTP response code said error
+Failed writing received data to disk/application
+Upload failed (at start/before it took off)
+Failed to open/read local data from file/application
+Timeout was reached
+FTP: command PORT failed
+FTP: command REST failed
+Requested range was not delivered by the server
+Internal problem setting up the POST
+SSL connect error
+Couldn't resume download
+Couldn't read a file:// file
+LDAP: cannot bind
+LDAP: search failed
+A required function in the library was not found
+Operation was aborted by an application callback
+A libcurl function was given a bad argument
+Failed binding local connection end
+Number of redirects hit maximum amount
+An unknown option was passed in to libcurl
+Malformed option provided in a setopt
+Server returned nothing (no headers, no data)
+SSL crypto engine not found
+Can not set SSL crypto engine as default
+Failed to initialise SSL crypto engine
+Failed sending data to the peer
+Failure when receiving data from the peer
+Problem with the local SSL certificate
+Couldn't use specified SSL cipher
+SSL peer certificate or SSH remote key was not OK
+Problem with the SSL CA cert (path? access rights?)
+Unrecognized or bad HTTP Content or Transfer-Encoding
+Requested SSL level failed
+Failed to shut down the SSL connection
+Failed to load CRL file (path? access rights?, format?)
+Issuer check against peer certificate failed
+Send failed since rewinding of the data stream failed
+Login denied
+TFTP: File Not Found
+TFTP: Access Violation
+Disk full or allocation exceeded
+TFTP: Illegal operation
+TFTP: Unknown transfer ID
+Remote file already exists
+TFTP: No such user
+Remote file not found
+Error in the SSH layer
+Socket not ready for send/recv
+RTSP CSeq mismatch or invalid CSeq
+RTSP session error
+Unable to parse FTP file list
+Chunk callback failed
+The max connection limit is reached
+SSL public key does not match pinned public key
+SSL server certificate status verification FAILED
+Stream error in the HTTP/2 framing layer
+API function called from within callback
+An authentication function returned an error
+HTTP/3 error
+QUIC connection error
+proxy handshake error
+SSL Client Certificate required
+Unrecoverable error in select/poll
+A value or data field grew larger than allowed
+Unknown error
+Please call curl_multi_perform() soon
+Invalid multi handle
+Invalid easy handle
+Internal error
+Invalid socket argument
+Unknown option
+The easy handle is already added to a multi handle
+Wakeup is unavailable or failed
+Unknown share option
+Share currently in use
+Invalid share handle
+Feature not enabled in this library
+CURLSHcode unknown
+An invalid CURLU pointer was passed as argument
+An invalid 'part' argument was passed as argument
+Malformed input to a URL function
+Port number was not a decimal number between 0 and 65535
+Unsupported URL scheme
+URL decode error, most likely because of rubbish in the input
+A memory function failed
+Credentials was passed in the URL when prohibited
+An unknown part ID was passed to a URL API function
+No scheme part in the URL
+No user part in the URL
+No password part in the URL
+No options part in the URL
+No host part in the URL
+No port part in the URL
+No query part in the URL
+No fragment part in the URL
+No zoneid part in the URL
+Bad login part
+Bad IPv6 address
+Bad hostname
+Bad file:// URL
+Unsupported number of slashes following scheme
+Bad scheme
+Bad path
+Bad fragment
+Bad query
+Bad password
+Bad user
+libcurl lacks IDN support
+A value or data field is larger than allowed
+CURLUcode unknown
+Unknown error %d
+TELNET
+Time-out
+USER,%s
+TTYPE
+XDISPLOC
+NEW_ENV
+Syntax error in telnet option: %s
+BINARY
+Unknown telnet option %s
+RCVD
+In SUBOPTION processing, RCVD
+%s IAC %s
+%s IAC %d
+WILL
+WONT
+DONT
+EXOPL
+%s %s %s
+%s %s %d
+SUSP
+ABORT
+DMARK
+ECHO
+SUPPRESS GO AHEAD
+NAME
+STATUS
+TIMING MARK
+RCTE
+NAOL
+NAOP
+NAOCRD
+NAOHTS
+NAOHTD
+NAOFFD
+NAOVTS
+NAOVTD
+NAOLFD
+EXTEND ASCII
+BYTE MACRO
+DE TERMINAL
+SUPDUP
+SUPDUP OUTPUT
+SEND LOCATION
+TERM TYPE
+END OF RECORD
+TACACS UID
+OUTPUT MARKING
+TTYLOC
+3270 REGIME
+X3 PAD
+NAWS
+TERM SPEED
+LFLOW
+LINEMODE
+OLD-ENVIRON
+AUTHENTICATION
+ENCRYPT
+NEW-ENVIRON
+Sending data failed (%d)
+SENT
+%s IAC SB 
+(terminated by 
+, not IAC SE) 
+(Empty suboption?)
+%s (unsupported)
+%d (unknown)
+Width: %d ; Height: %d
+ SEND
+ INFO/REPLY
+ NAME
+ "%s"
+ %.2x
+%c%c%c%c%s%c%c
+%c%c%c%c
+%c%s
+%c%.*s%c%s
+%c%c
+TFTP
+bind() failed; %s
+set timeouts for state %d; Total % ld, retry %d maxtry %d
+TFTP finished
+Internal state machine error
+octet
+netascii
+TFTP file name too long
+%s%c%s%c
+tsize
+blksize
+timeout
+TFTP buffer too small for options
+tftp_send_first: internal error
+Connected for transmit
+Connected for receive
+Received last DATA packet block %d again.
+Received unexpected DATA packet block %d, expecting block %d
+Timeout waiting for block %d ACK.  Retries = %d
+tftp_rx: internal error
+Received ACK for block %d, expecting %d
+tftp_tx: giving up waiting for block %d ack
+tftp_tx: internal error, event: %i
+Received too short packet
+TFTP error: %s
+Internal error: Unexpected packet
+Malformed ACK packet, rejecting
+got option=(%s) value=(%s)
+invalid blocksize value in OACK packet
+%s (%d)
+blksize is larger than max supported
+blksize is smaller than min supported
+%s (%ld)
+server requested blksize larger than allocated
+%s (%d) %s (%d)
+blksize parsed from OACK
+requested
+tsize parsed from OACK
+invalid tsize -:%s:- value in OACK packet
+;mode=
+select/poll returned error
+transfer closed with %ld bytes remaining to read
+No URL set
+cannot mix POSTFIELDS with RESUME_FROM
+User-Agent: %s
+The redirect target URL could not be parsed: %s
+Clear auth, redirects to port from %u to %u
+Clear auth, redirects scheme from %s to %s
+Maximum (%ld) redirects followed
+Issue another request to this URL: '%s'
+Switch from POST to GET
+Switch to %s
+REFUSED_STREAM, retrying a fresh connect
+Connection died, tried %d times before giving up
+Connection died, retrying a fresh connect (retry count: %d)
+we are done reading and this is set to close, stop send
+Connected 2nd connection to %s port %u
+Connected to %s (%s) port %u
+Closing connection
+Re-using existing connection with %s %s
+No more connections allowed to host: %zu
+No connections available in cache
+No connections available.
+NTLM picked AND auth done set, clear picked
+NTLM-proxy picked AND auth done set, clear picked
+%s://%s
+URL rejected: %s
+file
+Too long host name (maximum is %d)
+Switched from HTTP to HTTPS due to HSTS => %s
+Invalid zoneid: %s; %s
+Protocol "%s" %s%s
+disabled
+not supported
+ (in redirect)
+memory shortage
+no_proxy
+NO_PROXY
+Uses proxy env variable %s == '%s'
+space-separated NOPROXY patterns are deprecated
+_proxy
+http_proxy
+all_proxy
+ALL_PROXY
+socks5h
+socks5
+socks4a
+socks4
+socks
+Unsupported proxy scheme for '%s'
+Unsupported proxy syntax in '%s': %s
+Unsupported proxy '%s', libcurl is built without the HTTPS-proxy support.
+localhost%s
+Couldn't find host %s in the %s file; using defaults
+.netrc
+.netrc parser error
+anonymous
+ftp@example.com
+Connecting to hostname: %s
+Connecting to port: %d
+Alt-svc connecting from [%s]%s:%d to [%s]%s:%d
+Please URL encode %% as %%25, see RFC 6874.
+Invalid IPv6 address format
+No valid port number in connect to host string (%s)
+%ld-
+Connection %ld seems to be dead
+Too old connection (%ld seconds idle), disconnect it
+Too old connection (%ld seconds since creation), disconnect it
+Found bundle for host: %p [%s]
+can multiplex
+serially
+Server doesn't support multiplex yet, wait
+Server doesn't support multiplex (yet)
+Can not multiplex, even if we wanted to
+Connection #%ld isn't open enough, can't reuse
+Server upgrade doesn't support multiplex yet, wait
+Server upgrade cannot be used
+client side MAX_CONCURRENT_STREAMS reached, skip (%zu)
+MAX_CONCURRENT_STREAMS reached, skip (%zu)
+Multiplexed connection found
+Found pending candidate for reuse and CURLOPT_PIPEWAIT is set
+localhost/
+Unix socket path too long: '%s'
+Couldn't resolve proxy '%s'
+Failed to resolve host '%s' with timeout after %ld ms
+Could not resolve host: %s
+file://%s%s%s
+%.*s%%25%s]
+xn--
+%s://%s%s%s%s%s%s%s%s%s%s%s%s%s%s
+127.0.0.1/
+ftp.
+dict.
+dict
+ldap.
+ldap
+imap.
+smtp.
+pop3.
+pop3
+/../
+/..?
+/:#?!@{}[]\$'"^`*<>=;,+&()%
+libcurl/8.7.1
+zlib/%s
+c-ares/%s
+libidn2/%s
+librtmp/%d.%d%s
+%u.%u.%u
+8.7.1
+ftps
+gopher
+gophers
+imaps
+mqtt
+pop3s
+rtmp
+rtmpe
+rtmps
+rtmpt
+rtmpte
+rtmpts
+rtsp
+sftp
+smbs
+smtps
+telnet
+tftp
+alt-svc
+AsynchDNS
+brotli
+HTTP2
+HTTPS-proxy
+IPv6
+Largefile
+libz
+threadsafe
+TLS-SRP
+UnixSockets
+%s %02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x%02x
+00000001
+AUTHENTICATE
+md5-sess
+username="%s",realm="%s",nonce="%s",cnonce="%s",nc="%s",digest-uri="%s",response=%s,qop=%s
+nonce
+stale
+true
+realm
+opaque
+auth
+auth-int
+algorithm
+MD5-sess
+SHA-256
+SHA-256-SESS
+SHA-512-256
+SHA-512-256-SESS
+userhash
+nonce="
+realm="
+algorithm=
+qop="
+auth-conf
+%s:%s:%s
+%s:%s:%08x:%s:%s:%s
+username="%s", realm="%s", nonce="%s", uri="%s", cnonce="%s", nc=%08x, qop=%s, response="%s"
+username="%s", realm="%s", nonce="%s", uri="%s", response="%s"
+%s, opaque="%s"
+%s, algorithm=%s
+%s, userhash=true
+NTLMSSP
+NTLM handshake failure (bad type-2 message)
+NTLMSSP%c
+%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%s%s
+WORKSTATION
+%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c%c
+incoming NTLM message too big
+user + domain + host name too big
+NTLM handshake failure (bad type-2 message). Target Info Offset Len is set incorrect by the peer
+n,a=%s,
+host=%s
+auth=Bearer %s
+port=%ld
+user=%s
+%s/%s@%s
+%s/%s
+%s@%s
+SSLKEYLOGFILE
+Subject
+Issuer
+Version
+Serial Number
+Signature Algorithm
+Public Key Algorithm
+Start date
+Expire date
+   Unable to load public key
+RSA Public Key
+pub_key
+%02x:
+Signature
+Cert
+unexpected ssl peer type: %d
+ subjectAltName: host "%s" matched cert's IP address!
+host name
+ipv4 address
+ipv6 address
+ subjectAltName does not match %s %s
+SSL: no alternative certificate subject name matches target %s '%s'
+vtls/openssl.c
+SSL: illegal cert name field
+SSL: unable to obtain common name from peer certificate
+SSL: certificate subject name '%s' does not match target host name '%s'
+ common name: %s (matched)
+openssl
+%s(%s)
+could not load PEM client certificate from %s, OpenSSL error %s, (no key found, wrong pass phrase, or wrong file format?)
+CURLOPT_SSLCERT_BLOB
+could not load ASN1 client certificate from %s, OpenSSL error %s, (no key found, wrong pass phrase, or wrong file format?)
+pkcs11
+LOAD_CERT_CTRL
+ssl engine does not support loading certificates
+ssl engine cannot load client cert with id '%s' [%s]
+ssl engine didn't initialized the certificate properly.
+unable to set client certificate [%s]
+crypto engine not set, can't load certificate
+BIO_new_mem_buf NULL, OpenSSL error %s
+BIO_new return NULL, OpenSSL error %s
+could not open PKCS12 file '%s'
+error reading PKCS12 file '%s'
+(memory blob)
+could not parse PKCS12 file, check password, OpenSSL error %s
+could not load PKCS12 client certificate, OpenSSL error %s
+unable to use private key from PKCS12 file '%s'
+private key from PKCS12 file '%s' does not match certificate in same file
+cannot add certificate to client CA list
+cannot add certificate to certificate chain
+not supported file type '%s' for certificate
+unable to set private key file: '%s' type %s
+curl user interface
+unable do create OpenSSL user-interface method
+failed to load private key from crypto engine
+unable to set private key
+crypto engine not set, can't load private key
+file type P12 for private key not supported
+not supported file type for private key
+unable to create an SSL structure
+Private key does not match the certificate public key
+pkcs11:
+ subjectAltName: host "%s" matched cert's "%s"
+populate_x509_store, path=%s, blob=%d
+error importing CA certificate blob
+successfully imported CA certificate blob
+error setting certificate file: %s
+error setting certificate file, continuing anyway
+error setting certificate path: %s
+error setting certificate path, continuing anyway
+ CAfile: %s
+ CApath: %s
+error loading CRL file: %s
+successfully loaded CRL file:
+  CRLfile: %s
+OpenSSL
+SSL_ERROR_WANT_READ
+SSL_ERROR_WANT_WRITE
+OpenSSL SSL_read on shutdown: %s, errno %d
+SSL shutdown timeout
+select/poll on SSL socket, errno: %d
+SSL_get_shutdown() returned SSL_SENT_SHUTDOWN
+SSL_get_shutdown() returned SSL_RECEIVED_SHUTDOWN
+SSL_get_shutdown() returned SSL_SENT_SHUTDOWN|SSL_RECEIVED__SHUTDOWN
+SSL_ERROR_NONE
+SSL_ERROR_SSL
+SSL_ERROR_WANT_X509_LOOKUP
+SSL_ERROR_SYSCALL
+SSL_ERROR_ZERO_RETURN
+SSL_ERROR_WANT_CONNECT
+SSL_ERROR_WANT_ACCEPT
+SSL_ERROR_WANT_ASYNC
+SSL_ERROR_WANT_ASYNC_JOB
+SSL_ERROR unknown
+Insufficient randomness
+SSL connection timeout
+No SSLv2 support
+No SSLv3 support
+Unrecognized parameter passed via CURLOPT_SSLVERSION
+SSL: couldn't create a context: %s
+Error setting ALPN
+ALPN: curl offers %s
+failed setting cipher list: %s
+Cipher selection: %s
+failed setting TLS 1.3 cipher suite: %s
+TLS 1.3 cipher selection: %s
+failed setting curves list: '%s'
+Using TLS-SRP username: %s
+Unable to set SRP user name
+failed setting SRP password
+Setting cipher list SRP
+failed setting SRP cipher list
+error signaled by ssl ctx callback
+SSL: couldn't create a context (handle)
+Failed set SNI
+SSL: SSL_set_session failed: %s
+SSL reusing session ID
+SSLv2
+SSLv3
+TLSv1.0
+TLSv1.1
+TLSv1.2
+TLSv1.3
+(%x)
+Change cipher spec
+%s (%s), %s, %s (%d):
+TLS change cipher
+TLS alert
+TLS handshake
+TLS app data
+TLS Unknown
+Hello request
+Client hello
+Server hello
+Newsession Ticket
+Certificate
+Server key exchange
+Client key exchange
+Request CERT
+Server finished
+CERT verify
+Finished
+Certificate Status
+Encrypted Extensions
+Supplemental data
+End of early data
+Key update
+Next protocol
+Unknown
+old SSL session ID is stale, removing
+failed to store ssl session
+OpenSSL CF BIO
+ossl_bio_cf_out_write(len=%d) -> %d, err=%d
+ossl_bio_cf_in_read(len=%d) -> %d, err=%d
+SSL certificate problem: %s
+SSL certificate verification failed
+OpenSSL SSL_connect: %s in connection to %s:%d 
+SSL connection using %s / %s / %s / %s
+[blank]
+SSL: couldn't get peer certificate
+%s certificate:
+ subject: %s
+[NONE]
+ start date: %.*s
+ expire date: %.*s
+SSL: couldn't get X509-issuer name
+ issuer: %s
+SSL: Unable to open issuer cert (%s)
+SSL: Unable to read issuer cert (%s)
+SSL: Certificate issuer check failed (%s)
+ SSL certificate issuer check ok (%s)
+SSL certificate verify result: %s (%ld)
+ SSL certificate verify result: %s (%ld), continuing anyway.
+ SSL certificate verify ok.
+Remove session ID again from cache
+SSL: public key does not match pinned public key
+  Certificate level %d: Public key type %s%s (%d/%d Bits/secBits), signed using %s
+No OCSP response received
+Invalid OCSP response
+Invalid OCSP response status: %s (%d)
+Could not get peer certificate chain
+OCSP response verification failed
+Error getting peer certificate
+Error computing OCSP ID
+Could not find certificate ID in OCSP response
+OCSP response has expired
+SSL certificate status: %s (%d)
+SSL certificate revocation reason: %s (%d)
+peer has shutdown TLS
+peer closed connection
+not from sending TLS shutdown on connection closed by peer
+SSL shutdown finished
+SSL shutdown, EOF from server
+SSL shutdown sent
+SSL shutdown send blocked
+SSL shutdown, error: '%s', errno %d
+SSL Engine '%s' not found
+Failed to initialise SSL Engine '%s': %s
+set default crypto engine '%s'
+set default crypto engine '%s' failed
+OpenSSL SSL_read: %s, errno %d
+OpenSSL SSL_write: %s, errno %d
+SSL_write() error: %s
+adjust_pollset, POLLOUT fd=%d
+adjust_pollset, POLLIN fd=%d
+sha256//
+ public key hash: sha256//%s
+;sha256//
+SSL-PROXY
+http/1.1
+unsupported ALPN protocol: '%.*s'
+ALPN: server accepted %.*s
+ALPN: server did not agree on a protocol. Uses default.
+-----BEGIN PUBLIC KEY-----
+-----END PUBLIC KEY-----
+CURL_SSL_BACKEND
+multi
+%s%s%s%s
+cf_connect()
+cf_connect() -> %d, done=%d
+Unrecognized parameter value passed via CURLOPT_SSLVERSION
+CURL_SSLVERSION_MAX incompatible with CURL_SSLVERSION
+cf_recv(len=%zu) -> %zd, %d
+SFTP
+libssh2/%s
+Failure establishing ssh session: %d, %s
+SSH user accepted with no authentication
+SSH authentication methods available: %s
+publickey
+%s/.ssh/id_rsa
+%s/.ssh/id_dsa
+id_rsa
+id_dsa
+Using SSH public key file '%s'
+Using SSH private key file '%s'
+Initialized SSH public key authentication
+Reason unknown (-1)
+SSH public key authentication failed: %s
+Initialized password authentication
+hostbased
+Could not create agent object
+Failure connecting to agent
+Failure requesting identities to agent
+No identity would match
+Agent based authentication successful
+keyboard-interactive
+Initialized keyboard interactive authentication
+Authentication failure
+Authentication complete
+SSH CONNECT phase done
+Failure initializing sftp session: %s
+Sending quote commands
+257 "%s" is current directory.
+Syntax error command '%s', missing parameter
+Syntax error: Bad first parameter to '%s'
+chgrp 
+chmod 
+chown 
+atime 
+mtime 
+Syntax error in %s: Bad second parameter
+symlink 
+Syntax error in ln/symlink: Bad second parameter
+mkdir 
+rename 
+Syntax error in rename: Bad second parameter
+rmdir 
+statvfs 
+Unknown SFTP command
+chmod
+Attempt to get SFTP stats failed: %s
+chgrp
+Syntax error: chgrp gid not a number
+Syntax error: chmod permissions not a number
+chown
+Syntax error: chown uid not a number
+atime
+mtime
+incorrect date format for %.*s
+Attempt to set SFTP stats failed: %s
+symlink command failed: %s
+mkdir command failed: %s
+rename command failed: %s
+rmdir command failed: %s
+rm command failed: %s
+statvfs command failed: %s
+statvfs:
+f_bsize: %llu
+f_frsize: %llu
+f_blocks: %llu
+f_bfree: %llu
+f_bavail: %llu
+f_files: %llu
+f_ffree: %llu
+f_favail: %llu
+f_fsid: %llu
+f_flag: %llu
+f_namemax: %llu
+Bad file size (%ld)
+Creating the dir/file failed: %s
+Upload failed: %s (%lu/%d)
+ssh error
+Creating directory '%s'
+Could not open directory for reading: %s
+Could not open remote file for reading: %s :: %d
+ -> %s
+Could not open remote file for reading: %s
+Failed to close libssh2 file: %d %s
+Failed to stop libssh2 sftp subsystem
+SCP requires a known file size for upload
+Failed to send libssh2 channel EOF: %d %s
+Failed to get channel EOF: %d %s
+Channel failed to close: %d %s
+Failed to free libssh2 scp subsystem: %d %s
+Shutdown
+Failed to disconnect libssh2 session: %d %s
+Failed to disconnect from libssh2 agent: %d %s
+Failed to free libssh2 session: %d %s
+ssh-ed25519
+ecdsa-sha2-nistp521
+ecdsa-sha2-nistp384
+ecdsa-sha2-nistp256
+ssh-rsa
+rsa-sha2-256,rsa-sha2-512,ssh-rsa
+ssh-dss
+Invalid host pattern %s in %s
+Found host %s in %s
+Found host key type RSA1 which is not supported
+Unknown host key type: %i
+Set "%s" as SSH hostkey type
+libssh2: %s
+Did not find host %s in %s
+SSH MD5 public key: %s
+NULL
+SSH SHA256 public key: %s
+Denied establishing ssh session: sha256 fingerprint not available
+sha256 fingerprint could not be encoded
+SSH SHA256 fingerprint: %s
+Denied establishing ssh session: mismatch sha256 fingerprint. Remote %s is not equal to %s
+SHA256 checksum match
+SSH MD5 fingerprint: %s
+Denied establishing ssh session: mismatch md5 fingerprint. Remote %s is not equal to %s
+Denied establishing ssh session: md5 fingerprint not available
+MD5 checksum match
+unsupported key type, can't check knownhosts
+SSH host check: %d, key: %s
+<none>
+WARNING: adding the known host %s failed
+WARNING: writing %s failed
+No such file or directory
+Permission denied
+Operation failed
+Bad message from SFTP server
+Not connected to SFTP server
+Connection to SFTP server lost
+Operation not supported by SFTP server
+Invalid handle
+File already exists
+File is write protected
+No media
+Disk full
+User quota exceeded
+Unknown principle
+File lock conflict
+Directory not empty
+Not a directory
+Invalid filename
+Link points to itself
+Unknown error in libssh2
+Failure initialising ssh session
+Uses HTTPS proxy
+Failed to enable compression for ssh session
+Failed to read known hosts from %s
+Operation timed out
+Disconnect timed out
+?456789:;<=
+ !"#$%&'()*+,-./0123ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/=
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_
+'.5<N
+U'0?
+KGS!@#$% 
+'<AIKR\4ku
+Accept-ranges: bytes
+LP`jv
+&*EPRT
+EPSV
+,>k|
+0EN`
+.147E
+aaaa
+_PaaaS
+zcurl
+VV@X
+VVVV_VVI
+AHST
+IDLW
+MEWT
+MEST
+CEST
+MESZ
+WAST
+WADT
+EAST
+EADT
+NZST
+NZDT
+IDLE
+7>E>
+LcuX
+NT LM 0.12
+/>LPX`
+ !"#$%&'()*+,-./0123456789:;<=>?@ABCDEFGHIJKLMNOPQRSTUVWXYZ[\]^_`ABCDEFGHIJKLMNOPQRSTUVWXYZ{|}~
+ !"#$%&'()*+,-./0123456789:;<=>?@abcdefghijklmnopqrstuvwxyz[\]^_`abcdefghijklmnopqrstuvwxyz{|}~
+ll!2@N
+,EYfj
+DFHJM
+AARUXZ
+%.B\
+llllIlkK
+MMMM*ML,
+n '.5<PZah
+0UWY[eq
+;)+-/1468:
+brotli/
+B$3BB
+?BEHKN
+SAUAp
+SATAp0p(TAp0p(TAp0p(TAp0p(TAp0p(TAp0p(
+Ap0p([Ap([Ap(SASAVApxp
+SATAp
+p TAp
+p ZA
+YASAZATAUBp(TAUBp(UCSBSA`
+ARASATCp
+pPp@p
+AUBp(TAUBp(UCTAp
+SCZAZAZAp
+SAZASBSBUBp(SBUBp(TAUBp(TAUBp(UCZA`
+ARN`@AUBp(p
+XCUEp@SCp
+RARA
+DVAUARBp
+TAUARBp
+]A]A]A]A]A]A]A]A]A]ASAp0
+]A]A\Ap
+p pPp(SAp
+@_X509_INFO_free
+@_X509_free
+@___chkstk_darwin
+@___stack_chk_guard
+@___stderrp
+@___stdinp
+@___stdoutp
+@_calloc
+@_fread
+@_free
+@_fwrite
+@_malloc
+@_realloc
+@_strdup
+@dyld_stub_binder
+@_ASN1_STRING_get0_data
+@_ASN1_STRING_length
+@_ASN1_STRING_print
+@_ASN1_STRING_to_UTF8
+@_ASN1_STRING_type
+@_ASN1_TIME_print
+@_BIO_clear_flags
+@_BIO_ctrl
+@_BIO_free
+@_BIO_get_data
+@_BIO_get_shutdown
+@_BIO_meth_free
+@_BIO_meth_new
+@_BIO_meth_set_create
+@_BIO_meth_set_ctrl
+@_BIO_meth_set_destroy
+@_BIO_meth_set_read
+@_BIO_meth_set_write
+@_BIO_new
+@_BIO_new_mem_buf
+@_BIO_printf
+@_BIO_puts
+@_BIO_s_file
+@_BIO_s_mem
+@_BIO_set_data
+@_BIO_set_flags
+@_BIO_set_init
+@_BIO_set_shutdown
+@_BIO_up_ref
+@_BN_clear_free
+@_BN_num_bits
+@_BN_print
+@_BrotliDecoderCreateInstance
+@_BrotliDecoderDecompressStream
+@_BrotliDecoderDestroyInstance
+@_BrotliDecoderGetErrorCode
+@_BrotliDecoderVersion
+@_CRYPTO_free
+@_CRYPTO_malloc
+@_DES_ecb_encrypt
+@_DES_set_key_unchecked
+@_DES_set_odd_parity
+@_ENGINE_by_id
+@_ENGINE_ctrl
+@_ENGINE_ctrl_cmd
+@_ENGINE_finish
+@_ENGINE_free
+@_ENGINE_get_first
+@_ENGINE_get_id
+@_ENGINE_get_next
+@_ENGINE_init
+@_ENGINE_load_private_key
+@_ENGINE_set_default
+@_ERR_clear_error
+@_ERR_error_string_n
+@_ERR_get_error
+@_ERR_peek_error
+@_ERR_peek_last_error
+@_EVP_DigestFinal_ex
+@_EVP_DigestInit
+@_EVP_DigestInit_ex
+@_EVP_DigestUpdate
+@_EVP_MD_CTX_free
+@_EVP_MD_CTX_new
+@_EVP_PKEY_copy_parameters
+@_EVP_PKEY_free
+@_EVP_PKEY_get0_type_name
+@_EVP_PKEY_get1_RSA
+@_EVP_PKEY_get_bits
+@_EVP_PKEY_get_bn_param
+@_EVP_PKEY_get_group_name
+@_EVP_PKEY_get_id
+@_EVP_PKEY_get_security_bits
+@_EVP_sha1
+@_EVP_sha256
+@_EVP_sha512_256
+@_GENERAL_NAMES_free
+@_MD5_Final
+@_MD5_Init
+@_MD5_Update
+@_OBJ_nid2sn
+@_OBJ_obj2txt
+@_OCSP_BASICRESP_free
+@_OCSP_CERTID_free
+@_OCSP_RESPONSE_free
+@_OCSP_basic_verify
+@_OCSP_cert_status_str
+@_OCSP_cert_to_id
+@_OCSP_check_validity
+@_OCSP_crl_reason_str
+@_OCSP_resp_find_status
+@_OCSP_response_get1_basic
+@_OCSP_response_status
+@_OCSP_response_status_str
+@_OPENSSL_init_ssl
+@_OPENSSL_sk_num
+@_OPENSSL_sk_pop
+@_OPENSSL_sk_pop_free
+@_OPENSSL_sk_value
+@_OpenSSL_version
+@_PEM_X509_INFO_read_bio
+@_PEM_read_bio_PrivateKey
+@_PEM_read_bio_X509
+@_PEM_read_bio_X509_AUX
+@_PEM_write_bio_X509
+@_PKCS12_PBE_add
+@_PKCS12_free
+@_PKCS12_parse
+@_RAND_bytes
+@_RAND_status
+@_RSA_flags
+@_RSA_free
+@_RTMP_Alloc
+@_RTMP_Close
+@_RTMP_Connect1
+@_RTMP_ConnectStream
+@_RTMP_Free
+@_RTMP_Init
+@_RTMP_Read
+@_RTMP_SetBufferMS
+@_RTMP_SetupURL
+@_RTMP_Write
+@_SSL_CIPHER_get_name
+@_SSL_CTX_add_client_CA
+@_SSL_CTX_check_private_key
+@_SSL_CTX_ctrl
+@_SSL_CTX_free
+@_SSL_CTX_get_cert_store
+@_SSL_CTX_new
+@_SSL_CTX_sess_set_new_cb
+@_SSL_CTX_set_alpn_protos
+@_SSL_CTX_set_cert_store
+@_SSL_CTX_set_cipher_list
+@_SSL_CTX_set_ciphersuites
+@_SSL_CTX_set_default_passwd_cb
+@_SSL_CTX_set_default_passwd_cb_userdata
+@_SSL_CTX_set_keylog_callback
+@_SSL_CTX_set_msg_callback
+@_SSL_CTX_set_options
+@_SSL_CTX_set_post_handshake_auth
+@_SSL_CTX_set_srp_password
+@_SSL_CTX_set_srp_username
+@_SSL_CTX_set_verify
+@_SSL_CTX_use_PrivateKey
+@_SSL_CTX_use_PrivateKey_file
+@_SSL_CTX_use_certificate
+@_SSL_CTX_use_certificate_chain_file
+@_SSL_CTX_use_certificate_file
+@_SSL_SESSION_free
+@_SSL_alert_desc_string_long
+@_SSL_connect
+@_SSL_ctrl
+@_SSL_free
+@_SSL_get0_alpn_selected
+@_SSL_get0_group_name
+@_SSL_get0_verified_chain
+@_SSL_get1_peer_certificate
+@_SSL_get_certificate
+@_SSL_get_current_cipher
+@_SSL_get_error
+@_SSL_get_ex_data
+@_SSL_get_peer_cert_chain
+@_SSL_get_peer_signature_type_nid
+@_SSL_get_privatekey
+@_SSL_get_shutdown
+@_SSL_get_verify_result
+@_SSL_get_version
+@_SSL_new
+@_SSL_pending
+@_SSL_read
+@_SSL_set0_rbio
+@_SSL_set0_wbio
+@_SSL_set_connect_state
+@_SSL_set_ex_data
+@_SSL_set_session
+@_SSL_shutdown
+@_SSL_write
+@_TLS_client_method
+@_UI_OpenSSL
+@_UI_create_method
+@_UI_destroy_method
+@_UI_get0_user_data
+@_UI_get_input_flags
+@_UI_get_string_type
+@_UI_method_get_closer
+@_UI_method_get_opener
+@_UI_method_get_reader
+@_UI_method_get_writer
+@_UI_method_set_closer
+@_UI_method_set_opener
+@_UI_method_set_reader
+@_UI_method_set_writer
+@_UI_set_result
+@_X509V3_EXT_print
+@_X509_ALGOR_get0
+@_X509_EXTENSION_get_data
+@_X509_EXTENSION_get_object
+@_X509_LOOKUP_file
+@_X509_NAME_ENTRY_get_data
+@_X509_NAME_get_entry
+@_X509_NAME_get_index_by_NID
+@_X509_NAME_print_ex
+@_X509_PUBKEY_get0_param
+@_X509_STORE_add_cert
+@_X509_STORE_add_crl
+@_X509_STORE_add_lookup
+@_X509_STORE_free
+@_X509_STORE_load_file
+@_X509_STORE_load_path
+@_X509_STORE_set_flags
+@_X509_STORE_up_ref
+@_X509_check_issued
+@_X509_get0_extensions
+@_X509_get0_notAfter
+@_X509_get0_notBefore
+@_X509_get0_pubkey
+@_X509_get0_signature
+@_X509_get_X509_PUBKEY
+@_X509_get_ext_d2i
+@_X509_get_issuer_name
+@_X509_get_pubkey
+@_X509_get_serialNumber
+@_X509_get_subject_name
+@_X509_get_version
+@_X509_load_crl_file
+@_X509_verify_cert_error_string
+@_ZSTD_createDStream
+@_ZSTD_decompressStream
+@_ZSTD_freeDStream
+@_ZSTD_isError
+@_ZSTD_versionNumber
+@___darwin_check_fd_set_overflow
+@___error
+@___memcpy_chk
+@___stack_chk_fail
+@___strcpy_chk
+@_accept
+@_access
+@_ares_cancel
+@_ares_destroy
+@_ares_freeaddrinfo
+@_ares_getaddrinfo
+@_ares_getsock
+@_ares_init_options
+@_ares_library_cleanup
+@_ares_library_init
+@_ares_process_fd
+@_ares_set_local_dev
+@_ares_set_local_ip4
+@_ares_set_local_ip6
+@_ares_set_servers_ports_csv
+@_ares_timeout
+@_ares_version
+@_atoi
+@_basename
+@_bind
+@_bzero
+@_clock_gettime
+@_close
+@_connect
+@_connectx
+@_d2i_OCSP_RESPONSE
+@_d2i_PKCS12_bio
+@_d2i_PrivateKey_bio
+@_d2i_X509_bio
+@_fclose
+@_fcntl
+@_fdopen
+@_feof
+@_fflush
+@_fgets
+@_fileno
+@_fnmatch
+@_fopen
+@_fputc
+@_fputs
+@_freeifaddrs
+@_fseek
+@_fseeko
+@_fstat
+@_ftell
+@_getenv
+@_geteuid
+@_gethostname
+@_getifaddrs
+@_getpeername
+@_getpid
+@_getsockname
+@_getsockopt
+@_gettimeofday
+@_gmtime_r
+@_i2a_ASN1_OBJECT
+@_i2d_X509_PUBKEY
+@_i2t_ASN1_OBJECT
+@_idn2_check_version
+@_idn2_free
+@_idn2_lookup_ul
+@_idn2_to_unicode_8z8z
+@_ie_getpwuid_r
+@_if_nametoindex
+@_inet_ntop
+@_inet_pton
+@_inflate
+@_inflateEnd
+@_inflateInit2_
+@_inflateInit_
+@_libssh2_agent_connect
+@_libssh2_agent_disconnect
+@_libssh2_agent_free
+@_libssh2_agent_get_identity
+@_libssh2_agent_init
+@_libssh2_agent_list_identities
+@_libssh2_agent_userauth
+@_libssh2_channel_free
+@_libssh2_channel_read_ex
+@_libssh2_channel_send_eof
+@_libssh2_channel_wait_closed
+@_libssh2_channel_wait_eof
+@_libssh2_channel_write_ex
+@_libssh2_exit
+@_libssh2_hostkey_hash
+@_libssh2_init
+@_libssh2_knownhost_add
+@_libssh2_knownhost_checkp
+@_libssh2_knownhost_del
+@_libssh2_knownhost_free
+@_libssh2_knownhost_get
+@_libssh2_knownhost_init
+@_libssh2_knownhost_readfile
+@_libssh2_knownhost_writefile
+@_libssh2_scp_recv2
+@_libssh2_scp_send64
+@_libssh2_session_abstract
+@_libssh2_session_block_directions
+@_libssh2_session_callback_set
+@_libssh2_session_disconnect_ex
+@_libssh2_session_flag
+@_libssh2_session_free
+@_libssh2_session_handshake
+@_libssh2_session_hostkey
+@_libssh2_session_init_ex
+@_libssh2_session_last_errno
+@_libssh2_session_last_error
+@_libssh2_session_method_pref
+@_libssh2_session_set_blocking
+@_libssh2_session_set_read_timeout
+@_libssh2_sftp_close_handle
+@_libssh2_sftp_init
+@_libssh2_sftp_last_error
+@_libssh2_sftp_mkdir_ex
+@_libssh2_sftp_open_ex
+@_libssh2_sftp_read
+@_libssh2_sftp_readdir_ex
+@_libssh2_sftp_rename_ex
+@_libssh2_sftp_rmdir_ex
+@_libssh2_sftp_seek64
+@_libssh2_sftp_shutdown
+@_libssh2_sftp_stat_ex
+@_libssh2_sftp_statvfs
+@_libssh2_sftp_symlink_ex
+@_libssh2_sftp_unlink_ex
+@_libssh2_sftp_write
+@_libssh2_userauth_authenticated
+@_libssh2_userauth_keyboard_interactive_ex
+@_libssh2_userauth_list
+@_libssh2_userauth_password_ex
+@_libssh2_userauth_publickey_fromfile_ex
+@_libssh2_version
+@_listen
+@_lseek
+@_memchr
+@_memcmp
+@_memcpy
+@_memmove
+@_nghttp2_http2_strerror
+@_nghttp2_is_fatal
+@_nghttp2_option_del
+@_nghttp2_option_new
+@_nghttp2_option_set_no_auto_window_update
+@_nghttp2_option_set_no_rfc9113_leading_and_trailing_ws_validation
+@_nghttp2_pack_settings_payload
+@_nghttp2_priority_spec_init
+@_nghttp2_session_callbacks_del
+@_nghttp2_session_callbacks_new
+@_nghttp2_session_callbacks_set_error_callback
+@_nghttp2_session_callbacks_set_on_begin_headers_callback
+@_nghttp2_session_callbacks_set_on_data_chunk_recv_callback
+@_nghttp2_session_callbacks_set_on_frame_recv_callback
+@_nghttp2_session_callbacks_set_on_frame_send_callback
+@_nghttp2_session_callbacks_set_on_header_callback
+@_nghttp2_session_callbacks_set_on_stream_close_callback
+@_nghttp2_session_callbacks_set_send_callback
+@_nghttp2_session_check_request_allowed
+@_nghttp2_session_client_new2
+@_nghttp2_session_consume
+@_nghttp2_session_del
+@_nghttp2_session_get_local_window_size
+@_nghttp2_session_get_remote_settings
+@_nghttp2_session_get_remote_window_size
+@_nghttp2_session_get_stream_effective_local_window_size
+@_nghttp2_session_get_stream_effective_recv_data_length
+@_nghttp2_session_get_stream_remote_window_size
+@_nghttp2_session_get_stream_user_data
+@_nghttp2_session_mem_recv
+@_nghttp2_session_resume_data
+@_nghttp2_session_send
+@_nghttp2_session_set_local_window_size
+@_nghttp2_session_set_stream_user_data
+@_nghttp2_session_upgrade2
+@_nghttp2_session_want_read
+@_nghttp2_session_want_write
+@_nghttp2_strerror
+@_nghttp2_submit_ping
+@_nghttp2_submit_priority
+@_nghttp2_submit_request
+@_nghttp2_submit_rst_stream
+@_nghttp2_submit_settings
+@_nghttp2_version
+@_open
+@_pipe
+@_qsort
+@_read
+@_recv
+@_recvfrom
+@_rename
+@_select
+@_send
+@_sendto
+@_setsockopt
+@_setvbuf
+@_sigaction
+@_snprintf
+@_socket
+@_sscanf
+@_stat
+@_strchr
+@_strcmp
+@_strcpy
+@_strcspn
+@_strerror_r
+@_strftime
+@_strlen
+@_strncmp
+@_strpbrk
+@_strrchr
+@_strspn
+@_strstr
+@_strtok_r
+@_strtol
+@_strtoul
+@_time
+@_unlink
+@_write
+@_zlibVersion
+_curl_
+cleanup
+duphandle
+pescape
+vgetinfo
+|header
+init
+nextheader
+option_
+name
+next
+ause
+erform
+topt
+trerror
+nescape
+pkeep
+asy_
+scape
+pushheader_byn
+free
+date
+lobal_
+sslset
+trace
+_mem
+aprintf
+fprintf
+ime_
+printf
+ulti_
+addpart
+data
+encoder
+headers
+subparts
+type
+nprintf
+dd_handle
+ssign
+fdset
+get_handles
+remove_handle
+fo_read
+etopt
+ocket
+ction
+keup
+hare_
+list_
+append
+free_all
+equal
+nequal
+_info
+meta
+recv
+send
+ d0, D
+`d(||`\,
+ <$88<hDH
+0$x0LL
+8t@<
+@p 8
+4,04
+\Tx4
+hhhPL0|
+@ dT
+#<(pX
+@(4< 
+@$(<<<
+<,xD 
+04HP 
+hx`L
+448DTXT$,$$
+ptTh
+,<,(
+$ h@
+XHlD
+Pd`PL
+_curl_easy_cleanup
+_curl_easy_duphandle
+_curl_easy_escape
+_curl_easy_getinfo
+_curl_easy_header
+_curl_easy_init
+_curl_easy_nextheader
+_curl_easy_option_by_id
+_curl_easy_option_by_name
+_curl_easy_option_next
+_curl_easy_pause
+_curl_easy_perform
+_curl_easy_recv
+_curl_easy_reset
+_curl_easy_send
+_curl_easy_setopt
+_curl_easy_strerror
+_curl_easy_unescape
+_curl_easy_upkeep
+_curl_escape
+_curl_formadd
+_curl_formfree
+_curl_formget
+_curl_free
+_curl_getdate
+_curl_getenv
+_curl_global_cleanup
+_curl_global_init
+_curl_global_init_mem
+_curl_global_sslset
+_curl_global_trace
+_curl_maprintf
+_curl_mfprintf
+_curl_mime_addpart
+_curl_mime_data
+_curl_mime_data_cb
+_curl_mime_encoder
+_curl_mime_filedata
+_curl_mime_filename
+_curl_mime_free
+_curl_mime_headers
+_curl_mime_init
+_curl_mime_name
+_curl_mime_subparts
+_curl_mime_type
+_curl_mprintf
+_curl_msnprintf
+_curl_msprintf
+_curl_multi_add_handle
+_curl_multi_assign
+_curl_multi_cleanup
+_curl_multi_fdset
+_curl_multi_get_handles
+_curl_multi_info_read
+_curl_multi_init
+_curl_multi_perform
+_curl_multi_poll
+_curl_multi_remove_handle
+_curl_multi_setopt
+_curl_multi_socket
+_curl_multi_socket_action
+_curl_multi_socket_all
+_curl_multi_strerror
+_curl_multi_timeout
+_curl_multi_wait
+_curl_multi_wakeup
+_curl_mvaprintf
+_curl_mvfprintf
+_curl_mvprintf
+_curl_mvsnprintf
+_curl_mvsprintf
+_curl_pushheader_byname
+_curl_pushheader_bynum
+_curl_share_cleanup
+_curl_share_init
+_curl_share_setopt
+_curl_share_strerror
+_curl_slist_append
+_curl_slist_free_all
+_curl_strequal
+_curl_strnequal
+_curl_unescape
+_curl_url
+_curl_url_cleanup
+_curl_url_dup
+_curl_url_get
+_curl_url_set
+_curl_url_strerror
+_curl_version
+_curl_version_info
+_curl_ws_meta
+_curl_ws_recv
+_curl_ws_send
+_ASN1_STRING_get0_data
+_ASN1_STRING_length
+_ASN1_STRING_print
+_ASN1_STRING_to_UTF8
+_ASN1_STRING_type
+_ASN1_TIME_print
+_BIO_clear_flags
+_BIO_ctrl
+_BIO_free
+_BIO_get_data
+_BIO_get_shutdown
+_BIO_meth_free
+_BIO_meth_new
+_BIO_meth_set_create
+_BIO_meth_set_ctrl
+_BIO_meth_set_destroy
+_BIO_meth_set_read
+_BIO_meth_set_write
+_BIO_new
+_BIO_new_mem_buf
+_BIO_printf
+_BIO_puts
+_BIO_s_file
+_BIO_s_mem
+_BIO_set_data
+_BIO_set_flags
+_BIO_set_init
+_BIO_set_shutdown
+_BIO_up_ref
+_BN_clear_free
+_BN_num_bits
+_BN_print
+_BrotliDecoderCreateInstance
+_BrotliDecoderDecompressStream
+_BrotliDecoderDestroyInstance
+_BrotliDecoderGetErrorCode
+_BrotliDecoderVersion
+_CRYPTO_free
+_CRYPTO_malloc
+_DES_ecb_encrypt
+_DES_set_key_unchecked
+_DES_set_odd_parity
+_ENGINE_by_id
+_ENGINE_ctrl
+_ENGINE_ctrl_cmd
+_ENGINE_finish
+_ENGINE_free
+_ENGINE_get_first
+_ENGINE_get_id
+_ENGINE_get_next
+_ENGINE_init
+_ENGINE_load_private_key
+_ENGINE_set_default
+_ERR_clear_error
+_ERR_error_string_n
+_ERR_get_error
+_ERR_peek_error
+_ERR_peek_last_error
+_EVP_DigestFinal_ex
+_EVP_DigestInit
+_EVP_DigestInit_ex
+_EVP_DigestUpdate
+_EVP_MD_CTX_free
+_EVP_MD_CTX_new
+_EVP_PKEY_copy_parameters
+_EVP_PKEY_free
+_EVP_PKEY_get0_type_name
+_EVP_PKEY_get1_RSA
+_EVP_PKEY_get_bits
+_EVP_PKEY_get_bn_param
+_EVP_PKEY_get_group_name
+_EVP_PKEY_get_id
+_EVP_PKEY_get_security_bits
+_EVP_sha1
+_EVP_sha256
+_EVP_sha512_256
+_GENERAL_NAMES_free
+_MD5_Final
+_MD5_Init
+_MD5_Update
+_OBJ_nid2sn
+_OBJ_obj2txt
+_OCSP_BASICRESP_free
+_OCSP_CERTID_free
+_OCSP_RESPONSE_free
+_OCSP_basic_verify
+_OCSP_cert_status_str
+_OCSP_cert_to_id
+_OCSP_check_validity
+_OCSP_crl_reason_str
+_OCSP_resp_find_status
+_OCSP_response_get1_basic
+_OCSP_response_status
+_OCSP_response_status_str
+_OPENSSL_init_ssl
+_OPENSSL_sk_num
+_OPENSSL_sk_pop
+_OPENSSL_sk_pop_free
+_OPENSSL_sk_value
+_OpenSSL_version
+_PEM_X509_INFO_read_bio
+_PEM_read_bio_PrivateKey
+_PEM_read_bio_X509
+_PEM_read_bio_X509_AUX
+_PEM_write_bio_X509
+_PKCS12_PBE_add
+_PKCS12_free
+_PKCS12_parse
+_RAND_bytes
+_RAND_status
+_RSA_flags
+_RSA_free
+_RTMP_Alloc
+_RTMP_Close
+_RTMP_Connect1
+_RTMP_ConnectStream
+_RTMP_Free
+_RTMP_Init
+_RTMP_Read
+_RTMP_SetBufferMS
+_RTMP_SetupURL
+_RTMP_Write
+_SSL_CIPHER_get_name
+_SSL_CTX_add_client_CA
+_SSL_CTX_check_private_key
+_SSL_CTX_ctrl
+_SSL_CTX_free
+_SSL_CTX_get_cert_store
+_SSL_CTX_new
+_SSL_CTX_sess_set_new_cb
+_SSL_CTX_set_alpn_protos
+_SSL_CTX_set_cert_store
+_SSL_CTX_set_cipher_list
+_SSL_CTX_set_ciphersuites
+_SSL_CTX_set_default_passwd_cb
+_SSL_CTX_set_default_passwd_cb_userdata
+_SSL_CTX_set_keylog_callback
+_SSL_CTX_set_msg_callback
+_SSL_CTX_set_options
+_SSL_CTX_set_post_handshake_auth
+_SSL_CTX_set_srp_password
+_SSL_CTX_set_srp_username
+_SSL_CTX_set_verify
+_SSL_CTX_use_PrivateKey
+_SSL_CTX_use_PrivateKey_file
+_SSL_CTX_use_certificate
+_SSL_CTX_use_certificate_chain_file
+_SSL_CTX_use_certificate_file
+_SSL_SESSION_free
+_SSL_alert_desc_string_long
+_SSL_connect
+_SSL_ctrl
+_SSL_free
+_SSL_get0_alpn_selected
+_SSL_get0_group_name
+_SSL_get0_verified_chain
+_SSL_get1_peer_certificate
+_SSL_get_certificate
+_SSL_get_current_cipher
+_SSL_get_error
+_SSL_get_ex_data
+_SSL_get_peer_cert_chain
+_SSL_get_peer_signature_type_nid
+_SSL_get_privatekey
+_SSL_get_shutdown
+_SSL_get_verify_result
+_SSL_get_version
+_SSL_new
+_SSL_pending
+_SSL_read
+_SSL_set0_rbio
+_SSL_set0_wbio
+_SSL_set_connect_state
+_SSL_set_ex_data
+_SSL_set_session
+_SSL_shutdown
+_SSL_write
+_TLS_client_method
+_UI_OpenSSL
+_UI_create_method
+_UI_destroy_method
+_UI_get0_user_data
+_UI_get_input_flags
+_UI_get_string_type
+_UI_method_get_closer
+_UI_method_get_opener
+_UI_method_get_reader
+_UI_method_get_writer
+_UI_method_set_closer
+_UI_method_set_opener
+_UI_method_set_reader
+_UI_method_set_writer
+_UI_set_result
+_X509V3_EXT_print
+_X509_ALGOR_get0
+_X509_EXTENSION_get_data
+_X509_EXTENSION_get_object
+_X509_INFO_free
+_X509_LOOKUP_file
+_X509_NAME_ENTRY_get_data
+_X509_NAME_get_entry
+_X509_NAME_get_index_by_NID
+_X509_NAME_print_ex
+_X509_PUBKEY_get0_param
+_X509_STORE_add_cert
+_X509_STORE_add_crl
+_X509_STORE_add_lookup
+_X509_STORE_free
+_X509_STORE_load_file
+_X509_STORE_load_path
+_X509_STORE_set_flags
+_X509_STORE_up_ref
+_X509_check_issued
+_X509_free
+_X509_get0_extensions
+_X509_get0_notAfter
+_X509_get0_notBefore
+_X509_get0_pubkey
+_X509_get0_signature
+_X509_get_X509_PUBKEY
+_X509_get_ext_d2i
+_X509_get_issuer_name
+_X509_get_pubkey
+_X509_get_serialNumber
+_X509_get_subject_name
+_X509_get_version
+_X509_load_crl_file
+_X509_verify_cert_error_string
+_ZSTD_createDStream
+_ZSTD_decompressStream
+_ZSTD_freeDStream
+_ZSTD_isError
+_ZSTD_versionNumber
+___chkstk_darwin
+___darwin_check_fd_set_overflow
+___error
+___memcpy_chk
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+___stdinp
+___stdoutp
+___strcpy_chk
+_accept
+_access
+_ares_cancel
+_ares_destroy
+_ares_freeaddrinfo
+_ares_getaddrinfo
+_ares_getsock
+_ares_init_options
+_ares_library_cleanup
+_ares_library_init
+_ares_process_fd
+_ares_set_local_dev
+_ares_set_local_ip4
+_ares_set_local_ip6
+_ares_set_servers_ports_csv
+_ares_timeout
+_ares_version
+_atoi
+_basename
+_bind
+_bzero
+_calloc
+_clock_gettime
+_close
+_connect
+_connectx
+_d2i_OCSP_RESPONSE
+_d2i_PKCS12_bio
+_d2i_PrivateKey_bio
+_d2i_X509_bio
+_fclose
+_fcntl
+_fdopen
+_feof
+_fflush
+_fgets
+_fileno
+_fnmatch
+_fopen
+_fputc
+_fputs
+_fread
+_free
+_freeifaddrs
+_fseek
+_fseeko
+_fstat
+_ftell
+_fwrite
+_getenv
+_geteuid
+_gethostname
+_getifaddrs
+_getpeername
+_getpid
+_getsockname
+_getsockopt
+_gettimeofday
+_gmtime_r
+_i2a_ASN1_OBJECT
+_i2d_X509_PUBKEY
+_i2t_ASN1_OBJECT
+_idn2_check_version
+_idn2_free
+_idn2_lookup_ul
+_idn2_to_unicode_8z8z
+_ie_getpwuid_r
+_if_nametoindex
+_inet_ntop
+_inet_pton
+_inflate
+_inflateEnd
+_inflateInit2_
+_inflateInit_
+_libssh2_agent_connect
+_libssh2_agent_disconnect
+_libssh2_agent_free
+_libssh2_agent_get_identity
+_libssh2_agent_init
+_libssh2_agent_list_identities
+_libssh2_agent_userauth
+_libssh2_channel_free
+_libssh2_channel_read_ex
+_libssh2_channel_send_eof
+_libssh2_channel_wait_closed
+_libssh2_channel_wait_eof
+_libssh2_channel_write_ex
+_libssh2_exit
+_libssh2_hostkey_hash
+_libssh2_init
+_libssh2_knownhost_add
+_libssh2_knownhost_checkp
+_libssh2_knownhost_del
+_libssh2_knownhost_free
+_libssh2_knownhost_get
+_libssh2_knownhost_init
+_libssh2_knownhost_readfile
+_libssh2_knownhost_writefile
+_libssh2_scp_recv2
+_libssh2_scp_send64
+_libssh2_session_abstract
+_libssh2_session_block_directions
+_libssh2_session_callback_set
+_libssh2_session_disconnect_ex
+_libssh2_session_flag
+_libssh2_session_free
+_libssh2_session_handshake
+_libssh2_session_hostkey
+_libssh2_session_init_ex
+_libssh2_session_last_errno
+_libssh2_session_last_error
+_libssh2_session_method_pref
+_libssh2_session_set_blocking
+_libssh2_session_set_read_timeout
+_libssh2_sftp_close_handle
+_libssh2_sftp_init
+_libssh2_sftp_last_error
+_libssh2_sftp_mkdir_ex
+_libssh2_sftp_open_ex
+_libssh2_sftp_read
+_libssh2_sftp_readdir_ex
+_libssh2_sftp_rename_ex
+_libssh2_sftp_rmdir_ex
+_libssh2_sftp_seek64
+_libssh2_sftp_shutdown
+_libssh2_sftp_stat_ex
+_libssh2_sftp_statvfs
+_libssh2_sftp_symlink_ex
+_libssh2_sftp_unlink_ex
+_libssh2_sftp_write
+_libssh2_userauth_authenticated
+_libssh2_userauth_keyboard_interactive_ex
+_libssh2_userauth_list
+_libssh2_userauth_password_ex
+_libssh2_userauth_publickey_fromfile_ex
+_libssh2_version
+_listen
+_lseek
+_malloc
+_memchr
+_memcmp
+_memcpy
+_memmove
+_nghttp2_http2_strerror
+_nghttp2_is_fatal
+_nghttp2_option_del
+_nghttp2_option_new
+_nghttp2_option_set_no_auto_window_update
+_nghttp2_option_set_no_rfc9113_leading_and_trailing_ws_validation
+_nghttp2_pack_settings_payload
+_nghttp2_priority_spec_init
+_nghttp2_session_callbacks_del
+_nghttp2_session_callbacks_new
+_nghttp2_session_callbacks_set_error_callback
+_nghttp2_session_callbacks_set_on_begin_headers_callback
+_nghttp2_session_callbacks_set_on_data_chunk_recv_callback
+_nghttp2_session_callbacks_set_on_frame_recv_callback
+_nghttp2_session_callbacks_set_on_frame_send_callback
+_nghttp2_session_callbacks_set_on_header_callback
+_nghttp2_session_callbacks_set_on_stream_close_callback
+_nghttp2_session_callbacks_set_send_callback
+_nghttp2_session_check_request_allowed
+_nghttp2_session_client_new2
+_nghttp2_session_consume
+_nghttp2_session_del
+_nghttp2_session_get_local_window_size
+_nghttp2_session_get_remote_settings
+_nghttp2_session_get_remote_window_size
+_nghttp2_session_get_stream_effective_local_window_size
+_nghttp2_session_get_stream_effective_recv_data_length
+_nghttp2_session_get_stream_remote_window_size
+_nghttp2_session_get_stream_user_data
+_nghttp2_session_mem_recv
+_nghttp2_session_resume_data
+_nghttp2_session_send
+_nghttp2_session_set_local_window_size
+_nghttp2_session_set_stream_user_data
+_nghttp2_session_upgrade2
+_nghttp2_session_want_read
+_nghttp2_session_want_write
+_nghttp2_strerror
+_nghttp2_submit_ping
+_nghttp2_submit_priority
+_nghttp2_submit_request
+_nghttp2_submit_rst_stream
+_nghttp2_submit_settings
+_nghttp2_version
+_open
+_pipe
+_qsort
+_read
+_realloc
+_recv
+_recvfrom
+_rename
+_select
+_send
+_sendto
+_setsockopt
+_setvbuf
+_sigaction
+_snprintf
+_socket
+_sscanf
+_stat
+_strchr
+_strcmp
+_strcpy
+_strcspn
+_strdup
+_strerror_r
+_strftime
+_strlen
+_strncmp
+_strpbrk
+_strrchr
+_strspn
+_strstr
+_strtok_r
+_strtol
+_strtoul
+_time
+_unlink
+_write
+_zlibVersion
+dyld_stub_binder
+radr://5614542
+libcurl.4.dylib
+gc/'
+wH$8<
+>Vs+
+;;KB>
+XU[G
+Hi<b4\9w
+<MF,$
+R:Kb
+D\BG
+YlZ.
+n7ui
+vz p
+\A-I
+|8 1;,
++Qh^*
+,5Be
+O=*nx
+^sqU 
+{|xJ
+u D}=%
+?ru>
+oX2"&1sZD
+OFo 
+}``j
+EH%9
+@'^Rw
+Uv.%d
+xP]O
+B`ndf
+UKfK
+H2ej
+2y1G 
+;}%R<~
+$,A'
+n]}b
+/kR;Q
+5gTl_}7
+ah1Tj
+|,C7
+hwQ2
+= mt
+OEq#
+N;nj
+w7Z<
+$h7$
+QDY9
+uy?j'
+#5zd6
+lNujf
+subject.CN

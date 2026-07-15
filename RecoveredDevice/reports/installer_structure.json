@@ -1,0 +1,567 @@
+{
+  "name": "<module>",
+  "qualified_name": "<module>",
+  "source_file": "Cai_Deb_Iphone.py",
+  "first_line": 1,
+  "arguments": [],
+  "names": [
+    "tkinter",
+    "tk",
+    "ttk",
+    "filedialog",
+    "scrolledtext",
+    "messagebox",
+    "os",
+    "paramiko",
+    "threading",
+    "json",
+    "concurrent.futures",
+    "ThreadPoolExecutor",
+    "as_completed",
+    "FileDistributorApp",
+    "__name__",
+    "Tk",
+    "root",
+    "app",
+    "mainloop"
+  ],
+  "strings": [
+    "FileDistributorApp",
+    "__main__"
+  ],
+  "children": [
+    {
+      "name": "FileDistributorApp",
+      "qualified_name": "FileDistributorApp",
+      "source_file": "Cai_Deb_Iphone.py",
+      "first_line": 9,
+      "arguments": [],
+      "names": [
+        "__name__",
+        "__module__",
+        "__qualname__",
+        "__firstlineno__",
+        "__init__",
+        "setup_style",
+        "create_widgets",
+        "add_sample_ips",
+        "clear_ip_list",
+        "browse_folder",
+        "save_ip_history",
+        "load_ip_history",
+        "log",
+        "start_process",
+        "stop_process",
+        "reset_ui",
+        "process_files",
+        "install_debs",
+        "add_sample_ip_from_entry",
+        "__static_attributes__"
+      ],
+      "strings": [
+        "FileDistributorApp"
+      ],
+      "children": [
+        {
+          "name": "__init__",
+          "qualified_name": "FileDistributorApp.__init__",
+          "source_file": "Cai_Deb_Iphone.py",
+          "first_line": 10,
+          "arguments": [
+            "self",
+            "root"
+          ],
+          "names": [
+            "root",
+            "title",
+            "history_file",
+            "running",
+            "geometry",
+            "configure",
+            "setup_style",
+            "create_widgets",
+            "load_ip_history"
+          ],
+          "strings": [
+            "Cài đặt file .deb hàng loạt cho iPhone",
+            "ip_history.json",
+            "900x700",
+            "#f5f5f5"
+          ],
+          "children": []
+        },
+        {
+          "name": "setup_style",
+          "qualified_name": "FileDistributorApp.setup_style",
+          "source_file": "Cai_Deb_Iphone.py",
+          "first_line": 23,
+          "arguments": [
+            "self"
+          ],
+          "names": [
+            "ttk",
+            "Style",
+            "theme_use",
+            "configure"
+          ],
+          "strings": [
+            "clam",
+            "TLabel",
+            "#f5f5f5",
+            "TButton",
+            "TEntry",
+            "TFrame",
+            "Danger.TButton",
+            "red",
+            "Success.TButton",
+            "green",
+            "Progress.Horizontal.TProgressbar"
+          ],
+          "children": []
+        },
+        {
+          "name": "create_widgets",
+          "qualified_name": "FileDistributorApp.create_widgets",
+          "source_file": "Cai_Deb_Iphone.py",
+          "first_line": 34,
+          "arguments": [
+            "self"
+          ],
+          "names": [
+            "ttk",
+            "Frame",
+            "root",
+            "pack",
+            "LabelFrame",
+            "scrolledtext",
+            "ScrolledText",
+            "ip_text",
+            "Entry",
+            "sample_ip_entry",
+            "insert",
+            "Button",
+            "add_sample_ip_from_entry",
+            "save_ip_history",
+            "load_ip_history",
+            "clear_ip_list",
+            "add_sample_ips",
+            "folder_entry",
+            "browse_folder",
+            "Label",
+            "progress_label",
+            "Progressbar",
+            "progress",
+            "start_process",
+            "start_btn",
+            "stop_process",
+            "stop_btn",
+            "log_text"
+          ],
+          "strings": [
+            "both",
+            "Danh sách IP iPhone",
+            "x",
+            "left",
+            "192.168.60.",
+            "➕ Thêm IP mẫu",
+            "right",
+            "💾 Lưu IP",
+            "📂 Tải IP",
+            "❌ Xóa IP",
+            "Danger.TButton",
+            "Thư mục chứa file .deb",
+            "Browse...",
+            "Tiến trình: 0/0",
+            "Progress.Horizontal.TProgressbar",
+            "horizontal",
+            "determinate",
+            "🚀 Bắt đầu cài đặt .deb",
+            "Success.TButton",
+            "⏹ Dừng lại",
+            "disabled",
+            "Nhật ký hoạt động"
+          ],
+          "children": []
+        },
+        {
+          "name": "add_sample_ips",
+          "qualified_name": "FileDistributorApp.add_sample_ips",
+          "source_file": "Cai_Deb_Iphone.py",
+          "first_line": 92,
+          "arguments": [
+            "self"
+          ],
+          "names": [
+            "ip_text",
+            "insert",
+            "log"
+          ],
+          "strings": [
+            "192.168.60.\n192.168.60.\n192.168.60.\n192.168.60.",
+            "end",
+            "✅ Đã thêm IP mẫu"
+          ],
+          "children": []
+        },
+        {
+          "name": "clear_ip_list",
+          "qualified_name": "FileDistributorApp.clear_ip_list",
+          "source_file": "Cai_Deb_Iphone.py",
+          "first_line": 100,
+          "arguments": [
+            "self"
+          ],
+          "names": [
+            "ip_text",
+            "delete",
+            "log"
+          ],
+          "strings": [
+            "1.0",
+            "end",
+            "✅ Đã xóa danh sách IP"
+          ],
+          "children": []
+        },
+        {
+          "name": "browse_folder",
+          "qualified_name": "FileDistributorApp.browse_folder",
+          "source_file": "Cai_Deb_Iphone.py",
+          "first_line": 104,
+          "arguments": [
+            "self"
+          ],
+          "names": [
+            "filedialog",
+            "askdirectory",
+            "folder_entry",
+            "delete",
+            "insert",
+            "log"
+          ],
+          "strings": [
+            "end",
+            "📁 Đã chọn thư mục: "
+          ],
+          "children": []
+        },
+        {
+          "name": "save_ip_history",
+          "qualified_name": "FileDistributorApp.save_ip_history",
+          "source_file": "Cai_Deb_Iphone.py",
+          "first_line": 111,
+          "arguments": [
+            "self"
+          ],
+          "names": [
+            "ip_text",
+            "get",
+            "strip",
+            "splitlines",
+            "folder_entry",
+            "open",
+            "history_file",
+            "json",
+            "dump",
+            "log",
+            "Exception",
+            "str"
+          ],
+          "strings": [
+            "1.0",
+            "end-1c",
+            "w",
+            "utf-8",
+            "✅ Đã lưu danh sách IP và thư mục",
+            "❌ Lỗi khi lưu: "
+          ],
+          "children": []
+        },
+        {
+          "name": "load_ip_history",
+          "qualified_name": "FileDistributorApp.load_ip_history",
+          "source_file": "Cai_Deb_Iphone.py",
+          "first_line": 124,
+          "arguments": [
+            "self"
+          ],
+          "names": [
+            "os",
+            "path",
+            "exists",
+            "history_file",
+            "open",
+            "json",
+            "load",
+            "ip_text",
+            "delete",
+            "insert",
+            "join",
+            "get",
+            "folder_entry",
+            "log",
+            "Exception",
+            "str"
+          ],
+          "strings": [
+            "r",
+            "utf-8",
+            "1.0",
+            "end",
+            "\n",
+            "ip_list",
+            "last_folder",
+            "",
+            "✅ Đã tải lịch sử thành công",
+            "ℹ️ Chưa có lịch sử được lưu",
+            "❌ Lỗi khi tải lịch sử: "
+          ],
+          "children": []
+        },
+        {
+          "name": "log",
+          "qualified_name": "FileDistributorApp.log",
+          "source_file": "Cai_Deb_Iphone.py",
+          "first_line": 141,
+          "arguments": [
+            "self",
+            "message"
+          ],
+          "names": [
+            "log_text",
+            "insert",
+            "see",
+            "root",
+            "update"
+          ],
+          "strings": [
+            "end",
+            "\n"
+          ],
+          "children": []
+        },
+        {
+          "name": "start_process",
+          "qualified_name": "FileDistributorApp.start_process",
+          "source_file": "Cai_Deb_Iphone.py",
+          "first_line": 146,
+          "arguments": [
+            "self"
+          ],
+          "names": [
+            "running",
+            "start_btn",
+            "config",
+            "stop_btn",
+            "log",
+            "threading",
+            "Thread",
+            "process_files",
+            "start",
+            "Exception",
+            "str",
+            "reset_ui"
+          ],
+          "strings": [
+            "disabled",
+            "normal",
+            "\n=== BẮT ĐẦU CÀI ĐẶT FILE .DEB ===",
+            "❌ Lỗi khi khởi chạy: "
+          ],
+          "children": []
+        },
+        {
+          "name": "stop_process",
+          "qualified_name": "FileDistributorApp.stop_process",
+          "source_file": "Cai_Deb_Iphone.py",
+          "first_line": 160,
+          "arguments": [
+            "self"
+          ],
+          "names": [
+            "running",
+            "log",
+            "stop_btn",
+            "config"
+          ],
+          "strings": [
+            "\n⚠️ Đang dừng quá trình... Vui lòng chờ",
+            "disabled"
+          ],
+          "children": []
+        },
+        {
+          "name": "reset_ui",
+          "qualified_name": "FileDistributorApp.reset_ui",
+          "source_file": "Cai_Deb_Iphone.py",
+          "first_line": 165,
+          "arguments": [
+            "self"
+          ],
+          "names": [
+            "running",
+            "start_btn",
+            "config",
+            "stop_btn"
+          ],
+          "strings": [
+            "normal",
+            "disabled"
+          ],
+          "children": []
+        },
+        {
+          "name": "process_files",
+          "qualified_name": "FileDistributorApp.process_files",
+          "source_file": "Cai_Deb_Iphone.py",
+          "first_line": 170,
+          "arguments": [
+            "self"
+          ],
+          "names": [
+            "folder_entry",
+            "get",
+            "os",
+            "path",
+            "isdir",
+            "log",
+            "reset_ui",
+            "ip_text",
+            "strip",
+            "splitlines",
+            "append",
+            "sorted",
+            "listdir",
+            "endswith",
+            "join",
+            "len",
+            "progress",
+            "progress_label",
+            "config",
+            "ThreadPoolExecutor",
+            "min",
+            "enumerate",
+            "running",
+            "submit",
+            "install_debs",
+            "as_completed",
+            "result",
+            "Exception",
+            "str"
+          ],
+          "strings": [
+            "❌ Thư mục không tồn tại hoặc không hợp lệ",
+            "1.0",
+            "end-1c",
+            "❌ Vui lòng nhập ít nhất 1 địa chỉ IP",
+            "root",
+            "alpine",
+            ".deb",
+            "❌ Không tìm thấy file .deb nào trong thư mục",
+            "maximum",
+            "value",
+            "Tiến trình: 0/",
+            "🔍 Tìm thấy ",
+            " file .deb để cài đặt",
+            "host",
+            "✅ Hoàn thành cài đặt ",
+            " gói trên ",
+            "❌ Lỗi khi xử lý ",
+            ": ",
+            "\n⚠️ ĐÃ DỪNG: Quá trình bị dừng bởi người dùng",
+            "\n✅ HOÀN THÀNH! Đã cài đặt xong tất cả file .deb",
+            "❌ LỖI HỆ THỐNG: "
+          ],
+          "children": []
+        },
+        {
+          "name": "install_debs",
+          "qualified_name": "FileDistributorApp.install_debs",
+          "source_file": "Cai_Deb_Iphone.py",
+          "first_line": 231,
+          "arguments": [
+            "self",
+            "device",
+            "file_list",
+            "total_files"
+          ],
+          "names": [
+            "paramiko",
+            "SSHClient",
+            "set_missing_host_key_policy",
+            "AutoAddPolicy",
+            "connect",
+            "open_sftp",
+            "stat",
+            "FileNotFoundError",
+            "mkdir",
+            "running",
+            "os",
+            "path",
+            "basename",
+            "join",
+            "log",
+            "put",
+            "exec_command",
+            "channel",
+            "recv_exit_status",
+            "progress",
+            "progress_label",
+            "config",
+            "len",
+            "ip_text",
+            "get",
+            "strip",
+            "splitlines",
+            "root",
+            "update",
+            "close"
+          ],
+          "strings": [
+            "host",
+            "user",
+            "password",
+            "/var/root/deb_installs",
+            "⬆️ Gửi ",
+            " đến ",
+            "dpkg -i '",
+            "'",
+            "⚙️ Cài đặt ",
+            " trên ",
+            " hoàn tất",
+            "value",
+            "Tiến trình: ",
+            "/",
+            "1.0",
+            "end-1c"
+          ],
+          "children": []
+        },
+        {
+          "name": "add_sample_ip_from_entry",
+          "qualified_name": "FileDistributorApp.add_sample_ip_from_entry",
+          "source_file": "Cai_Deb_Iphone.py",
+          "first_line": 264,
+          "arguments": [
+            "self"
+          ],
+          "names": [
+            "sample_ip_entry",
+            "get",
+            "strip",
+            "ip_text",
+            "insert",
+            "log"
+          ],
+          "strings": [
+            "end",
+            "\n",
+            "✅ Đã thêm IP mẫu: ",
+            "⚠️ IP mẫu trống"
+          ],
+          "children": []
+        }
+      ]
+    }
+  ]
+}

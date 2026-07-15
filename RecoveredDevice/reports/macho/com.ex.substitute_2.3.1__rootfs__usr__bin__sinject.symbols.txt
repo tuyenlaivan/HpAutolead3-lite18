@@ -1,0 +1,8 @@
+radr://5614542
+___stack_chk_fail
+___stack_chk_guard
+_dlsym
+_mach_port_allocate
+_mach_port_insert_right
+_semaphore_create
+dyld_stub_binder

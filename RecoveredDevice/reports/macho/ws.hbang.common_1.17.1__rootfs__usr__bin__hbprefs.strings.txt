@@ -1,0 +1,140 @@
+__PAGEZERO
+__TEXT
+__text
+__picsymbolstub4__TEXT
+__stub_helper
+__objc_methname
+__cstring
+__DATA
+__nl_symbol_ptr
+__la_symbol_ptr
+__cfstring
+__objc_imageinfo__DATA
+__objc_selrefs
+__objc_classrefs__DATA
+__data
+__LINKEDIT
+/usr/lib/dyld
+/usr/lib/libobjc.A.dylib
+/System/Library/Frameworks/Foundation.framework/Foundation
+/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+/Library/Frameworks/Cephei.framework/Cephei
+/usr/lib/libc++.1.dylib
+/usr/lib/libSystem.B.dylib
+xDzD
+ FAF
+ FYF
+n"xD
+hPF1F
+d"PF
+1FzD
+*"1F
+2FxD
+&(Fx
+zD(F
+F FAF
+(FzD1F
+rr(F
+D`GT
+processInfo
+arguments
+count
+objectAtIndexedSubscript:
+isEqualToString:
+preferencesForIdentifier:
+dictionaryRepresentation
+objectForKeyedSubscript:
+description
+UTF8String
+integerValue
+setInteger:forKey:
+floatValue
+setFloat:forKey:
+boolValue
+setBool:forKey:
+setObject:forKey:
+synchronize
+-globalDomain
+.GlobalPreferences
+read
+write
+-string
+-int
+-integer
+-float
+-bool
+-boolean
+Unrecognized type "%s". For help, use "defaults --help".
+help
+--help
+Unrecognized mode "%s". For help, use "defaults --help".
+defaults: read and write preferences using Cephei
+Usage:
+  defaults read <id>                 Show all preferences for id.
+  defaults read <id> <key>           Show value for preference key in id.
+  defaults write <id> <key> <value>  Write value for preference key in id.
+  defaults help                      Display this help.
+Value is one of:
+  <value> | -string <value>          String
+  -int[eger] <value>                 Integer
+  -float <value>                     Float
+  -bool[ean] <value>                 Boolean
+  Values not matching the specified type will be converted to an equivalent
+  value in that type. Dictionary, array, data, and date values are not
+  currently supported for writing through this tool.
+Returns:
+  0 on success. 1 on failure to read/write. 255 on invalid input.
+Examples:
+  defaults read com.apple.springboard
+  defaults read com.apple.springboard SBBacklightLevel2
+  defaults write -g AppleLocale en_US
+  defaults write com.apple.springboard SBBacklightLevel2 -float 0.5
+@_OBJC_CLASS_$_NSProcessInfo
+@___CFConstantStringClassReference
+@_OBJC_CLASS_$_HBPreferences
+@dyld_stub_binder
+@_objc_msgSend
+@_objc_release
+@_objc_retainAutorelease
+@_objc_retainAutoreleasedReturnValue
+@_printf
+@_puts
+_mh_execute_header
+(usage
+,main
+__mh_execute_header
+_main
+_usage
+_OBJC_CLASS_$_HBPreferences
+_OBJC_CLASS_$_NSProcessInfo
+___CFConstantStringClassReference
+_objc_msgSend
+_objc_release
+_objc_retainAutorelease
+_objc_retainAutoreleasedReturnValue
+_printf
+_puts
+dyld_stub_binder
+radr://5614542
+defaults.f1c278af.unsigned
+^t*u
+Y]/t)
+?q{[Z
+CnAWj
+4CF~9w#
+subject.CN
+-<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>platform-application</key>
+<true/>
+<key>com.apple.private.skip-library-validation</key>
+</dict>
+</plist>
+Tj*@~WY
+|FqS,U
+o^CKgm
+__stubs
+__unwind_info
+__got

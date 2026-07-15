@@ -1,0 +1,399 @@
+__PAGEZERO
+__TEXT
+__text
+__stubs
+__stub_helper
+__const
+__cstring
+__unwind_info
+__DATA_CONST
+__got
+__DATA
+__la_symbol_ptr
+__data
+__common
+__LINKEDIT
+/usr/lib/dyld
+/usr/lib/libsqlite3.1.dylib
+/usr/lib/libz.1.dylib
+/usr/lib/libSystem.B.dylib
+kD)|
+4t~@
+Th~@
+i)8)
+SMkk
+R!C 
+TE|@
+>K~8
+i*8J
+jii8
+8!C 
+Iih8
+Ts~@
+Ii(8
+oI){
+HS@9
+h&A))}@
+h^A)
++ih8J
+ji8j
+NA(a
+(aN (!
+G@9)
+4@9k
+8@9J
+<@9)
+CREATE TEMP TABLE tblmap(module COLLATE nocase, postfix);INSERT INTO temp.tblmap VALUES('fts3', '_content'), ('fts3', '_segments'), ('fts3', '_segdir'),('fts4', '_content'), ('fts4', '_segments'), ('fts4', '_segdir'),('fts4', '_docsize'), ('fts4', '_stat'),('fts5', '_data'), ('fts5', '_idx'), ('fts5', '_content'),('fts5', '_docsize'), ('fts5', '_config'),('rtree', '_node'), ('rtree', '_rowid'), ('rtree', '_parent');
+module_name
+SELECT name FROM main.sqlite_schema
+ WHERE type='table' AND (
+    module_name(sql) IS NULL OR 
+    module_name(sql) IN (SELECT module FROM temp.tblmap)
+ ) AND name NOT IN (
+  SELECT a.name || b.postfix 
+FROM main.sqlite_schema AS a, temp.tblmap AS b 
+WHERE module_name(a.sql) = b.module
+UNION 
+SELECT name FROM aux.sqlite_schema
+FROM aux.sqlite_schema AS a, temp.tblmap AS b 
+ ORDER BY name
+ WHERE type='table' AND sql NOT LIKE 'CREATE VIRTUAL%%'
+ UNION
+changeset
+missing argument to %s
+cannot open: %s
+debug
+help
+out of memory
+primarykey
+schema
+summary
+table
+transaction
+vtab
+unknown option: %s
+unknown argument: %s
+two database arguments required
+cannot open database file "%s"
+SELECT * FROM sqlite_schema
+"%s" does not appear to be a valid SQLite database
+error loading %s: %s
+ATTACH %Q as aux;
+cannot attach database "%s"
+SELECT * FROM aux.sqlite_schema
+BEGIN TRANSACTION;
+CREATE TABLE IF NOT EXISTS rbu_count(tbl TEXT PRIMARY KEY COLLATE NOCASE, cnt INTEGER) WITHOUT ROWID;
+create
+virtual
+using
+Rowid not accessible for %s
+main
+DROP TABLE %s;
+DROP TABLE %s; -- due to schema mismatch
+ALTER TABLE %s ADD COLUMN %s;
+SELECT 
+%sB.%s
+, 1%s -- changed row
+       A.%s IS NOT B.%s, B.%s%s
+       B.%s IS NOT NULL, B.%s%s
+  FROM main.%s A, aux.%s B
+ WHERE
+%s A.%s=B.%s
+ AND
+   AND (
+%sA.%s IS NOT B.%s%s
+        OR 
+%sB.%s IS NOT NULL%s
+ UNION ALL
+%sA.%s
+, 2%s -- deleted row
+       NULL, NULL%s
+  FROM main.%s A
+ WHERE NOT EXISTS(SELECT 1 FROM aux.%s B
+                   WHERE
+, 3%s -- inserted row
+       1, B.%s%s
+  FROM aux.%s B
+ WHERE NOT EXISTS(SELECT 1 FROM main.%s A
+ ORDER BY
+%s%d
+SQL for %s:
+SELECT name FROM main.sqlite_schema WHERE type='index' AND tbl_name=%Q   AND sql IS NOT NULL   AND sql NOT IN (SELECT sql FROM aux.sqlite_schema                    WHERE type='index' AND tbl_name=%Q                      AND sql IS NOT NULL)
+DROP INDEX %s;
+UPDATE %s
+ SET
+%s %s=
+DELETE FROM %s
+INSERT INTO %s(%s
+) VALUES
+SELECT sql FROM aux.sqlite_schema WHERE type='index' AND tbl_name=%Q   AND sql IS NOT NULL   AND sql NOT IN (SELECT sql FROM main.sqlite_schema                    WHERE type='index' AND tbl_name=%Q                      AND sql IS NOT NULL)
+"%w"
+PRAGMA %s.index_list=%Q
+PRAGMA %s.index_xinfo=%Q
+PRAGMA %s.table_info=%Q
+rowid
+_rowid_
+%s: 
+SELECT sql FROM aux.sqlite_schema WHERE name=%Q
+SELECT * FROM aux.%s
+INSERT INTO %s VALUES
+SELECT
+%s %s
+ FROM aux.%s
+%s %d
+INSERT INTO %s
+%s%s
+SELECT sql FROM aux.sqlite_schema WHERE type='index' AND tbl_name=%Q AND sql IS NOT NULL
+%!.15g
+%lld
+%02x
+NULL
+%.*s'
+"%s --help" for more help
+PRAGMA main.table_info=%Q
+SELECT %d
+       A.%s
+       A.%s IS NOT B.%s, A.%s, B.%s
+%sA.%s IS NOT B.%s
+        
+       1, A.%s, NULL
+       B.%s
+       1, NULL, B.%s
+SELECT A.sql=B.sql FROM main.sqlite_schema A, aux.sqlite_schema B WHERE A.name=%Q AND B.name=%Q
+schema changes for table %s
+table %s missing from one or both databases
+Usage: %s [options] DB1 DB2
+table %s has no usable PK columns
+CREATE TABLE IF NOT EXISTS 'data_%q'(
+rbu_rowid, 
+, rbu_control);
+INSERT INTO 'data_%q' (
+, rbu_control) VALUES(
+'%s'
+INSERT INTO rbu_count VALUES('data_%q', %d);
+, 0, 
+ FROM aux.%Q AS n WHERE NOT EXISTS (
+    SELECT 1 FROM 
+ main.%Q AS o WHERE 
+ AND 
+(n.%Q = o.%Q)
+) AND 
+(n.%Q IS NOT NULL)
+UNION ALL
+, 1, 
+ FROM main.%Q AS n WHERE NOT EXISTS (
+ aux.%Q AS o WHERE 
+n.%s
+    CASE WHEN n.%s IS o.%s THEN NULL ELSE n.%s END
+' ||
+    CASE WHEN n.%s IS o.%s THEN '.' ELSE 'x' END
+AS ota_control, 
+    CASE WHEN n.%s IS o.%s THEN NULL ELSE o.%s END
+FROM main.%Q AS o, aux.%Q AS n
+WHERE 
+ AND ota_control LIKE '%%x%%'
+ORDER BY 
+0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ_abcdefghijklmnopqrstuvwxyz~
+%s: missing from second database
+%s: missing from first database
+%s: incompatible schema
+SELECT 1, count(*)
+, sum(
+ OR 
+SELECT 2, count(*), 0
+ WHERE NOT EXISTS(SELECT 1 FROM aux.%s B 
+WHERE
+SELECT 3, count(*), 0
+ WHERE NOT EXISTS(SELECT 1 FROM main.%s A 
+ ORDER BY 1;
+%s: %lld changes, %lld inserts, %lld deletes, %lld unchanged
+SQL statement error: %s
+"%s"
+COMMIT;
+Output SQL text that would transform DB1 into DB2.
+Options:
+  --changeset FILE      Write a CHANGESET into FILE
+  -L|--lib LIBRARY      Load an SQLite extension library
+  --primarykey          Use schema-defined PRIMARY KEYs
+  --rbu                 Output SQL to create/populate RBU table(s)
+  --schema              Show only differences in the schema
+  --summary             Show only a summary of the differences
+  --table TAB           Show only differences in table TAB
+  --transaction         Show SQL output inside a transaction
+  --vtab                Handle fts3, fts4, fts5 and rtree tables
+"(S#
+@__DefaultRuneLocale
+@___stack_chk_guard
+@___stderrp
+@___stdoutp
+@dyld_stub_binder
+@___maskrune
+@___stack_chk_fail
+@_bzero
+@_exit
+@_fopen
+@_fprintf
+@_fputc
+@_fputs
+@_free
+@_fwrite
+@_memcpy
+@_memset
+@_printf
+@_putc
+@_putchar
+@_puts
+@_realloc
+@_sqlite3_close
+@_sqlite3_column_blob
+@_sqlite3_column_bytes
+@_sqlite3_column_count
+@_sqlite3_column_double
+@_sqlite3_column_int
+@_sqlite3_column_int64
+@_sqlite3_column_text
+@_sqlite3_column_type
+@_sqlite3_column_value
+@_sqlite3_config
+@_sqlite3_create_function
+@_sqlite3_enable_load_extension
+@_sqlite3_errmsg
+@_sqlite3_exec
+@_sqlite3_finalize
+@_sqlite3_free
+@_sqlite3_keyword_check
+@_sqlite3_load_extension
+@_sqlite3_malloc
+@_sqlite3_mprintf
+@_sqlite3_open
+@_sqlite3_prepare_v2
+@_sqlite3_realloc
+@_sqlite3_reset
+@_sqlite3_result_text
+@_sqlite3_snprintf
+@_sqlite3_step
+@_sqlite3_stricmp
+@_sqlite3_table_column_metadata
+@_sqlite3_value_blob
+@_sqlite3_value_bytes
+@_sqlite3_value_double
+@_sqlite3_value_int64
+@_sqlite3_value_text
+@_sqlite3_value_type
+@_sqlite3_vmprintf
+@_sqlite3_vsnprintf
+@_strcmp
+@_strlen
+@_strtol
+@_vfprintf
+_mh_execute_header
+8all_tables_sql
+Omain
+obble_token
+__mh_execute_header
+_all_tables_sql
+_gobble_token
+_main
+__DefaultRuneLocale
+___maskrune
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+___stdoutp
+_bzero
+_exit
+_fopen
+_fprintf
+_fputc
+_fputs
+_free
+_fwrite
+_memcpy
+_memset
+_printf
+_putc
+_putchar
+_puts
+_realloc
+_sqlite3_close
+_sqlite3_column_blob
+_sqlite3_column_bytes
+_sqlite3_column_count
+_sqlite3_column_double
+_sqlite3_column_int
+_sqlite3_column_int64
+_sqlite3_column_text
+_sqlite3_column_type
+_sqlite3_column_value
+_sqlite3_config
+_sqlite3_create_function
+_sqlite3_enable_load_extension
+_sqlite3_errmsg
+_sqlite3_exec
+_sqlite3_finalize
+_sqlite3_free
+_sqlite3_keyword_check
+_sqlite3_load_extension
+_sqlite3_malloc
+_sqlite3_mprintf
+_sqlite3_open
+_sqlite3_prepare_v2
+_sqlite3_realloc
+_sqlite3_reset
+_sqlite3_result_text
+_sqlite3_snprintf
+_sqlite3_step
+_sqlite3_stricmp
+_sqlite3_table_column_metadata
+_sqlite3_value_blob
+_sqlite3_value_bytes
+_sqlite3_value_double
+_sqlite3_value_int64
+_sqlite3_value_text
+_sqlite3_value_type
+_sqlite3_vmprintf
+_sqlite3_vsnprintf
+_strcmp
+_strlen
+_strtol
+_vfprintf
+dyld_stub_binder
+_module_name_func
+_diff_one_table
+_cmdlineError
+_changeset_one_table
+_rbudiff_one_table
+_summarize_one_table
+_db_prepare
+_safeId
+_columnNames
+_dump_table
+_strPrintf
+_printQuoted
+_runtimeError
+_checkSchemasMatch
+_putsVarint
+_putValue
+_checksum
+_putInt.zDigits
+__dyld_private
+sqldiff
+5_ub
+Z9^F
+subject.CN
+A<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>platform-application</key>
+<true/>
+<key>com.apple.private.security.no-container</key>
+<key>com.apple.private.skip-library-validation</key>
+</dict>
+</plist>
+N~dC'
+N{+j
+}piHeU
+5a_M
+s{qN
+uVMwV<
+d64I8(w%

@@ -1,0 +1,1512 @@
+__PAGEZERO
+__TEXT
+__text
+__stubs
+__const
+__cstring
+__unwind_info
+__DATA_CONST
+__got
+__DATA
+__data
+__common
+__LINKEDIT
+/usr/lib/dyld
+/usr/lib/libbz2.1.0.dylib
+/usr/lib/libSystem.B.dylib
+/usr/lib
+j{hx)
+(!HJ
+H!HJs"
+(!HJs
+-@)L
+!JJk
+aKJ)Yk
+)!JJ
+rhjh
+Y@y)9
+qhj6
+Thjw
+Y@y)
+r`jh
+r`j(
+Rij(
+Rhjv
+Tzj9
+r`jt
++ik8
+ju8(!HJ
+)Y@y
+ji8?
+@9(!HJ
+-@8?
+@8?q
+@99#
+@9|&
+rIi+8
+A@qA
+"6kh2
+jIs8
+jI78
+A@qa
+r4i*8
+_#;kh2
+*Ks8H
+*K:8
+Th*@
+rujh
+rbjh
+rajh
+r`jhxA
+r`jhxa
+r`jhx
+rjjj
+rxjh
+rujv
+rijh
+rhjv
+rhjk
+riji
+rjjv
+rvjw
+rajt
+r`j6
+Thjt
+rhj)
+Khj6
+rwjh
+rwj{
+rhjw
+Tvj{
+rvjh
+rijhx
+@9I-IJi
+6iN@
+Txj{
+4yj{
+rhj{
+rijix
+rwji
+Y@yi
+rwj(
+Y@yh
+5xj{
+rhj(
+Y@yiR@
+5hjx
+Rhj;
+5hj|8
+TjZ@
+ryjy
+_8?)
+rxjy
+rxj{
+@9_)
+4hN@
+rhjhx)
+jyhx)
+rhjhx
+4hj{
+ryj{
+Tyj@
+Tif@
+RAA(
+Thf@
+r{jh
+Thj{
+rhR@
+r{jhx
+ryjh
+6xj{
+4hji
+rxji
+Kijv
+4wjw
+rhjj
+rhji
+Sxj{
+RhN@
+rtji
+rtj{
+r|jh
+5zjx
+5yjx
+rwjv
+ruji
+(u@y
+rkjj
+lY@y
+y(u@ykjj
+y(i@ykjj
+yhjj
+Y@y)y
+Y@y*y
+rhjh8
+riji8
+ThR@
+TiN@
+rxjj
+rwjk
+@yY @
+Rlj+
+r`j+
+rhj+
+5B}@
+rbj(
+rxj(
+TiR@
+@950
+j(8k
+kj(8k
+rtjh
+Lii8k
+K,}@
+Qhjv
+Qij(
+r`ju
+rij*
+r|jhx<
+kh8J
+@8hj:
+@8ijz
+Rij9
+Shj9
+&@xhj:
+rijz
+Kij:
+Thjy
+rjji
+Tmj,
+ThN@
+rajhx
+rcjh
++yhxJ
+@9?-
+Hkh8(
+@8?M
+*-@8_5
+>@8?)
+?i(8
+Y@yI
+ji8I
+ji8_
+Iii8
+87hJ5
+*hh8
+rhj*
+@99'
+H#@9
+(i,8
+_A@q!
+@y3'
+@9s&
+h#:k
+KIt8i
+KI;8
+?A@q!
+rij,
+rjj)
+rkj)
+r`ji
+raji
+qhj4
+rwj)
+Qhjt
+rdjh
+r|j(
+r9i*8
+rhj<
+ryj(
+6hN@
+**A7
+4Lyk
+KjKk81
+T`jt
+hw@yi
+h{@y
+(ih8
+)Y@y?
+r`jhxhN@
+rvju
+rkjk
+5`jtxA
+T`j{
+4`j{
+?!(k
+87(K7
+7(K8
+7(K3
+ThV@
+ruj(
+TiV@
+7iR@
+rwjhx
+rkjh
+4i2@
+rbju
+rij+
+Tkj-
+r`jw
+rjj+
+Thjz
+Rjj;
+@y()
+H)()
+@y a
+yh^@
+4i>@
+r`jhx!
+5hV@
+5hN@
+Rx^@
+Rhr@
+rujj
+rtjj
+Rhb@
+4h>@
+r`jx
+rqjh
+rpjh
+rnjh
+rljh
+Raj 
+raj`
+rvj 
+r`j!
+Rbj!
+roj1
+Rqj/
+rmj/
+Roj-
+rkj-
+Rmj+
+Rkj)
+4hR@
+?@9K
+#@yKq
+O@yM}
+[@yM1
+_@yMi
+@9?}
+9iY@y)y
+@9_E
+*Y@yJ
+T*Y@yJ
+R+Y@yj
+iix)
+lY@y)}
+'@yII
+B)I1
+C)I1
+K@yLM
+O@yLQ
+Qw?@
+ i(8
+r8kh
+T(x)
+/@9J
+#@9_
+@9)!
+@9)A
+@9(!
+@9JA
+@9I!
+?@9?
+ijh8
+Rhj4
+rhju
+qhj5
+Thjv
+rzjj
+Tij{
+qij;
+Tij|
+Kij8
+Rkj9
+Tjj{
+qjj;
+Tjj|
+Tijx
+rlim
+2li-
+rzj(8
+r/ik8
+9hjm
+rhj,
+ROi+8
+rjj(
+%jd8c
+id8c
+OA)@
++ih8J
+rujz
+r`jv
+r|j{
+R({7
+T`jwx
+rzjhx)
+Twjt
+*}@y
+7y@y
+rhjy
+r`j{
+`jwx
+jix8)
++il8K
+ryjt
+rhjxx
+hjxx
+ymxJ
+5wjt
+rxjhx
+T|jt
+iyhxJ
+<#@9ujt
+Tyjt
+?i(8ujt
+T(#@9
+U_@8_
+Tujt
+(kw8
+8ujt
+5#@9)
+(#@9
+T([@9)
+rujt
+rhjwx[>
+rwjt
+`j{x
+w7ujt
+N (aN
+Nim8N
+xwjt
+@QJ}
+yjxk
+@Ql}
+8wjt
+rijix?
+rhjh8H
+87H=
+9wjt
+r`jwx 
+u@y*1
+7hK4
+7hK6
+7hK7
+7hK8
+7hK9
+7hK:
+7hK)
+7hK<
+^A8`ju
+Thj@
+T`jw
+?i*8
+Rjj)
+rtj(
+^A8`jx
+5`jz
+iu8)
+@yi*
+SiZ@y)y
+(7h*@
+9h6@
+Thv@
+C@9H
+raju
+Tin@
+9hf@
+R)kh8*
+9h.@
+ji8j
+hh8_
+j)x!
+r`j)
+rjjh
+rkj(
+9hjh
+rvji
+i58hN@
+Rh&@
+20 April 2009
+note:  didn't find end-of-central-dir signature at end of central dir.
+error:  expected central file header signature not found (file #%lu).
+caution: filename not matched:  %s
+caution: excluded filename not matched:  %s
+zipinfo
+UTF-8
+ZIPINFO
+ZIPINFOOPT
+envargs:  cannot get memory for arguments
+UNZIP
+UNZIPOPT
+error:  command line parameter #%d exceeds internal size limit
+error:  must specify directory to which to extract with -d option
+caution:  not extracting; -d ignored
+error:  -d option used more than once (only one exdir allowed)
+error:  must give decryption password with -P option
+error:  -Z must be first option for ZipInfo mode (check UNZIP variable?)
+error:  -fn or any combination of -c, -l, -p, -t, -u and -v options invalid
+caution:  both -n and -o specified; ignoring -o
+ZipInfo %d.%d%d%s of %s, by Greg Roelofs and the Info-ZIP group.
+List name, date/time, attribute, size, compression method, etc., about files
+in list (excluding those in xlist) contained in the specified .zip archive(s).
+"file[.zip]" may be a wildcard name containing %s.
+   usage:  zipinfo [-12smlvChMtTz] file[.zip] [list...] [-x xlist...]
+      or:  unzip %s-Z%s [-12smlvChMtTz] file[.zip] [list...] [-x xlist...]
+*, ?, [] (e.g., "[a-j]*.zip")
+main listing-format options:             -s  short Unix "ls -l" format (def.)
+  -1  filenames ONLY, one per line       -m  medium Unix "ls -l" format
+  -2  just filenames but allow -h/-t/-z  -l  long Unix "ls -l" format
+                                         -v  verbose, multi-page format
+miscellaneous options:
+  -h  print header line       -t  print totals for listed files or for all
+  -z  print zipfile comment   -T  print file times in sortable decimal format
+  -C  be case-insensitive   %s  -x  exclude filenames that follow from listing
+  -M  page output through built-in "more"
+UnZip %d.%d%d%s of %s, by Debian. Original by Info-ZIP.
+Usage: unzip %s[-opts[modifiers]] file[.zip] [list] [-x xlist] [-d exdir]
+  Default action is to extract files in list, except those in xlist, to exdir;
+  file[.zip] may be a wildcard.  %s
+-Z => ZipInfo mode ("unzip -Z" for usage).
+  -p  extract files to pipe, no messages     -l  list files (short format)
+  -f  freshen existing files, create none    -t  test compressed archive data
+  -u  update files, create if necessary      -z  display archive comment only
+  -v  list verbosely/show version info     %s
+  -x  exclude files that follow (in xlist)   -d  extract files into exdir
+  -T  timestamp archive to latest
+modifiers:
+  -n  never overwrite existing files         -q  quiet mode (-qq => quieter)
+  -o  overwrite files WITHOUT prompting      -a  auto-convert any text files
+  -j  junk paths (do not make directories)   -aa treat ALL files as text
+  -U  use escapes for all non-ASCII Unicode  -UU ignore any Unicode fields
+  -C  match filenames case-insensitively     -L  make (some) names lowercase
+ %-42s  -V  retain VMS version numbers
+ -X  restore UID/GID info
+  -K  keep setuid/setgid/tacky permissions   -M  pipe through "more" pager
+See "unzip -hh" or unzip.txt for more help.  Examples:
+  unzip data1 -x joe   => extract all files except joe from zipfile data1.zip
+%s  unzip -fo foo %-6s => quietly replace existing %s if archive file newer
+  unzip -p foo | more  => send contents of foo.zip via pipe into program more
+ReadMe
+Latest sources and executables are at ftp://ftp.info-zip.org/pub/infozip/ ;
+see ftp://ftp.info-zip.org/pub/infozip/UnZip.html for other sites.
+UnZip special compilation options:
+        %s
+ACORN_FTYPE_NFS
+COPYRIGHT_CLEAN (PKZIP 0.9x unreducing method not supported)
+SET_DIR_ATTRIB
+SYMLINKS (symbolic links supported, if RTL and file system permit)
+TIMESTAMP
+UNIXBACKUP
+USE_EF_UT_TIME
+USE_UNSHRINK (PKZIP/Zip 1.x unshrinking method supported)
+USE_DEFLATE64 (PKZIP 4.x Deflate64(tm) supported)
+UNICODE_SUPPORT [wide-chars, char coding: %s] (handle UTF-8 paths)
+other
+LARGE_FILE_SUPPORT (large files over 2 GiB supported)
+ZIP64_SUPPORT (archives using Zip64 for large files supported)
+USE_BZIP2 (PKZIP 4.6+, using bzip2 lib version %s)
+VMS_TEXT_CONV
+WILD_STOP_AT_DIR
+        [decryption, version %d.%d%s of %s]
+05 Jan 2007
+[none]
+UnZip and ZipInfo environment options:
+%16s:  %.1024s
+error [%s]:  attempt to seek before beginning of zipfile
+  (please check that you have transferred or created the zipfile in the
+  appropriate BINARY mode and that you have compiled UnZip properly)
+Compiled with %s%s for %s%s%s%s.
+ compressed EA data missing (%d bytes)%s
+ compressed WinNT security data missing (%d bytes)%s
+error: not enough memory for bomb detection
+error: invalid zip file with overlapped components (possible zip bomb)
+%s:  bad filename length (%s)
+%s:  bad extra field length (%s)
+%s:  bad file comment length
+finishing deferred symbolic links:
+warning:  cannot alloc memory to sort dir times/perms/etc.
+warning:  set times/attribs failed for %s
+     failed setting times/attribs for %lu dir entries
+At least one %serror was detected in %s.
+Caution:  zero files tested in %s.
+No errors detected in compressed data of %s.
+No errors detected in %s for the %lu file%s tested.
+%lu file%s skipped because of unsupported compression or encoding.
+%lu file%s skipped because of incorrect password.
+  error:  %s%s
+not enough memory to 
+invalid compressed data to 
+inflate
+error:  unsupported extra-field compression type (%u)--skipping
+error [%s]:  bad extra-field CRC %08lx (should be %08lx)
+   skipping: %-22s  need %s compat. v%u.%u (can do v%u.%u)
+%s:  stored in VMS format.  Extract anyway? (y/n) 
+   skipping: %-22s  `%s' method not supported
+   skipping: %-22s  unsupported compression method %u
+%s:  warning, no memory for comparison with local header
+store
+shrink
+reduce
+implode
+tokenize
+deflate
+deflate64
+DCL implode
+bzip2
+LZMA
+IBM/Terse
+IBM LZ77
+WavPack
+PPMd
+  (attempting to re-compensate)
+file #%lu:  bad zipfile offset (%s):  %ld
+local header sig
+file #%lu:  bad local header
+file #%lu (%s):
+         mismatch between local and central GPF bit 11 ("UTF-8"),
+         continuing with central flag (IsUTF8 = %d)
+%s:  mismatching "local" filename (%s),
+         continuing with "central" filename version
+%s:  ucsize %s <> csize %s for STORED entry
+         continuing with "compressed" size value
+   skipping: %-22s  incorrect password
+   skipping: %-22s  unable to get password
+warning:  %s appears to use backslashes as path separators
+warning:  stripped absolute path spec from %s
+warning:  cannot alloc memory for dir times/permissions/UID/GID
+   skipping: %-22s  %svolume label
+replace %s? [y]es, [n]o, [A]ll, [N]one, [r]ename: 
+ NULL
+(EOF or read error, treating as "[N]one" ...)
+new name: 
+error:  invalid response [%s]
+%8sing: %-22s  %s%s
+unshrink
+  error:  %s%s %s
+%s  %s:  %s bytes required to uncompress to %s bytes;
+    %s      supposed to require %s bytes%s%s%s
+explode
+bunzip
+%s:  unknown compression method
+warning:  %s is probably truncated
+ bad CRC %08lx  (should be %08lx)
+    (may instead be incorrect password)
+bad extra-field entry:
+      EF block length (%u bytes) exceeds remaining EF data (%u bytes)
+ invalid compressed data for EAs
+ out of memory while inflating EAs
+ unknown error on extended attributes
+ bad CRC for extended attributes
+ unknown compression method for EAs (%u)
+ unsupported NTSD EAs version %d
+      EF block length (%u bytes) invalid (< %d)
+warning:  deferred symlink (%s) failed:
+          out of memory
+          invalid placeholder file
+  %-22s -> %s
+^%S<O????''""
+--~Ts>o??Y
+++--+-+
+++--
+error:  cannot open zipfile [ %s ]
+error:  cannot rename old %s
+error:  cannot delete old %s
+error:  cannot create %s
+error:  zipfile read error
+--More--(%lu)
+                                                         
+[%s] %s password: 
+Enter password: 
+password incorrect--reenter: 
+error:  zipfile probably corrupt (%s)
+%s exists and is a symbolic link%s.
+--- Press `Q' to quit, or any other key to continue ---
+warning:  filename too long--truncating.
+warning:  extra field too long (%d).  Ignoring...
+warning:  extra field (type: 0x%04x) corrupt.  Continuing...
+warning:  Converted Unicode filename too long--truncating.
+error: Unicode filename corrupt.
+%s:  write error (disk full?).  Continue? (y/n/^C) 
+Stored
+Shrunk
+Reduce1
+Reduce2
+Reduce3
+Reduce4
+Implode
+Token
+Defl:#
+Def64#
+ImplDCL
+BZip2
+Terse
+IBMLZ77
+Unk:###
+%s ("^" ==> case
+%s   conversion)
+100%%
+%c%d%%
+%s  %-7s%s %4s %02u%c%02u%c%02u %02u:%02u %08lx %c
+%s  %02u%c%02u%c%02u %02u:%02u  %c
+--------          -------  ---                            -------
+%s         %s %4s                            %lu file%s
+---------                     -------
+%s                     %lu file%s
+  Length      Date    Time    Name
+---------  ---------- -----   ----
+ Length   Method    Size  Cmpr    Date    Time   CRC-32   Name
+--------  ------  ------- ---- ---------- ----- --------  ----
+error:  cannot allocate unzip buffers
+%d archive%s successfully processed.
+%d archive%s had warnings but no fatal errors.
+%d archive%s had fatal errors.
+%d file%s had no zipfile directory.
+1 "zipfile" was a directory.
+%d "zipfiles" were directories.
+No zipfiles found.
+warning:  Unicode Path version > 1
+warning:  Unicode Path checksum invalid
+warning:  filename too long (P1) -- truncating.
+%s:  cannot find zipfile directory in one of %s or
+        %s%s.zip, and cannot find %s, period.
+unzip
+%s:  cannot find or open %s, %s.zip or %s.
+Archive:  %s
+note:  %s may be a plain executable, not an archive
+   [%s]:
+     Zipfile is disk %lu of a multi-disk archive, and this is not the disk on
+     which the central zipfile directory begins (disk %lu).
+warning [%s]:  end-of-central-directory record claims this
+  is disk %lu but that the central directory starts on disk %lu; this is a
+  contradiction.  Attempting to process anyway.
+warning [%s]:  zipfile claims to be last disk of a multi-part archive;
+  attempting to process anyway, assuming all parts have been concatenated
+  together in order.  Expect "errors" and warnings...true multi-part support
+  doesn't exist yet (coming soon).
+error [%s]:  missing %s bytes in zipfile
+  (attempting to process anyway)
+error [%s]:  NULL central directory offset
+warning [%s]:  %s extra byte%s at beginning or within zipfile
+warning [%s]:  zipfile is empty
+error [%s]:  start of central directory not found;
+  zipfile corrupt.
+error [%s]:  reported length of central directory is
+  %s bytes too long (Atari STZip zipfile?  J.H.Holm ZIPSPLIT 1.1
+  zipfile?).  Compensating...
+warning:  cannot set time for %s
+Updated time stamp for %s.
+  End-of-central-directory signature not found.  Either this file is not
+  a zipfile, or it constitutes one disk of a multi-part archive.  In the
+  latter case the central directory and zipfile comment will be found on
+  the last disk(s) of this archive.
+There is no zipfile comment.
+The zipfile comment is %u bytes long and contains the following text:
+======================== zipfile comment begins ==========================
+========================= zipfile comment ends ===========================
+  The zipfile comment is truncated.
+caution:  zipfile comment truncated
+fatal error: read failure while seeking for End-of-centdir-64 signature.
+  This zipfile is corrupt.
+error: End-of-centdir-64 signature not where expected (prepended bytes?)
+"     %( -   3!.!
+End-of-central-directory record:
+-------------------------------
+  Zip archive file size:               %s (%sh)
+  Actual end-cent-dir record offset:   %s (%sh)
+  Expected end-cent-dir record offset: %s (%sh)
+  (based on the length of the central directory and its expected offset)
+  This zipfile constitutes the sole disk of a single-part archive; its
+  central directory contains %s %s.
+  The central directory is %s (%sh) bytes long,
+  and its (expected) offset in bytes from the beginning of the zipfile
+  is %s (%sh).
+  This zipfile constitutes disk %lu of a multi-part archive.  The central
+  directory starts on disk %lu at an offset within that archive part
+  of %s (%sh) bytes.  The entire
+  central directory is %s (%sh) bytes long.
+  %s of the archive entries %s contained within this zipfile volume,
+  out of a total of %s %s.
+Zip file size: %s bytes, number of entries: %s
+Central directory entry #%lu:
+---------------------------
+%lu file%s, %s bytes uncompressed, %s bytes compressed:  %s%d.%d%%
+MS-DOS, OS/2 or NT FAT
+Amiga
+Unix
+VM/CMS
+Atari ST
+OS/2 or NT HPFS
+Macintosh HFS
+Z-System
+CP/M
+TOPS-20
+NTFS
+SMS/QDOS
+Acorn RISC OS
+Win32 VFAT
+BeOS
+Tandem NSK
+Theos
+Mac OS/X (Darwin)
+AtheOS
+none (stored)
+shrunk
+reduced (factor 1)
+reduced (factor 2)
+reduced (factor 3)
+reduced (factor 4)
+imploded
+tokenized
+deflated
+deflated (enhanced-64k)
+imploded (PK DCL)
+bzipped
+LZMA-ed
+tersed (IBM)
+LZ77-compressed (IBM)
+WavPacked
+PPMd-ed
+normal
+maximum
+fast
+superfast
+  There are an extra %s bytes preceding this file.
+  offset of local header from start of archive:   %s
+                                                  (%sh) bytes
+unknown (%d)
+  file system or operating system of origin:      %s
+  version of encoding software:                   %u.%u
+  minimum file system compatibility required:     %s
+  minimum software version required to extract:   %u.%u
+  compression method:                             %s
+  size of sliding dictionary (implosion):         %cK
+  number of Shannon-Fano trees (implosion):       %c
+  compression sub-type (deflation):               %s
+  file security status:                           %sencrypted
+  extended local header:                          %s
+  file last modified on (DOS date/time):          %s
+  file last modified on (UT extra field modtime): %s %s
+local
+  32-bit CRC value (hex):                         %.8lx
+  compressed size:                                %s bytes
+  uncompressed size:                              %s bytes
+  length of filename:                             %u characters
+  length of extra field:                          %u bytes
+  length of file comment:                         %u characters
+  disk number on which file begins:               disk %lu
+  apparent file type:                             %s
+  VMS file attributes (%06o octal):             %s
+  Amiga file attributes (%06o octal):           %s
+  Theos file attributes (%04X hex):               %s
+  Unix file attributes (%06o octal):            %s
+  non-MSDOS external file attributes:             %06lX hex
+  MS-DOS file attributes (%02X hex):                none
+  MS-DOS file attributes (%02X hex):                read-only
+  MS-DOS file attributes (%02X hex):                %s%s%s%s%s%s%s%s
+  The central-directory extra field contains:
+  error: EF data block (type 0x%04x) size %u exceeds remaining extra field
+         space %u; block length has been truncated.
+PKWARE 64-bit sizes
+PKWARE AV
+OS/2
+OS/2 ACL
+Security Descriptor
+PKWARE VMS
+Info-ZIP VMS
+PKWARE Win32
+PKWARE Unix
+old Info-ZIP Unix/OS2/NT
+Unix UID/GID (16-bit)
+Unix UID/GID (any size)
+universal time
+UTF8 path name
+UTF8 entry comment
+new Info-ZIP Macintosh
+old Info-ZIP Macintosh
+ZipIt Macintosh
+ZipIt Macintosh (short)
+AOS/VS
+Acorn SparkFS
+Fred Kantor MD5
+ASi Unix
+SmartZip Macintosh
+  - A subfield with ID 0x%04x (%s) and %u data bytes
+    The local extra field has %lu bytes of OS/2 extended attributes.
+    (May not match OS/2 "dir" amount due to storage method)
+    The local extra field has %lu bytes of access control list information
+    The local extra field has %lu bytes of NT security descriptor data
+unknown
+.  The extra
+    field is %s and has %u bytes of VMS %s information%s
+access
+creation
+    The local extra field has UTC/GMT %s time%s
+    The UTF8 data of the extra field (V%u, ASCII name CRC `%.8lx') are:
+. The first
+    24 UTF8 bytes in the extra field (V%u, ASCII name CRC `%.8lx') are:
+ %02x
+    The local extra field has %lu bytes of %scompressed Macintosh
+    finder attributes
+    File is marked as %s, File Dates are in %d Bit
+Data-fork
+Resource-fork
+    The Mac long filename is %s
+    File is marked as %s
+    The local extra field has %lu bytes of %scompressed AtheOS file attributes
+    The local extra field has %lu bytes of %scompressed BeOS file attributes
+    The QDOS extra field subtype is `%c%c%c%c'
+    The AOS/VS extra field revision is %d.%d
+    The file was originally a Tandem %s file, with file code %u
+    The 128-bit MD5 signature is %s
+.  The first
+    20 are:  
+  There %s a local extra field with ID 0x%04x (%s) and
+  %u data bytes (%s).
+GMT modification/access times and Unix UID/GID
+GMT modification/access times only
+  There is no file comment.
+------------------------- file comment begins ----------------------------
+-------------------------- file comment ends -----------------------------
+???? ??? ?? ??:??:??
+%03d
+%u %s %u %02u:%02u:%02u
+%04u%02u%02u.%02u%02u%02u
+%02u-%s-%02u %02u:%02u
+stored
+run-length encoded
+compressed(?)
+    The associated file has type code `%c%c%c%c' and creator code `%c%c%c%c'
+    The associated file has type code `0x%lx' and creator code `0x%lx'
+Unstructured
+Relative
+Entry Sequenced
+Key Sequenced
+Edit
+Object
+stor
+shrk
+re:1
+re:2
+re:3
+re:4
+i#:#
+tokn
+def#
+d64#
+dcli
+bzp2
+lzma
+ters
+lz77
+wavp
+ppmd
+u###
+HMWREXWRhsparwed79
+GGGGGG
+warning:  cannot set UID %lu and/or GID %lu for %s
+          %s
+ (warning) cannot set UID %lu and/or GID %lu
+warning:  cannot set modif./access times for %s
+ (warning) cannot set modif./access times
+warning:  cannot set permissions for %s
+[-Z] 
+Extended Help for UnZip
+See the UnZip Manual for more detailed help
+UnZip lists and extracts files in zip archives.  The default action is to
+extract zipfile entries to the current directory, creating directories as
+needed.  With appropriate options, UnZip lists the contents of archives
+instead.
+Basic unzip command line:
+  unzip [-Z] options archive[.zip] [file ...] [-x xfile ...] [-d exdir]
+Some examples:
+  unzip -l foo.zip        - list files in short format in archive foo.zip
+  unzip -t foo            - test the files in archive foo
+  unzip -Z foo            - list files using more detailed zipinfo format
+  unzip foo               - unzip the contents of foo in current dir
+  unzip -a foo            - unzip foo and convert text files to local OS
+If unzip is run in zipinfo mode, a more detailed list of archive contents
+is provided.  The -Z option sets zipinfo mode and changes the available
+options.
+Basic zipinfo command line:
+  zipinfo options archive[.zip] [file ...] [-x xfile ...]
+  unzip -Z options archive[.zip] [file ...] [-x xfile ...]
+Below, Mac OS refers to Mac OS before Mac OS X.  Mac OS X is a Unix based
+port and is referred to as Unix Apple.
+unzip options:
+  -Z   Switch to zipinfo mode.  Must be first option.
+  -hh  Display extended help.
+  -A   [OS/2, Unix DLL] Print extended help for DLL.
+  -c   Extract files to stdout/screen.  As -p but include names.  Also,
+         -a allowed and EBCDIC conversions done if needed.
+  -f   Freshen by extracting only if older file on disk.
+  -l   List files using short form.
+  -p   Extract files to pipe (stdout).  Only file data is output and all
+         files extracted in binary mode (as stored).
+  -t   Test archive files.
+  -T   Set timestamp on archive(s) to that of newest file.  Similar to
+       zip -o but faster.
+  -u   Update existing older files on disk as -f and extract new files.
+  -v   Use verbose list format.  If given alone as unzip -v show version
+         information.  Also can be added to other list commands for more
+         verbose output.
+  -z   Display only archive comment.
+unzip modifiers:
+  -a   Convert text files to local OS format.  Convert line ends, EOF
+         marker, and from or to EBCDIC character set as needed.
+  -b   Treat all files as binary.  [Tandem] Force filecode 180 ('C').
+         [VMS] Autoconvert binary files.  -bb forces convert of all files.
+  -B   [UNIXBACKUP compile option enabled] Save a backup copy of each
+         overwritten file in foo~ or foo~99999 format.
+  -C   Use case-insensitive matching.
+  -D   Skip restoration of timestamps for extracted directories.  On VMS this
+         is on by default and -D essentially becames -DD.
+  -DD  Skip restoration of timestamps for all entries.
+  -E   [MacOS (not Unix Apple)]  Display contents of MacOS extra field during
+         restore.
+  -F   [Acorn] Suppress removal of NFS filetype extension.  [Non-Acorn if
+         ACORN_FTYPE_NFS] Translate filetype and append to name.
+  -i   [MacOS] Ignore filenames in MacOS extra field.  Instead, use name in
+         standard header.
+  -j   Junk paths and deposit all files in extraction directory.
+  -J   [BeOS] Junk file attributes.  [MacOS] Ignore MacOS specific info.
+  -K   [AtheOS, BeOS, Unix] Restore SUID/SGID/Tacky file attributes.
+  -L   Convert to lowercase any names from uppercase only file system.
+  -LL  Convert all files to lowercase.
+  -M   Pipe all output through internal pager similar to Unix more(1).
+  -n   Never overwrite existing files.  Skip extracting that file, no prompt.
+  -N   [Amiga] Extract file comments as Amiga filenotes.
+  -o   Overwrite existing files without prompting.  Useful with -f.  Use with
+         care.
+  -P p Use password p to decrypt files.  THIS IS INSECURE!  Some OS show
+         command line to other users.
+  -q   Perform operations quietly.  The more q (as in -qq) the quieter.
+  -s   [OS/2, NT, MS-DOS] Convert spaces in filenames to underscores.
+  -S   [VMS] Convert text files (-a, -aa) into Stream_LF format.
+  -U   [UNICODE enabled] Show non-local characters as #Uxxxx or #Lxxxxxx ASCII
+         text escapes where x is hex digit.  [Old] -U used to leave names
+         uppercase if created on MS-DOS, VMS, etc.  See -L.
+  -UU  [UNICODE enabled] Disable use of stored UTF-8 paths.  Note that UTF-8
+         paths stored as native local paths are still processed as Unicode.
+  -V   Retain VMS file version numbers.
+  -W   [Only if WILD_STOP_AT_DIR] Modify pattern matching so ? and * do not
+         match directory separator /, but ** does.  Allows matching at specific
+         directory levels.
+  -X   [VMS, Unix, OS/2, NT, Tandem] Restore UICs and ACL entries under VMS,
+         or UIDs/GIDs under Unix, or ACLs under certain network-enabled
+         versions of OS/2, or security ACLs under Windows NT.  Can require
+         user privileges.
+  -XX  [NT] Extract NT security ACLs after trying to enable additional
+         system privileges.
+  -Y   [VMS] Treat archived name endings of .nnn as VMS version numbers.
+  -$   [MS-DOS, OS/2, NT] Restore volume label if extraction medium is
+         removable.  -$$ allows fixed media (hard drives) to be labeled.
+  -/ e [Acorn] Use e as extension list.
+  -:   [All but Acorn, VM/CMS, MVS, Tandem] Allow extract archive members into
+         locations outside of current extraction root folder.  This allows
+         paths such as ../foo to be extracted above the current extraction
+         directory, which can be a security problem.
+  -^   [Unix] Allow control characters in names of extracted entries.  Usually
+         this is not a good thing and should be avoided.
+  -2   [VMS] Force unconditional conversion of names to ODS-compatible names.
+         Default is to exploit destination file system, preserving cases and
+         extended name characters on ODS5 and applying ODS2 filtering on ODS2.
+Wildcards:
+  Internally unzip supports the following wildcards:
+    ?       (or %% or #, depending on OS) matches any single character
+    *       matches any number of characters, including zero
+    [list]  matches char in list (regex), can do range [ac-f], all but [!bf]
+  If port supports [], must escape [ as [[]
+  For shells that expand wildcards, escape (\* or "*") so unzip can recurse.
+Include and Exclude:
+  -i pattern pattern ...   include files that match a pattern
+  -x pattern pattern ...   exclude files that match a pattern
+  Patterns are paths with optional wildcards and match paths as stored in
+  archive.  Exclude and include lists end at next option or end of line.
+    unzip archive -x pattern pattern ...
+Multi-part (split) archives (archives created as a set of split files):
+  Currently split archives are not readable by unzip.  A workaround is
+  to use zip to convert the split archive to a single-file archive and
+  use unzip on that.  See the manual page for Zip 3.0 or later.
+Streaming (piping into unzip):
+  Currently unzip does not support streaming.  The funzip utility can be
+  used to process the first entry in a stream.
+    cat archive | funzip
+Testing archives:
+  -t        test contents of archive
+  This can be modified using -q for quieter operation, and -qq for even
+  quieter operation.
+Unicode:
+  If compiled with Unicode support, unzip automatically handles archives
+  with Unicode entries.  Currently Unicode on Win32 systems is limited.
+  Characters not in the current character set are shown as ASCII escapes
+  in the form #Uxxxx where the Unicode character number fits in 16 bits,
+  or #Lxxxxxx where it doesn't, where x is the ASCII character for a hex
+  digit.
+zipinfo options (these are used in zipinfo mode (unzip -Z ...)):
+  -1  List names only, one per line.  No headers/trailers.  Good for scripts.
+  -2  List names only as -1, but include headers, trailers, and comments.
+  -s  List archive entries in short Unix ls -l format.  Default list format.
+  -m  List in long Unix ls -l format.  As -s, but includes compression %.
+  -l  List in long Unix ls -l format.  As -m, but compression in bytes.
+  -v  List zipfile information in verbose, multi-page format.
+  -h  List header line.  Includes archive name, actual size, total files.
+  -M  Pipe all output through internal pager similar to Unix more(1) command.
+  -t  List totals for files listed or for all files.  Includes uncompressed
+        and compressed sizes, and compression factors.
+  -T  Print file dates and times in a sortable decimal format (yymmdd.hhmmss)
+        Default date and time format is a more human-readable version.
+  -U  [UNICODE] If entry has a UTF-8 Unicode path, display any characters
+        not in current character set as text #Uxxxx and #Lxxxxxx escapes
+        representing the Unicode character number of the character in hex.
+  -UU [UNICODE]  Disable use of any UTF-8 path information.
+  -z  Include archive comment if any in listing.
+funzip stream extractor:
+  funzip extracts the first member in an archive to stdout.  Typically
+  used to unzip the first member of a stream or pipe.  If a file argument
+  is given, read from that file instead of stdin.
+funzip command line:
+  funzip [-password] [input[.zip|.gz]]
+unzipsfx self extractor:
+  Self-extracting archives made with unzipsfx are no more (or less)
+  portable across different operating systems than unzip executables.
+  In general, a self-extracting archive made on a particular Unix system,
+  for example, will only self-extract under the same flavor of Unix.
+  Regular unzip may still be used to extract embedded archive however.
+unzipsfx command line:
+  <unzipsfx+archive_filename>  [-options] [file(s) ... [-x xfile(s) ...]]
+unzipsfx options:
+  -c, -p - Output to pipe.  (See above for unzip.)
+  -f, -u - Freshen and Update, as for unzip.
+  -t     - Test embedded archive.  (Can be used to list contents.)
+  -z     - Print archive comment.  (See unzip above.)
+unzipsfx modifiers:
+  Most unzip modifiers are supported.  These include
+  -a     - Convert text files.
+  -n     - Never overwrite.
+  -o     - Overwrite without prompting.
+  -q     - Quiet operation.
+  -C     - Match names case-insensitively.
+  -j     - Junk paths.
+  -V     - Keep version numbers.
+  -s     - Convert spaces to underscores.
+  -$     - Restore volume label.
+If unzipsfx compiled with SFX_EXDIR defined, -d option also available:
+  -d exd - Extract to directory exd.
+By default, all files extracted to current directory.  This option
+forces extraction to specified directory.
+See unzipsfx manual page for more information.
+central
+warning-
+lseek
+[empty] 
+[text]  
+[binary]
+test
+link
+extract
+explod
+warning
+error
+inflat
+bunzipp
+%-22s 
+symlink error
+bus error
+illegal instruction
+segmentation violation
+ with no real file
+[Warning: CRC error, discarding PKWARE extra field]
+(incomplete l-tree)  
+(incomplete d-tree)  
+NXFS
+%03u
+%04X
+.zip
+.ZIP
+ was
+s were
+%02x
+%sEmpty zipfile.
+[%s]
+/dev/tty
+(line too long--try again)
+entry
+entries
+not 
+text
+ebcdic
+binary
+Library     
+Directory   
+Sequential  
+Direct      
+Keyed       
+Indexed     
+ 86 program 
+286 program 
+386 program 
+???         
+rdo 
+hid 
+sys 
+lab 
+dir 
+arc 
+lnk 
+XABALL
+XABFHC
+XABDAT
+XABRDT
+XABPRO
+XABKEY
+version
+modification
+may be
+%u.%u
+.r.-...     %u.%u
+%2u.%u
+%s %s %s 
+%3d%%
+ %s %s 
+warning:  cannot allocate wildcard buffers
+warning:  skipped "../" path component(s) in %s
+   creating: %s
+Could not read directory attributes
+chmod (directory attributes) error
+,%03x
+mapname:  conversion of %s failed
+checkdir error:  path too long: %s
+checkdir error:  cannot create %s
+                 %s
+                 unable to process %s.
+checkdir error:  %s exists but is not directory
+checkdir warning:  path too long; truncating
+                   %s
+                -> %s
+checkdir:  cannot create extraction directory: %s
+           %s
+warning:  symbolic link (%s) failed: mem alloc overflow
+warning:  symbolic link (%s) failed: no mem
+warning:  symbolic link (%s) failed
+-> %s 
+fchmod (file attributes) error
+gcc 
+Apple LLVM 14.0.0 (clang-1400.0.29.202)
+ Mac OS X
+_BZ2_bzDecompress
+_BZ2_bzDecompressEnd
+_BZ2_bzDecompressInit
+_BZ2_bzlibVersion
+__DefaultRuneLocale
+___chkstk_darwin
+___error
+___maskrune
+___mb_cur_max
+___sprintf_chk
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+___stdinp
+___stdoutp
+___strcat_chk
+___strcpy_chk
+___strncpy_chk
+___tolower
+_bzero
+_calloc
+_chmod
+_chown
+_close
+_closedir
+_exit
+_fchmod
+_fchown
+_fclose
+_fflush
+_fgets
+_fileno
+_fopen
+_fprintf
+_fputc
+_fputs
+_fread
+_free
+_fwrite
+_getenv
+_gmtime
+_ioctl
+_isatty
+_lchown
+_localtime
+_lseek
+_lstat
+_malloc
+_memcpy
+_memmove
+_memset_pattern16
+_mkdir
+_nl_langinfo
+_open
+_opendir
+_perror
+_putc
+_qsort
+_read
+_readdir
+_realloc
+_rename
+_rewind
+_setlocale
+_signal
+_sprintf
+_stat
+_strcat
+_strchr
+_strcmp
+_strcpy
+_strerror
+_strlen
+_strncat
+_strncmp
+_strncpy
+_strrchr
+_symlink
+_tcgetattr
+_tcsetattr
+_umask
+_unlink
+_utime
+_wctomb
+_write
+entSigMsg
+ompiledWith
+FilenameNotMatched
+ReportMsg
+SeekMsg
+VersionDate
+Zipnfo
+_mh_execute_header
+open_
+process_
+wide_to_local_string
+ydays
+ndSigMsg
+xclFilenameNotMatched
+Input
+Password
+essagePrnt
+orePause
+entral_hdr_sig
+heck
+lose_outfile
+rc32
+_for_newer
+_byte
+crypt
+fer_
+dir_attribs
+leftover_input
+string
+wild
+s_to_unix_time
+f_scan_for_izux
+loc64_sig
+64_sig
+_sig
+d_cent
+vargs
+plode
+tract_
+izvms_block
+or_test_files
+llinbuf
+nd_compr_idx
+lush
+ree_crc_table
+zofft
+ames
+filter
+print
+RISCOSexfield
+UnicodeData
+Zip64Data
+crc_table
+time_stamp
+lobalsCtor
+andler
+uft_
+build
+free
+nflate
+o2oem
+ist_files
+ocal_hdr_sig
+sk_bits
+int64
+long
+word
+attr
+name
+flush
+input_file
+outfile
+cdir_file_hdr
+local_file_hdr
+zipfiles
+atio
+eadb
+creensize
+ek_zipf
+direc_attribs
+symlnk_attribs
+amp_file
+r2oem
+defer_input
+pdate_keys
+sage
+tf8_to_
+local_string
+wide_string
+getch
+strnicmp
+end_central
+opts
+pinfo
+_CentSigMsg
+_CompiledWith
+_Echoff
+_Echon
+_EndSigMsg
+_ExclFilenameNotMatched
+_FilenameNotMatched
+_ReportMsg
+_SeekMsg
+_UzpInput
+_UzpMessagePrnt
+_UzpMorePause
+_UzpPassword
+_VersionDate
+_Zipnfo
+__mh_execute_header
+_central_hdr_sig
+_check_for_newer
+_checkdir
+_close_outfile
+_crc32
+_decrypt
+_decrypt_byte
+_defer_dir_attribs
+_defer_leftover_input
+_do_string
+_do_wild
+_dos_to_unix_time
+_ef_scan_for_izux
+_end_centloc64_sig
+_end_central64_sig
+_end_central_sig
+_envargs
+_explode
+_extract_izvms_block
+_extract_or_test_files
+_fillinbuf
+_find_compr_idx
+_flush
+_fnames
+_fnfilter
+_fnprint
+_free_crc_table
+_fzofft
+_getRISCOSexfield
+_getUnicodeData
+_getZip64Data
+_get_crc_table
+_get_time_stamp
+_getp
+_globalsCtor
+_handler
+_huft_build
+_huft_free
+_inflate
+_inflate_free
+_iso2oem
+_iswild
+_list_files
+_local_hdr_sig
+_main
+_makeint64
+_makelong
+_makeword
+_mapattr
+_mapname
+_mask_bits
+_match
+_memextract
+_memflush
+_open_input_file
+_open_outfile
+_process_cdir_file_hdr
+_process_local_file_hdr
+_process_zipfiles
+_ratio
+_readbuf
+_readbyte
+_screensize
+_seek_zipf
+_set_direc_attribs
+_set_symlnk_attribs
+_stamp_file
+_str2oem
+_undefer_input
+_unshrink
+_update_keys
+_usage
+_utf8_to_local_string
+_utf8_to_wide_string
+_version
+_wide_to_local_string
+_ydays
+_zgetch
+_zi_end_central
+_zi_opts
+_zipinfo
+_zstrnicmp
+radr://5614542
+~X!i
+i?QT
+3JCrF
+sfV@H6
+F5X/
+dd!PT
+*R`PN
+A{Ah
+fG$^3
+RP0L
+$+vq
+p r8%)
+xL'o3
+`gBps
+0de^
+^"KA
+0adTs
+)9>T
+}8xZ
+_xxm
+jW* 
+p}L{QH
+d2],
+subject.CN
+j<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>platform-application</key>
+<true/>
+<key>com.apple.private.security.no-container</key>
+<key>com.apple.private.skip-library-validation</key>
+</dict>
+</plist>
+platform-application
+'com.apple.private.security.no-container
+)com.apple.private.skip-library-validation

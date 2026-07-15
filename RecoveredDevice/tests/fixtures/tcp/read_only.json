@@ -1,0 +1,59 @@
+{
+  "group": "read_only",
+  "cases": [
+    {
+      "id": "authorise",
+      "command": "AuthoriseDevice",
+      "payload": "1",
+      "expect": {"type": "json_keys", "keys": ["Serial", "Version", "DaemonVersion", "OpenUDID", "Model", "Name", "DeviceID"]},
+      "evidence": "kidsauto_MainController authoriseDevice_be46:"
+    },
+    {
+      "id": "version",
+      "command": "getversion",
+      "response_name": "version",
+      "payload": "1",
+      "expect": {"type": "non_empty"},
+      "evidence": "Windows Command.cs and daemon version constants"
+    },
+    {
+      "id": "device_info",
+      "command": "getinfo",
+      "payload": "1",
+      "expect": {"type": "json_keys", "keys": ["Model", "Name", "Version", "DaemonVersion"]},
+      "evidence": "Windows response parser and daemon field strings"
+    },
+    {
+      "id": "idfa",
+      "command": "GetIDFA",
+      "response_name": "IDFA",
+      "payload": "1",
+      "expect": {"type": "non_empty"},
+      "evidence": "Command.cs and daemon GetIDFA dispatch string"
+    },
+    {
+      "id": "proxy_info",
+      "command": "GetProxyInfo",
+      "response_name": "ProxyInfo",
+      "payload": "1",
+      "expect": {"type": "non_empty"},
+      "evidence": "kidsauto_MainController getProxyInfo_be46:"
+    },
+    {
+      "id": "ip_address",
+      "command": "GetIPAddress",
+      "response_name": "IPAddress",
+      "payload": "1",
+      "expect": {"type": "non_empty"},
+      "evidence": "kidsauto_MainController getExternalIPAddress*"
+    },
+    {
+      "id": "clipboard",
+      "command": "GetClipboard",
+      "response_name": "clipboard",
+      "payload": "",
+      "expect": {"type": "any"},
+      "evidence": "daemon GetClipboard dispatch string"
+    }
+  ]
+}

@@ -1,0 +1,994 @@
+[
+  {
+    "group": "transport",
+    "symbol": "-[kidsauto_MainController init]",
+    "address": "0x100009A70",
+    "inferred_size": 716,
+    "instruction_count": 179,
+    "assembly": "transport/0000000100009A70_-_kidsauto_MainController_init.s"
+  },
+  {
+    "group": "transport",
+    "symbol": "-[kidsauto_MainController StartRocketListen]",
+    "address": "0x100009E50",
+    "inferred_size": 984,
+    "instruction_count": 246,
+    "assembly": "transport/0000000100009E50_-_kidsauto_MainController_StartRocketListen.s"
+  },
+  {
+    "group": "ipc",
+    "symbol": "-[kidsauto_MainController SafariCenter]",
+    "address": "0x10000A228",
+    "inferred_size": 292,
+    "instruction_count": 73,
+    "assembly": "ipc/000000010000A228_-_kidsauto_MainController_SafariCenter.s"
+  },
+  {
+    "group": "ipc",
+    "symbol": "-[kidsauto_MainController Anna_MessageCenter]",
+    "address": "0x10000A9E4",
+    "inferred_size": 292,
+    "instruction_count": 73,
+    "assembly": "ipc/000000010000A9E4_-_kidsauto_MainController_Anna_MessageCenter.s"
+  },
+  {
+    "group": "transport",
+    "symbol": "-[kidsauto_MainController send_8hi0:]",
+    "address": "0x10000AF0C",
+    "inferred_size": 340,
+    "instruction_count": 85,
+    "assembly": "transport/000000010000AF0C_-_kidsauto_MainController_send_8hi0.s"
+  },
+  {
+    "group": "transport",
+    "symbol": "-[kidsauto_MainController returnResult_655aa067:andResult_655aa067:withOutStream_8b8f:]",
+    "address": "0x10000B060",
+    "inferred_size": 540,
+    "instruction_count": 135,
+    "assembly": "transport/000000010000B060_-_kidsauto_MainController_returnResult_655aa067_andResult_655aa067_withOutStream_8b8f.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController ProcessDataFakeInfo:withOutStream_8b8f:]",
+    "address": "0x10000B27C",
+    "inferred_size": 2148,
+    "instruction_count": 537,
+    "assembly": "other/000000010000B27C_-_kidsauto_MainController_ProcessDataFakeInfo_withOutStream_8b8f.s"
+  },
+  {
+    "group": "network",
+    "symbol": "-[kidsauto_MainController Anna_CreateDefaultProxyConfig:]",
+    "address": "0x10000BAE0",
+    "inferred_size": 248,
+    "instruction_count": 62,
+    "assembly": "network/000000010000BAE0_-_kidsauto_MainController_Anna_CreateDefaultProxyConfig.s"
+  },
+  {
+    "group": "transport",
+    "symbol": "-[kidsauto_MainController analyData_8b8f:withOutStream_8b8f:]",
+    "address": "0x10000BBD8",
+    "inferred_size": 35112,
+    "instruction_count": 8778,
+    "assembly": "transport/000000010000BBD8_-_kidsauto_MainController_analyData_8b8f_withOutStream_8b8f.s"
+  },
+  {
+    "group": "identity",
+    "symbol": "-[kidsauto_MainController verifyAccount_be46:withOutStream_8b8f:]",
+    "address": "0x10001A0A8",
+    "inferred_size": 1352,
+    "instruction_count": 338,
+    "assembly": "identity/000000010001A0A8_-_kidsauto_MainController_verifyAccount_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "identity",
+    "symbol": "-[kidsauto_MainController authoriseDevice_be46:]",
+    "address": "0x10001ABB0",
+    "inferred_size": 264,
+    "instruction_count": 66,
+    "assembly": "identity/000000010001ABB0_-_kidsauto_MainController_authoriseDevice_be46.s"
+  },
+  {
+    "group": "network",
+    "symbol": "-[kidsauto_MainController getProxyInfo_be46:]",
+    "address": "0x10001B0A0",
+    "inferred_size": 248,
+    "instruction_count": 62,
+    "assembly": "network/000000010001B0A0_-_kidsauto_MainController_getProxyInfo_be46.s"
+  },
+  {
+    "group": "ipc",
+    "symbol": "-[kidsauto_MainController sendCPDMessage:]",
+    "address": "0x10001B6D4",
+    "inferred_size": 164,
+    "instruction_count": 41,
+    "assembly": "ipc/000000010001B6D4_-_kidsauto_MainController_sendCPDMessage.s"
+  },
+  {
+    "group": "ipc",
+    "symbol": "-[kidsauto_MainController getCPDMessage:]",
+    "address": "0x10001B778",
+    "inferred_size": 348,
+    "instruction_count": 87,
+    "assembly": "ipc/000000010001B778_-_kidsauto_MainController_getCPDMessage.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController activeDeviceConnect]",
+    "address": "0x10001B8D4",
+    "inferred_size": 56,
+    "instruction_count": 14,
+    "assembly": "other/000000010001B8D4_-_kidsauto_MainController_activeDeviceConnect.s"
+  },
+  {
+    "group": "interaction",
+    "symbol": "-[kidsauto_MainController PressHomeButton:]",
+    "address": "0x10001B90C",
+    "inferred_size": 260,
+    "instruction_count": 65,
+    "assembly": "interaction/000000010001B90C_-_kidsauto_MainController_PressHomeButton.s"
+  },
+  {
+    "group": "ipc",
+    "symbol": "-[kidsauto_MainController executeInMainThread:]",
+    "address": "0x10001BA10",
+    "inferred_size": 1520,
+    "instruction_count": 380,
+    "assembly": "ipc/000000010001BA10_-_kidsauto_MainController_executeInMainThread.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController restartBackBoard_dh89]",
+    "address": "0x10001C13C",
+    "inferred_size": 76,
+    "instruction_count": 19,
+    "assembly": "other/000000010001C13C_-_kidsauto_MainController_restartBackBoard_dh89.s"
+  },
+  {
+    "group": "applications",
+    "symbol": "-[kidsauto_MainController openUrl_be46:withOutStream_8b8f:]",
+    "address": "0x10001C2E0",
+    "inferred_size": 4536,
+    "instruction_count": 1134,
+    "assembly": "applications/000000010001C2E0_-_kidsauto_MainController_openUrl_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "applications",
+    "symbol": "-[kidsauto_MainController openApp:withUserInfo:]",
+    "address": "0x10001D498",
+    "inferred_size": 272,
+    "instruction_count": 68,
+    "assembly": "applications/000000010001D498_-_kidsauto_MainController_openApp_withUserInfo.s"
+  },
+  {
+    "group": "applications",
+    "symbol": "-[kidsauto_MainController openApplication_be46:withOutStream_8b8f:]",
+    "address": "0x10001D5A8",
+    "inferred_size": 284,
+    "instruction_count": 71,
+    "assembly": "applications/000000010001D5A8_-_kidsauto_MainController_openApplication_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "applications",
+    "symbol": "-[kidsauto_MainController closeApp:withUserInfo:]",
+    "address": "0x10001DC44",
+    "inferred_size": 268,
+    "instruction_count": 67,
+    "assembly": "applications/000000010001DC44_-_kidsauto_MainController_closeApp_withUserInfo.s"
+  },
+  {
+    "group": "applications",
+    "symbol": "-[kidsauto_MainController closeApplication_be46:]",
+    "address": "0x10001DD50",
+    "inferred_size": 248,
+    "instruction_count": 62,
+    "assembly": "applications/000000010001DD50_-_kidsauto_MainController_closeApplication_be46.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController resetMouseSupportWithOutStream_be46:]",
+    "address": "0x10001E028",
+    "inferred_size": 184,
+    "instruction_count": 46,
+    "assembly": "other/000000010001E028_-_kidsauto_MainController_resetMouseSupportWithOutStream_be46.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController generateRandomMSIN]",
+    "address": "0x10001E0E0",
+    "inferred_size": 204,
+    "instruction_count": 51,
+    "assembly": "other/000000010001E0E0_-_kidsauto_MainController_generateRandomMSIN.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController generateIMSI:withNetCode:]",
+    "address": "0x10001E1AC",
+    "inferred_size": 236,
+    "instruction_count": 59,
+    "assembly": "other/000000010001E1AC_-_kidsauto_MainController_generateIMSI_withNetCode.s"
+  },
+  {
+    "group": "identity",
+    "symbol": "-[kidsauto_MainController fakeCarrier:mobileCountryCode_be46:mobileCarrierCode_be46:IOSCountryCode_be46:withOutStream_8b8f:]",
+    "address": "0x10001E298",
+    "inferred_size": 560,
+    "instruction_count": 140,
+    "assembly": "identity/000000010001E298_-_kidsauto_MainController_fakeCarrier_mobileCountryCode_be46_mobileCarrierCode_be46_IOSCountryCode_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "identity",
+    "symbol": "-[kidsauto_MainController fakeCarrier:withOutStream_8b8f:]",
+    "address": "0x10001E8A0",
+    "inferred_size": 348,
+    "instruction_count": 87,
+    "assembly": "identity/000000010001E8A0_-_kidsauto_MainController_fakeCarrier_withOutStream_8b8f.s"
+  },
+  {
+    "group": "identity",
+    "symbol": "-[kidsauto_MainController fakeTimezone_be46:withOutStream_8b8f:]",
+    "address": "0x10001EBE4",
+    "inferred_size": 320,
+    "instruction_count": 80,
+    "assembly": "identity/000000010001EBE4_-_kidsauto_MainController_fakeTimezone_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "ipc",
+    "symbol": "-[kidsauto_MainController SetOtherInfor:withUserInfo:]",
+    "address": "0x10001F02C",
+    "inferred_size": 652,
+    "instruction_count": 163,
+    "assembly": "ipc/000000010001F02C_-_kidsauto_MainController_SetOtherInfor_withUserInfo.s"
+  },
+  {
+    "group": "identity",
+    "symbol": "-[kidsauto_MainController fakeLocation_be46:latitude:longitude:withOutStream_8b8f:]",
+    "address": "0x10001F2B8",
+    "inferred_size": 472,
+    "instruction_count": 118,
+    "assembly": "identity/000000010001F2B8_-_kidsauto_MainController_fakeLocation_be46_latitude_longitude_withOutStream_8b8f.s"
+  },
+  {
+    "group": "identity",
+    "symbol": "-[kidsauto_MainController fakeLanguage_be46_OLD:withOutStream_8b8f:]",
+    "address": "0x10001F6BC",
+    "inferred_size": 1204,
+    "instruction_count": 301,
+    "assembly": "identity/000000010001F6BC_-_kidsauto_MainController_fakeLanguage_be46_OLD_withOutStream_8b8f.s"
+  },
+  {
+    "group": "identity",
+    "symbol": "-[kidsauto_MainController fakeLanguage_be46:withOutStream_8b8f:]",
+    "address": "0x10001FB70",
+    "inferred_size": 2480,
+    "instruction_count": 620,
+    "assembly": "identity/000000010001FB70_-_kidsauto_MainController_fakeLanguage_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "identity",
+    "symbol": "-[kidsauto_MainController fakeRegion_be46_OLD:withOutStream_8b8f:]",
+    "address": "0x100020520",
+    "inferred_size": 1180,
+    "instruction_count": 295,
+    "assembly": "identity/0000000100020520_-_kidsauto_MainController_fakeRegion_be46_OLD_withOutStream_8b8f.s"
+  },
+  {
+    "group": "identity",
+    "symbol": "-[kidsauto_MainController fakeRegion_be46:withOutStream_8b8f:]",
+    "address": "0x1000209BC",
+    "inferred_size": 2472,
+    "instruction_count": 618,
+    "assembly": "identity/00000001000209BC_-_kidsauto_MainController_fakeRegion_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "identity",
+    "symbol": "-[kidsauto_MainController fakeScreen_be46:withOutStream_8b8f:]",
+    "address": "0x100021364",
+    "inferred_size": 720,
+    "instruction_count": 180,
+    "assembly": "identity/0000000100021364_-_kidsauto_MainController_fakeScreen_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "identity",
+    "symbol": "-[kidsauto_MainController fakeLanIP_be46:withOutStream_8b8f:]",
+    "address": "0x100021634",
+    "inferred_size": 332,
+    "instruction_count": 83,
+    "assembly": "identity/0000000100021634_-_kidsauto_MainController_fakeLanIP_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController Fake4GIP:withOutStream_8b8f:]",
+    "address": "0x100021780",
+    "inferred_size": 332,
+    "instruction_count": 83,
+    "assembly": "other/0000000100021780_-_kidsauto_MainController_Fake4GIP_withOutStream_8b8f.s"
+  },
+  {
+    "group": "identity",
+    "symbol": "-[kidsauto_MainController FakeBatteryPercent:withOutStream_8b8f:]",
+    "address": "0x1000218CC",
+    "inferred_size": 332,
+    "instruction_count": 83,
+    "assembly": "identity/00000001000218CC_-_kidsauto_MainController_FakeBatteryPercent_withOutStream_8b8f.s"
+  },
+  {
+    "group": "identity",
+    "symbol": "-[kidsauto_MainController fakeDeviceName_be46:withOutStream_8b8f:]",
+    "address": "0x100021A18",
+    "inferred_size": 332,
+    "instruction_count": 83,
+    "assembly": "identity/0000000100021A18_-_kidsauto_MainController_fakeDeviceName_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "identity",
+    "symbol": "-[kidsauto_MainController getAppleAccountWithOutStream_be46:]",
+    "address": "0x100021B64",
+    "inferred_size": 248,
+    "instruction_count": 62,
+    "assembly": "identity/0000000100021B64_-_kidsauto_MainController_getAppleAccountWithOutStream_be46.s"
+  },
+  {
+    "group": "identity",
+    "symbol": "-[kidsauto_MainController applyAppleAccount_be46:withOutStream_8b8f:]",
+    "address": "0x100021FC8",
+    "inferred_size": 320,
+    "instruction_count": 80,
+    "assembly": "identity/0000000100021FC8_-_kidsauto_MainController_applyAppleAccount_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "network",
+    "symbol": "-[kidsauto_MainController getExternalIPAddressWithOutStream_be46:]",
+    "address": "0x1000224C8",
+    "inferred_size": 2760,
+    "instruction_count": 690,
+    "assembly": "network/00000001000224C8_-_kidsauto_MainController_getExternalIPAddressWithOutStream_be46.s"
+  },
+  {
+    "group": "network",
+    "symbol": "-[kidsauto_MainController getExternalIPAddress_be46:withOutStream_8b8f:]",
+    "address": "0x100023428",
+    "inferred_size": 2772,
+    "instruction_count": 693,
+    "assembly": "network/0000000100023428_-_kidsauto_MainController_getExternalIPAddress_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "network",
+    "symbol": "-[kidsauto_MainController getExternalIPAddressLuminati_be46:]",
+    "address": "0x10002440C",
+    "inferred_size": 612,
+    "instruction_count": 153,
+    "assembly": "network/000000010002440C_-_kidsauto_MainController_getExternalIPAddressLuminati_be46.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController decryptData_be46:]",
+    "address": "0x100024938",
+    "inferred_size": 684,
+    "instruction_count": 171,
+    "assembly": "other/0000000100024938_-_kidsauto_MainController_decryptData_be46.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController uploadOldDevice_be46:withOutStream_8b8f:]",
+    "address": "0x100024BE4",
+    "inferred_size": 848,
+    "instruction_count": 212,
+    "assembly": "other/0000000100024BE4_-_kidsauto_MainController_uploadOldDevice_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "identity",
+    "symbol": "-[kidsauto_MainController fakeOldDeviceInfo_be46:withOutStream_8b8f:]",
+    "address": "0x100025228",
+    "inferred_size": 320,
+    "instruction_count": 80,
+    "assembly": "identity/0000000100025228_-_kidsauto_MainController_fakeOldDeviceInfo_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "network",
+    "symbol": "-[kidsauto_MainController OFFProxy:withUserInfo:]",
+    "address": "0x100025698",
+    "inferred_size": 644,
+    "instruction_count": 161,
+    "assembly": "network/0000000100025698_-_kidsauto_MainController_OFFProxy_withUserInfo.s"
+  },
+  {
+    "group": "network",
+    "symbol": "-[kidsauto_MainController disableProxy_be46:isSystemConfig_be46:withOutStream_8b8f:]",
+    "address": "0x10002591C",
+    "inferred_size": 316,
+    "instruction_count": 79,
+    "assembly": "network/000000010002591C_-_kidsauto_MainController_disableProxy_be46_isSystemConfig_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "network",
+    "symbol": "-[kidsauto_MainController configureProxies:]",
+    "address": "0x100025D68",
+    "inferred_size": 1216,
+    "instruction_count": 304,
+    "assembly": "network/0000000100025D68_-_kidsauto_MainController_configureProxies.s"
+  },
+  {
+    "group": "network",
+    "symbol": "-[kidsauto_MainController SetProxyWithOption:withUserInfo:]",
+    "address": "0x100026228",
+    "inferred_size": 532,
+    "instruction_count": 133,
+    "assembly": "network/0000000100026228_-_kidsauto_MainController_SetProxyWithOption_withUserInfo.s"
+  },
+  {
+    "group": "network",
+    "symbol": "-[kidsauto_MainController ConfigProxyChains:withOriginOptions:]",
+    "address": "0x10002643C",
+    "inferred_size": 1268,
+    "instruction_count": 317,
+    "assembly": "network/000000010002643C_-_kidsauto_MainController_ConfigProxyChains_withOriginOptions.s"
+  },
+  {
+    "group": "network",
+    "symbol": "-[kidsauto_MainController TurnOnProxy:dataToAnaly_be46:dataWhiteList_be46:withOutStream_8b8f:]",
+    "address": "0x100026930",
+    "inferred_size": 1532,
+    "instruction_count": 383,
+    "assembly": "network/0000000100026930_-_kidsauto_MainController_TurnOnProxy_dataToAnaly_be46_dataWhiteList_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "network",
+    "symbol": "-[kidsauto_MainController setProxyWithSC:dataToAnaly_be46:dataWhiteList_be46:withOutStream_8b8f:]",
+    "address": "0x100027240",
+    "inferred_size": 2012,
+    "instruction_count": 503,
+    "assembly": "network/0000000100027240_-_kidsauto_MainController_setProxyWithSC_dataToAnaly_be46_dataWhiteList_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "applications",
+    "symbol": "-[kidsauto_MainController cleanIpa_be46:]",
+    "address": "0x100027A1C",
+    "inferred_size": 248,
+    "instruction_count": 62,
+    "assembly": "applications/0000000100027A1C_-_kidsauto_MainController_cleanIpa_be46.s"
+  },
+  {
+    "group": "applications",
+    "symbol": "-[kidsauto_MainController backupIPA_be46:withOutStream_8b8f:]",
+    "address": "0x100027CA4",
+    "inferred_size": 320,
+    "instruction_count": 80,
+    "assembly": "applications/0000000100027CA4_-_kidsauto_MainController_backupIPA_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "applications",
+    "symbol": "-[kidsauto_MainController uninstallApp_be46:withOutStream_8b8f:]",
+    "address": "0x100028074",
+    "inferred_size": 320,
+    "instruction_count": 80,
+    "assembly": "applications/0000000100028074_-_kidsauto_MainController_uninstallApp_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "applications",
+    "symbol": "-[kidsauto_MainController installApp_be46:withOutStream_8b8f:]",
+    "address": "0x100028434",
+    "inferred_size": 320,
+    "instruction_count": 80,
+    "assembly": "applications/0000000100028434_-_kidsauto_MainController_installApp_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "applications",
+    "symbol": "-[kidsauto_MainController WipeApp_Luna:withUserInfo:]",
+    "address": "0x100028804",
+    "inferred_size": 348,
+    "instruction_count": 87,
+    "assembly": "applications/0000000100028804_-_kidsauto_MainController_WipeApp_Luna_withUserInfo.s"
+  },
+  {
+    "group": "applications",
+    "symbol": "-[kidsauto_MainController WipeApp_Luna:fullWipe_be46:withOutStream_8b8f:]",
+    "address": "0x100028960",
+    "inferred_size": 352,
+    "instruction_count": 88,
+    "assembly": "applications/0000000100028960_-_kidsauto_MainController_WipeApp_Luna_fullWipe_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "applications",
+    "symbol": "-[kidsauto_MainController Anna_WipeApp:fullWipe_be46:andFake:withOutStream_8b8f:]",
+    "address": "0x100028CB4",
+    "inferred_size": 388,
+    "instruction_count": 97,
+    "assembly": "applications/0000000100028CB4_-_kidsauto_MainController_Anna_WipeApp_fullWipe_be46_andFake_withOutStream_8b8f.s"
+  },
+  {
+    "group": "interaction",
+    "symbol": "-[kidsauto_MainController kids_cleansWipeSuccess]",
+    "address": "0x100029044",
+    "inferred_size": 168,
+    "instruction_count": 42,
+    "assembly": "interaction/0000000100029044_-_kidsauto_MainController_kids_cleansWipeSuccess.s"
+  },
+  {
+    "group": "applications",
+    "symbol": "-[kidsauto_MainController wipeApp_be46:fullWipe_be46:withOutStream_8b8f:]",
+    "address": "0x100029208",
+    "inferred_size": 128,
+    "instruction_count": 32,
+    "assembly": "applications/0000000100029208_-_kidsauto_MainController_wipeApp_be46_fullWipe_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "interaction",
+    "symbol": "-[kidsauto_MainController old_cleansWipeSuccess]",
+    "address": "0x100029288",
+    "inferred_size": 20,
+    "instruction_count": 5,
+    "assembly": "interaction/0000000100029288_-_kidsauto_MainController_old_cleansWipeSuccess.s"
+  },
+  {
+    "group": "ipc",
+    "symbol": "-[kidsauto_MainController fakeDevice:withUserInfo:]",
+    "address": "0x10002929C",
+    "inferred_size": 944,
+    "instruction_count": 236,
+    "assembly": "ipc/000000010002929C_-_kidsauto_MainController_fakeDevice_withUserInfo.s"
+  },
+  {
+    "group": "identity",
+    "symbol": "-[kidsauto_MainController fakeDeviceInfo_be46:withOutStream_8b8f:]",
+    "address": "0x10002964C",
+    "inferred_size": 320,
+    "instruction_count": 80,
+    "assembly": "identity/000000010002964C_-_kidsauto_MainController_fakeDeviceInfo_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController backup_Test:withUserInfo:]",
+    "address": "0x10002993C",
+    "inferred_size": 316,
+    "instruction_count": 79,
+    "assembly": "sessions/000000010002993C_-_kidsauto_MainController_backup_Test_withUserInfo.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController Anna_BackUp:Name:Comment:TimeMod:RunTime:outStream:]",
+    "address": "0x100029A78",
+    "inferred_size": 608,
+    "instruction_count": 152,
+    "assembly": "sessions/0000000100029A78_-_kidsauto_MainController_Anna_BackUp_Name_Comment_TimeMod_RunTime_outStream.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController Anna_SessionsBackupSuccess]",
+    "address": "0x10002A50C",
+    "inferred_size": 20,
+    "instruction_count": 5,
+    "assembly": "sessions/000000010002A50C_-_kidsauto_MainController_Anna_SessionsBackupSuccess.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController BackUpAppLite_Kids:backupfile:comment:timemodify:runningtime:withOutStream_8b8f:]",
+    "address": "0x10002A520",
+    "inferred_size": 852,
+    "instruction_count": 213,
+    "assembly": "sessions/000000010002A520_-_kidsauto_MainController_BackUpAppLite_Kids_backupfile_comment_timemodify_runningtime_withOutStream_8b8f.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController saveComment_be46:comment:withOutStream_8b8f:]",
+    "address": "0x10002AE78",
+    "inferred_size": 356,
+    "instruction_count": 89,
+    "assembly": "sessions/000000010002AE78_-_kidsauto_MainController_saveComment_be46_comment_withOutStream_8b8f.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController GetBackupListFile]",
+    "address": "0x10002B224",
+    "inferred_size": 708,
+    "instruction_count": 177,
+    "assembly": "sessions/000000010002B224_-_kidsauto_MainController_GetBackupListFile.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController getBackupList_be46:withOutStream_8b8f:]",
+    "address": "0x10002B4E8",
+    "inferred_size": 280,
+    "instruction_count": 70,
+    "assembly": "sessions/000000010002B4E8_-_kidsauto_MainController_getBackupList_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController deleteBackupList_be46:withOutStream_8b8f:]",
+    "address": "0x10002BCC4",
+    "inferred_size": 348,
+    "instruction_count": 87,
+    "assembly": "sessions/000000010002BCC4_-_kidsauto_MainController_deleteBackupList_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController RemoveAllRRSFiles:]",
+    "address": "0x10002C408",
+    "inferred_size": 276,
+    "instruction_count": 69,
+    "assembly": "sessions/000000010002C408_-_kidsauto_MainController_RemoveAllRRSFiles.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController Anna_AppRestore:withUserInfo:]",
+    "address": "0x10002C6BC",
+    "inferred_size": 244,
+    "instruction_count": 61,
+    "assembly": "sessions/000000010002C6BC_-_kidsauto_MainController_Anna_AppRestore_withUserInfo.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController Anna_RestoreApps:withOutStream_8b8f:]",
+    "address": "0x10002C7B0",
+    "inferred_size": 328,
+    "instruction_count": 82,
+    "assembly": "sessions/000000010002C7B0_-_kidsauto_MainController_Anna_RestoreApps_withOutStream_8b8f.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController old_sessionsRestoreSuccess]",
+    "address": "0x10002CA9C",
+    "inferred_size": 72,
+    "instruction_count": 18,
+    "assembly": "sessions/000000010002CA9C_-_kidsauto_MainController_old_sessionsRestoreSuccess.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController old_sessionsRestoreError:]",
+    "address": "0x10002CAE4",
+    "inferred_size": 112,
+    "instruction_count": 28,
+    "assembly": "sessions/000000010002CAE4_-_kidsauto_MainController_old_sessionsRestoreError.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController Kids_Restore:withOutStream_8b8f:]",
+    "address": "0x10002CB54",
+    "inferred_size": 112,
+    "instruction_count": 28,
+    "assembly": "sessions/000000010002CB54_-_kidsauto_MainController_Kids_Restore_withOutStream_8b8f.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController Kids_SessionsRestoreSuccess]",
+    "address": "0x10002CBC4",
+    "inferred_size": 72,
+    "instruction_count": 18,
+    "assembly": "sessions/000000010002CBC4_-_kidsauto_MainController_Kids_SessionsRestoreSuccess.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController Kids_SessionsRestoreError:]",
+    "address": "0x10002CC0C",
+    "inferred_size": 112,
+    "instruction_count": 28,
+    "assembly": "sessions/000000010002CC0C_-_kidsauto_MainController_Kids_SessionsRestoreError.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController Anna_SessionsRestoreError:]",
+    "address": "0x10002CC7C",
+    "inferred_size": 112,
+    "instruction_count": 28,
+    "assembly": "sessions/000000010002CC7C_-_kidsauto_MainController_Anna_SessionsRestoreError.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController Anna_SessionsRestoreSuccess]",
+    "address": "0x10002CCEC",
+    "inferred_size": 72,
+    "instruction_count": 18,
+    "assembly": "sessions/000000010002CCEC_-_kidsauto_MainController_Anna_SessionsRestoreSuccess.s"
+  },
+  {
+    "group": "applications",
+    "symbol": "-[kidsauto_MainController Anna_GetApp:withOutStream_8b8f:]",
+    "address": "0x10002CD34",
+    "inferred_size": 320,
+    "instruction_count": 80,
+    "assembly": "applications/000000010002CD34_-_kidsauto_MainController_Anna_GetApp_withOutStream_8b8f.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController setTime_be46:withOutStream_8b8f:]",
+    "address": "0x10002D3E4",
+    "inferred_size": 172,
+    "instruction_count": 43,
+    "assembly": "other/000000010002D3E4_-_kidsauto_MainController_setTime_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "interaction",
+    "symbol": "-[kidsauto_MainController InputTextMessage:withUserInfo:]",
+    "address": "0x10002D490",
+    "inferred_size": 220,
+    "instruction_count": 55,
+    "assembly": "interaction/000000010002D490_-_kidsauto_MainController_InputTextMessage_withUserInfo.s"
+  },
+  {
+    "group": "interaction",
+    "symbol": "-[kidsauto_MainController sendtext_be46:withOutStream_8b8f:]",
+    "address": "0x10002D56C",
+    "inferred_size": 1356,
+    "instruction_count": 339,
+    "assembly": "interaction/000000010002D56C_-_kidsauto_MainController_sendtext_be46_withOutStream_8b8f.s"
+  },
+  {
+    "group": "interaction",
+    "symbol": "-[kidsauto_MainController SendFulltxt:withOutStream_8b8f:]",
+    "address": "0x10002DDC8",
+    "inferred_size": 284,
+    "instruction_count": 71,
+    "assembly": "interaction/000000010002DDC8_-_kidsauto_MainController_SendFulltxt_withOutStream_8b8f.s"
+  },
+  {
+    "group": "interaction",
+    "symbol": "-[kidsauto_MainController moveMouse_be46:y:]",
+    "address": "0x10002E244",
+    "inferred_size": 112,
+    "instruction_count": 28,
+    "assembly": "interaction/000000010002E244_-_kidsauto_MainController_moveMouse_be46_y.s"
+  },
+  {
+    "group": "interaction",
+    "symbol": "-[kidsauto_MainController Anna_SwipeFast:and:to:and:and:]",
+    "address": "0x10002E2B4",
+    "inferred_size": 1056,
+    "instruction_count": 264,
+    "assembly": "interaction/000000010002E2B4_-_kidsauto_MainController_Anna_SwipeFast_and_to_and_and.s"
+  },
+  {
+    "group": "interaction",
+    "symbol": "-[kidsauto_MainController Anna_SwipeTest:and:to:and:and:and:]",
+    "address": "0x10002E6D4",
+    "inferred_size": 848,
+    "instruction_count": 212,
+    "assembly": "interaction/000000010002E6D4_-_kidsauto_MainController_Anna_SwipeTest_and_to_and_and_and.s"
+  },
+  {
+    "group": "interaction",
+    "symbol": "-[kidsauto_MainController Anna_Swipe:and:to:and:and:]",
+    "address": "0x10002EA24",
+    "inferred_size": 544,
+    "instruction_count": 136,
+    "assembly": "interaction/000000010002EA24_-_kidsauto_MainController_Anna_Swipe_and_to_and_and.s"
+  },
+  {
+    "group": "interaction",
+    "symbol": "-[kidsauto_MainController Anna_ShortSwipe:and:to:and:and:]",
+    "address": "0x10002F14C",
+    "inferred_size": 1412,
+    "instruction_count": 353,
+    "assembly": "interaction/000000010002F14C_-_kidsauto_MainController_Anna_ShortSwipe_and_to_and_and.s"
+  },
+  {
+    "group": "interaction",
+    "symbol": "-[kidsauto_MainController randomTouch_be46:y:x1:y1:time:speed:withOutStream_8b8f:]",
+    "address": "0x10002F6D0",
+    "inferred_size": 708,
+    "instruction_count": 177,
+    "assembly": "interaction/000000010002F6D0_-_kidsauto_MainController_randomTouch_be46_y_x1_y1_time_speed_withOutStream_8b8f.s"
+  },
+  {
+    "group": "interaction",
+    "symbol": "-[kidsauto_MainController TouchToText:]",
+    "address": "0x10002F994",
+    "inferred_size": 100,
+    "instruction_count": 25,
+    "assembly": "interaction/000000010002F994_-_kidsauto_MainController_TouchToText.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController Anna_WInOPUutpTjfSm15_1624538965_331964:]",
+    "address": "0x10002F9F8",
+    "inferred_size": 248,
+    "instruction_count": 62,
+    "assembly": "other/000000010002F9F8_-_kidsauto_MainController_Anna_WInOPUutpTjfSm15_1624538965_331964.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController Anna_txS8v9q0nxci6uV7_1624538965_3319979:withOutStream_8b8f:]",
+    "address": "0x10003013C",
+    "inferred_size": 320,
+    "instruction_count": 80,
+    "assembly": "other/000000010003013C_-_kidsauto_MainController_Anna_txS8v9q0nxci6uV7_1624538965_3319979_withOutStream_8b8f.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController addProtectData:withOutStream_8b8f:]",
+    "address": "0x100030770",
+    "inferred_size": 320,
+    "instruction_count": 80,
+    "assembly": "other/0000000100030770_-_kidsauto_MainController_addProtectData_withOutStream_8b8f.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController Anna_WR6HnT8dNG4Y2EOw_1624538965_332067:withOutStream_8b8f:]",
+    "address": "0x1000312F8",
+    "inferred_size": 320,
+    "instruction_count": 80,
+    "assembly": "other/00000001000312F8_-_kidsauto_MainController_Anna_WR6HnT8dNG4Y2EOw_1624538965_332067_withOutStream_8b8f.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController Anna_kBvezzC4gGiZ6Bds_1624538965_332104:withOutStream_8b8f:]",
+    "address": "0x100031B6C",
+    "inferred_size": 320,
+    "instruction_count": 80,
+    "assembly": "other/0000000100031B6C_-_kidsauto_MainController_Anna_kBvezzC4gGiZ6Bds_1624538965_332104_withOutStream_8b8f.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController Anna_CipWPNRd55QKdim1_1624538965_332172:withOutStream_8b8f:]",
+    "address": "0x100031FB0",
+    "inferred_size": 320,
+    "instruction_count": 80,
+    "assembly": "other/0000000100031FB0_-_kidsauto_MainController_Anna_CipWPNRd55QKdim1_1624538965_332172_withOutStream_8b8f.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController kids_CHM5rEkAwTcpNfXu_1624538965_270292]",
+    "address": "0x1000323B8",
+    "inferred_size": 824,
+    "instruction_count": 206,
+    "assembly": "other/00000001000323B8_-_kidsauto_MainController_kids_CHM5rEkAwTcpNfXu_1624538965_270292.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController Anna_CHM5rEkAwTcpNfXu_1624538965_332238:]",
+    "address": "0x1000326F0",
+    "inferred_size": 104,
+    "instruction_count": 26,
+    "assembly": "other/00000001000326F0_-_kidsauto_MainController_Anna_CHM5rEkAwTcpNfXu_1624538965_332238.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController Anna_wjiwyOKrX6DV6BQn_1624538965_332272:Anna_yFDOA4D5irGUWgLm_1624538965_332306:]",
+    "address": "0x100032758",
+    "inferred_size": 460,
+    "instruction_count": 115,
+    "assembly": "other/0000000100032758_-_kidsauto_MainController_Anna_wjiwyOKrX6DV6BQn_1624538965_332272_Anna_yFDOA4D5irGUWgLm_1624538965_332306.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController Anna_TMCiKnHSe1LPGgJ4_1624538965_33234]",
+    "address": "0x100032924",
+    "inferred_size": 20,
+    "instruction_count": 5,
+    "assembly": "other/0000000100032924_-_kidsauto_MainController_Anna_TMCiKnHSe1LPGgJ4_1624538965_33234.s"
+  },
+  {
+    "group": "ipc",
+    "symbol": "-[kidsauto_MainController Anna_KzCl4UZI5yPxEoOe_1624538965_3324451:withUserInfo:]",
+    "address": "0x100032938",
+    "inferred_size": 152,
+    "instruction_count": 38,
+    "assembly": "ipc/0000000100032938_-_kidsauto_MainController_Anna_KzCl4UZI5yPxEoOe_1624538965_3324451_withUserInfo.s"
+  },
+  {
+    "group": "ipc",
+    "symbol": "-[kidsauto_MainController Anna_PqqTe3FFIhUBHd6J_1624538965_332549:withUserInfo:]",
+    "address": "0x1000329D0",
+    "inferred_size": 896,
+    "instruction_count": 224,
+    "assembly": "ipc/00000001000329D0_-_kidsauto_MainController_Anna_PqqTe3FFIhUBHd6J_1624538965_332549_withUserInfo.s"
+  },
+  {
+    "group": "ipc",
+    "symbol": "-[kidsauto_MainController safarigoto_7b407825:withUserInfo:]",
+    "address": "0x100032F64",
+    "inferred_size": 768,
+    "instruction_count": 192,
+    "assembly": "ipc/0000000100032F64_-_kidsauto_MainController_safarigoto_7b407825_withUserInfo.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController BackUpAppLite:withUserInfo:]",
+    "address": "0x100033478",
+    "inferred_size": 308,
+    "instruction_count": 77,
+    "assembly": "sessions/0000000100033478_-_kidsauto_MainController_BackUpAppLite_withUserInfo.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController RestoreAppLite:withUserInfo:]",
+    "address": "0x1000335AC",
+    "inferred_size": 276,
+    "instruction_count": 69,
+    "assembly": "sessions/00000001000335AC_-_kidsauto_MainController_RestoreAppLite_withUserInfo.s"
+  },
+  {
+    "group": "interaction",
+    "symbol": "-[kidsauto_MainController TouchToText:withUserInfo:]",
+    "address": "0x1000336C0",
+    "inferred_size": 544,
+    "instruction_count": 136,
+    "assembly": "interaction/00000001000336C0_-_kidsauto_MainController_TouchToText_withUserInfo.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController getRealProductType]",
+    "address": "0x1000338E0",
+    "inferred_size": 260,
+    "instruction_count": 65,
+    "assembly": "other/00000001000338E0_-_kidsauto_MainController_getRealProductType.s"
+  },
+  {
+    "group": "sessions",
+    "symbol": "-[kidsauto_MainController checkRRSCommentAndHeal:withUserInfo:]",
+    "address": "0x1000339E4",
+    "inferred_size": 1408,
+    "instruction_count": 352,
+    "assembly": "sessions/00000001000339E4_-_kidsauto_MainController_checkRRSCommentAndHeal_withUserInfo.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController createFakeCustomUserAgent:]",
+    "address": "0x100033F64",
+    "inferred_size": 1556,
+    "instruction_count": 389,
+    "assembly": "other/0000000100033F64_-_kidsauto_MainController_createFakeCustomUserAgent.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController image:didFinishSavingWithError:contextInfo:]",
+    "address": "0x100034578",
+    "inferred_size": 132,
+    "instruction_count": 33,
+    "assembly": "other/0000000100034578_-_kidsauto_MainController_image_didFinishSavingWithError_contextInfo.s"
+  },
+  {
+    "group": "interaction",
+    "symbol": "-[kidsauto_MainController takeScreenShot:withUserInfo:]",
+    "address": "0x1000345FC",
+    "inferred_size": 156,
+    "instruction_count": 39,
+    "assembly": "interaction/00000001000345FC_-_kidsauto_MainController_takeScreenShot_withUserInfo.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController generateiTunesMetadata:]",
+    "address": "0x1000349A8",
+    "inferred_size": 480,
+    "instruction_count": 120,
+    "assembly": "other/00000001000349A8_-_kidsauto_MainController_generateiTunesMetadata.s"
+  },
+  {
+    "group": "transport",
+    "symbol": "-[kidsauto_MainController tcpServer_9015]",
+    "address": "0x100034B88",
+    "inferred_size": 28,
+    "instruction_count": 7,
+    "assembly": "transport/0000000100034B88_-_kidsauto_MainController_tcpServer_9015.s"
+  },
+  {
+    "group": "transport",
+    "symbol": "-[kidsauto_MainController setTcpServer_9015:]",
+    "address": "0x100034BA4",
+    "inferred_size": 52,
+    "instruction_count": 13,
+    "assembly": "transport/0000000100034BA4_-_kidsauto_MainController_setTcpServer_9015.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController iStopAction]",
+    "address": "0x100034BD8",
+    "inferred_size": 32,
+    "instruction_count": 8,
+    "assembly": "other/0000000100034BD8_-_kidsauto_MainController_iStopAction.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController setIStopAction:]",
+    "address": "0x100034BF8",
+    "inferred_size": 48,
+    "instruction_count": 12,
+    "assembly": "other/0000000100034BF8_-_kidsauto_MainController_setIStopAction.s"
+  },
+  {
+    "group": "other",
+    "symbol": "-[kidsauto_MainController .cxx_destruct]",
+    "address": "0x100034C28",
+    "inferred_size": 296,
+    "instruction_count": 74,
+    "assembly": "other/0000000100034C28_-_kidsauto_MainController_.cxx_destruct.s"
+  }
+]

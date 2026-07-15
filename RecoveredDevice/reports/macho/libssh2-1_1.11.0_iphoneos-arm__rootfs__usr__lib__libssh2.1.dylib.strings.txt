@@ -1,0 +1,1359 @@
+__TEXT
+__text
+__stubs
+__const
+__cstring
+__unwind_info
+__DATA_CONST
+__got
+__DATA
+__data
+__common
+__bss
+__LINKEDIT
+/usr/lib/libssh2.1.dylib
+N$N"
+/usr/lib/libz.1.dylib
+@rpath/libiosexec.1.dylib
+/usr/lib/libssl.3.dylib
+/usr/lib/libcrypto.3.dylib
+/usr/lib/libSystem.B.dylib
+/usr/lib
+9h:@
+@9_1
+@9?9
+T)S@
+j58v2
++ih8J
+i*8)
+T+yh
+J+y(
+Jm8l]
+Jl8i]
+,Ik8
+TLy(
+-Hj8
+@9_q
+Tv*@
+5hVB
+9hF@
+T`6@
+){6@
+5h2@
+(kv8
+5h6@
+Zk2@
+4`6@
+T*Q@
+ZA9_
+VA9h
+RA9H
+hVA9
+5hN@
+9iF@
+ThRA9
+hRA9
+9h>@
+Ru6@
+hVA9h
+hRA9h
+k(8h
+Qb~@
+J)0@
++yhxJ
+R`^@
+R`R@
+i58u*
+i78w2
+Rk"@
+T,im8
+lib8
+@9?%
+i{8)
+@9my
+h)8)
+R-i,8
+TKil8
+9Kim8
+Kil8
+9Kin8
+Lil8
+9Lim8
+9Lin8
+9Kik8
+R*E@
+Tw&A
+5hF@
+4i"@
+8)4@
+?i(8
+8)(@
+8)<@
+5(3@
+r4kh
+_8?)
+_8?5
+Lii8
+j58h
+(%@)
+C@9H
+kh8)
+Z*i(
+B@9?
+Th&@
+9h&@
+Th.@
+*c@9_Q
+ji8K
+*c@9_
+ji8_)
+=('S
+ii8_5
+i)8(
+ThF@
+j48h
+i48h
+Rjj)
+{hx)
+9hZB
+(i48
+Rhk|8
+i<8a
+6h^@
+4tRB
+Lii8k
+@9_y
+*ik(
+*ii(
+7I9@
+IQA9i
+Jkh8)
+4hjB
+T(S@
+T"c@
+j98v
+(T@8
+TbnA
+Th2A
+@9iS@
+j<8h
+4(WB
+6)(@
+kh8h
+Rhk@
+Thk@
+@9iS
+KK}@
+ThZB
+hS@9
+CA9hS
+R`ji
+RhZB
+*hF@
+RiR@
+jyhx)
+(i58
+-MOxychromaticBlowfishSwatDynamite
+~&jE
+ iciNWq
+x`\`U
+S2zw
+Qjh/T
+w?6r
+\^c$j
+yr,@
+H{1S
+"//w
+AJsN
+*!ec
+pzKD)
+ilRdV
+|sG2
+U$qk.
+27;C
+qUN1
+/n[(
+Ze2Zh@
+Wcr"
+T0.S
+ap?#
+r3A~
+;"lY7
+@n2w
+_g@Cg
+%xP(
+B*k@5
+mK1f
+n:2C[
+V@E'
+::SU
+^|1)
+A4x{%`
+no:7
+7,gm;
+.97yY
+Bh;+j
+.x7B
+{x`M`
+BFUa.X
+YnFpW
+-f3F2
+r9$|
+n6j/
+HWyn
+9)PF
+(-}|
+W;()f
+_xU`u
+08bX
+w``u N
+!(Ew
+"%[\
+ssh-rsa
+ssh-dss
+ecdsa-sha2-nistp256
+ecdsa-sha2-nistp384
+ecdsa-sha2-nistp521
+ssh-ed25519P
+keepalive@libssh2.orgW
+5mmQ
+vb^~
+I(fQ
+^F.6
+Wza]lw
+(|YGNk
+v!pH
+8/A0
+%K3 QQ+
+^p/F
+f?H`
+^^^^^^^"
+*H6h
+&N3m
+% fegeheie
+eiehe
+Unable to allocate space for agent connection
+SSH_AUTH_SOCK
+no auth sock variable
+failed creating socket
+failed connecting with agent
+agent send failed
+agent recv failed
+failed closing the agent socket
+illegal agent request
+agent not connected
+agent list id failed
+out of memory
+rsa-sha2-512
+rsa-sha2-256
+illegal request
+agent sign failure
+Unable to allocate space for channel data
+Failed allocating memory for channel type name
+Unable to allocate temporary space for packet
+Would block sending channel-open request
+Unable to send channel-open request
+Would block
+Unexpected error
+Unexpected packet size
+Channel open failure (administratively prohibited)
+Channel open failure (connect failed)
+Channel open failure (unknown channel type)
+Channel open failure (resource shortage)
+Channel open failure
+Unable to allocate memory for setenv packet
+cancel-tcpip-forward
+Would block sending forward request
+Unable to send global-request packet for forward listen request
+auth-agent-req@openssh.com
+auth-agent-req
+Channel can not be reused
+Unable to allocate memory for channel-process request
+Would block sending channel request
+Unable to send channel request
+Failed waiting for channel success
+Unable to complete request for channel-process-startup
+Unexpected packet length
+Unable to allocate memory for signal name
+Would block sending window adjust
+Unable to send transfer-window adjustment packet, deferring
+transport read
+would block
+We have already closed this channel
+EOF has already been received, data might be ignored
+Failure while draining incoming flow
+Unable to send channel data
+Unable to send EOF, but closing channel anyway
+Would block sending close-channel
+Unable to send close-channel request, but closing anyway
+_libssh2_channel_free
+channel.c
+session
+Unable to allocate memory for direct-tcpip connection
+direct-tcpip
+Unable to allocate memory for direct-streamlocal connection
+direct-streamlocal@openssh.com
+0.0.0.0
+tcpip-forward
+Would block sending global-request packet for forward listen request
+Unknown
+Unable to allocate memory for listener queue
+Unable to complete request for forward-listen
+Would block waiting for packet
+Channel not found
+Would block sending setenv request
+Unable to send channel-request packet for setenv request
+Failed getting response for channel-setenv
+Unable to complete request for channel-setenv
+Would block sending auth-agent request
+Unable to send auth-agent request
+Failed to request auth-agent
+Unable to complete request for auth-agent
+term + mode lengths too large
+pty-req
+Would block sending pty request
+Unable to send pty-request packet
+Failed to require the PTY package
+Unable to complete request for channel request-pty
+window-change
+Would block sending window-change request
+Unable to send window-change packet
+Unable to allocate memory for pty-request
+x11-req
+MIT-MAGIC-COOKIE-1
+Unable to get random bytes for x11-req cookie
+%02X
+Would block sending X11-req packet
+Unable to send x11-req packet
+waiting for x11-req response packet
+Unable to complete request for channel x11-req
+Would block sending EOF
+Unable to send EOF on channel
+Receiving channel window has been exhausted
+_libssh2_transport_read() bailed out!
+libssh2_channel_wait_closed() invoked when channel is not in EOF state
+Unable to allocate memory for signal request
+signal
+Would block sending signal request
+Unable to send signal packet
+zlib
+Unable to allocate memory for zlib compression/decompression
+1.2.12
+compression failure
+decompression uninitialized
+Unable to allocate decompression buffer
+decompression failure
+Excessive growth in decompression phase
+Unable to expand decompression buffer
+zlib@openssh.com
+none
+aes256-gcm@openssh.com
+aes128-gcm@openssh.com
+aes256-ctr
+aes192-ctr
+aes128-ctr
+aes256-cbc
+DEK-Info: AES-256-CBC
+rijndael-cbc@lysator.liu.se
+aes192-cbc
+DEK-Info: AES-192-CBC
+aes128-cbc
+DEK-Info: AES-128-CBC
+blowfish-cbc
+arcfour128
+arcfour
+DEK-Info: RC4
+cast128-cbc
+3des-cbc
+DEK-Info: DES-EDE3-CBC
+_libssh2_cipher_crypt
+openssl.c
+blocksize <= sizeof(buf)
+cryptlen >= 0
+authenticationtag == authlen
+ssh-dsa
+ssh-ecdsa
+sk-ecdsa-sha2-nistp256@openssh.com
+Session is required
+Unable to open ED25519 private key file
+Public key type in decrypted key data not found
+ssh-ed25519
+sk-ssh-ed25519@openssh.com
+Private key is not an ED25519 key
+could not create ED25519 public key
+Unsupported hash digest length
+sha1
+sha256
+sha384
+sha512
+Unable to extract public key from private key file: Unable to open private key file
+Unable to extract public key from private key file: Wrong passphrase or invalid/unrecognized private key file format
+Unable to extract public key from private key file: Unsupported private key file format
+Unable to allocate memory whencomputing public key
+Wrong passphrase for private key
+rsa-sha2-512,rsa-sha2-256,ssh-rsa
+Unable to open OpenSSH RSA private key file
+RSA no n
+RSA no e
+RSA no d
+RSA no coeff
+RSA no p
+RSA no q
+RSA no comment
+Unable to allocate memory for private key data
+Unable to open OpenSSH DSA private key file
+DSA no p
+DSA no q
+DSA no g
+DSA no public key
+DSA no private key
+Wrong public key length
+Wrong private key length
+Unable to read comment
+Wrong padding
+Unable to allocate memory for ED25519 key
+No SK application.
+No SK flags.
+No SK key_handle.
+Unable to open OpenSSH ECDSA private key file
+ECDSA no curve
+ECDSA no point
+ECDSA no exponent
+ECDSA could not create key
+Unable to open private key file
+Not an OpenSSH key file
+Unsupported OpenSSH key type
+EVP_PKEY_get_raw_public_key failed
+nistp256
+type is invalid
+Unable to extract public key from private key file: invalid/unrecognized private key file format
+nistp384
+nistp521
+ecdsa-sha2-nistp256-cert-v01@openssh.com
+ecdsa-sha2-nistp384-cert-v01@openssh.com
+ecdsa-sha2-nistp521-cert-v01@openssh.com
+ssh-ed25519-cert-v01@openssh.com
+ssh-rsa-cert-v01@openssh.com
+Invalid DSS signature length
+Unable to send keepalive message
+Unrecoverable error exchanging keys
+Invalid parameter specified for method_type
+Error allocated space for method preferences
+The requested method(s) are not currently supported
+algs must not be NULL
+Unknown method type
+No algorithm found
+Memory allocation failed
+Internal error
+Unable to allocate memory
+Unable to get random bytes for KEXINIT cookie
+Unable to send KEXINIT packet to remote host
+curve25519-sha256
+curve25519-sha256@libssh.org
+Unknown KEX curve25519 curve type
+Unable to create private key
+Unable to send ECDH_INIT
+Timeout waiting for ECDH_REPLY reply
+Data is too short
+Unexpected curve25519 key length 2
+Unable to allocate memory for a copy of the host curve25519 key
+Unable to initialize hostkey importer curve25519
+Unexpected curve25519 key length
+Unexpected curve25519 server public key length
+Unexpected curve25519 server sig length
+Unable to create curve25519 shared secret
+Unable to allocate buffer for K
+SSH-2.0-libssh2_1.11.0
+Unable to verify hostkey signature curve25519
+Unable to send NEWKEYS message curve25519
+Timed out waiting for NEWKEYS curve25519
+Unable to allocate buffer for SHA digest
+ecdh-sha2-nistp256
+Unknown KEX nistp curve type
+ecdh-sha2-nistp384
+ecdh-sha2-nistp521
+Host key data is too short
+Unable to allocate memory for a copy of the host ECDH key
+Unable to initialize hostkey importer ECDH
+Unexpected key length ECDH
+Unexpected ECDH server sig length
+Unable to create ECDH shared secret
+Unable to allocate buffer for ECDH K
+Unable to verify hostkey signature ECDH
+Unable to send NEWKEYS message ECDH
+Timed out waiting for NEWKEYS ECDH
+Unknown SHA digest for EC curve
+diffie-hellman-group-exchange-sha256
+Unable to send Group Exchange Request SHA256
+Timeout waiting for GEX_GROUP reply SHA256
+Unexpected key length DH-SHA256
+Unexpected value DH-SHA256 p
+Unexpected value DH-SHA256 g
+sha algo value is unimplemented
+dh modulus value is too large
+Out of memory error
+Unable to send KEX init message
+Timed out waiting for KEX reply
+Unexpected packet length DH-SHA
+Could not copy host key
+Unable to initialize hostkey importer DH-SHA
+Unable to get DH-SHA f value
+Unable to get DH-SHA h sig
+Unable to allocate buffer for DH-SHA K
+Unable to verify hostkey signature DH-SHA
+Unable to send NEWKEYS message DH-SHA
+Timed out waiting for NEWKEYS DH-SHA
+_libssh2_sha_algo_ctx_init
+kex.c
+diffie-hellman-group16-sha512
+diffie-hellman-group18-sha512
+diffie-hellman-group14-sha256
+diffie-hellman-group14-sha1
+diffie-hellman-group1-sha1
+diffie-hellman-group-exchange-sha1
+Unable to send Group Exchange Request
+Timeout waiting for GEX_GROUP reply
+Unexpected key length DH-SHA1
+Unexpected value DH-SHA1 p
+Unexpected value DH-SHA1 g
+ext-info-c
+Unable to allocate memory for known-hosts collection
+Invalid host information
+Unsupported type of known-host information store
+Failed to parse known_hosts line
+Failed to parse known hosts file
+Failed to open file
+Write failed
+No key type set
+Unable to allocate memory for known host entry
+Unable to allocate memory for host name
+Unknown host name type
+Unable to allocate memory for key
+Unable to allocate memory for base64-encoded key
+Unable to allocate memory for key type
+Unable to allocate memory for comment
+[%s]:%d
+Known-host write buffer too small
+Failed to parse known_hosts line (key too short)
+Failed to parse known_hosts line (unexpected length)
+Failed to parse known_hosts line (unexpectedly long salt)
+Unsupported type of known-host entry
+Unable to allocate memory for base64-encoded host name
+Unable to allocate memory for base64-encoded salt
+|1|%s|%s %s %s %s
+|1|%s|%s %s %s
+|1|%s|%s %s
+%s %s %s %s
+%s %s %s
+%s %s
+hmac-sha2-256
+hmac-sha2-256-etm@openssh.com
+hmac-sha2-512
+hmac-sha2-512-etm@openssh.com
+hmac-sha1
+hmac-sha1-etm@openssh.com
+hmac-sha1-96
+hmac-md5
+hmac-md5-96
+hmac-ripemd160
+hmac-ripemd160@openssh.com
+INTEGRATED-AES-GCM
+Session is NULL, error: %s
+former error forgotten (OOM)
+_libssh2_store_str
+misc.c
+len_stored == len
+_libssh2_store_bignum2_bytes
+Unable to allocate memory for base64 decoding
+Invalid base64
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
+Invalid MAC received
+socket disconnect
+server-sig-algs
+memory for server sign algo
+Packet received for unknown channel
+Packet contains more data than we offered to receive, truncating
+The current receive window is full, data ignored
+Remote sent more data than current window allows, truncating
+exit-status
+exit-signal
+memory for signal name
+forwarded-tcpip
+auth-agent@openssh.com
+Data too short extracting channel
+Data too short extracting window size
+Data too short extracting packet
+Data too short extracting host
+Data too short extracting port
+Data too short extracting shost
+Data too short extracting sport
+Unable to allocate a channel for new connection
+Unable to send channel open confirmation
+Forward not requested
+Unable to send open failure
+unexpected data length
+unexpected sender channel size
+unexpected window size
+unexpected host size
+unexpected port size
+allocate a channel for new connection
+X11 Forward Unavailable
+auth agent
+Auth Agent unavailable
+Unable to allocate memory for PEM parsing
+-----BEGIN OPENSSH PRIVATE KEY-----
+-----END OPENSSH PRIVATE KEY-----
+Error parsing PEM: filedata missing
+Error parsing PEM: OpenSSH header not found
+Error parsing PEM: offset out of bounds
+Error parsing PEM: base 64 data missing
+key too short
+openssh-key-v1
+key auth magic mismatch
+ciphername is missing
+kdfname is missing
+kdf is missing
+bcrypt
+unknown cipher
+invalid format
+Multiple keys are unsupported
+Invalid private key; expect embedded public key
+Private key data not found
+No supported cipher found
+Could not alloc key
+kdf contains unexpected values
+bcrypted without passphrase
+Could not alloc key part
+Could not alloc iv part
+Private key unpack failed (correct password?)
+Unable to allocate memory for decrypted struct
+comment
+Unable to allocate memory for publickey "add" packet
+Unable to send publickey add packet
+Unable to allocate memory for publickey "remove" packet
+remove
+Unable to send publickey remove packet
+Unable to send publickey list packet
+Timeout waiting for response from publickey subsystem
+Invalid publickey subsystem response code
+ListFetch data too short
+Unable to allocate memory for publickey list
+Unable to allocate memory for publickey attributes
+Unexpected publickey subsystem response
+Unable to startup channel
+subsystem
+publickey
+Would block starting publickey subsystem
+Unable to request publickey subsystem
+Unable to allocate a new publickey structure
+version
+Would block sending publickey version packet
+Unable to send publickey version packet
+Need to be called again to complete this
+Would block waiting for response from publickey subsystem
+Public key init data too small
+Unexpected publickey subsystem response, ignoring
+Would block closing channel
+Publickey response too small
+Invalid publickey subsystem response
+Invalid response from publickey subsystem
+Unable to allocate publickey response buffer
+Timeout waiting for publickey subsystem response packet
+status
+unknown
+success
+access denied
+storage exceeded
+version not supported
+key not found
+key not supported
+key already present
+general failure
+request not supported
+Unable to allocate a command buffer for SCP session
+scp -%sf 
+Would block starting up channel
+exec
+Would block requesting SCP startup
+Would block sending initial wakeup
+Would block waiting for SCP response
+Failed reading SCP response
+Failed to get memory 
+Failed to recv file
+Invalid data in SCP response
+Unterminated response from SCP server
+Invalid response from SCP server, too short
+Invalid response from SCP server, malformed mtime
+Invalid response from SCP server, malformed mtime.usec
+Invalid response from SCP server, too short or malformed
+Would block waiting to send SCP ACK
+Invalid response from SCP server
+Invalid response from SCP server, malformed mode
+Invalid response from SCP server, invalid mode
+Invalid response from SCP server, invalid size
+Would block sending SCP ACK
+Unexpected channel close
+scp -%st 
+Unknown error while getting error string
+Would block waiting for response from remote
+SCP failure
+Invalid ACK response from remote
+T%ld 0 %ld 0
+Would block sending time data for SCP file
+Unable to send time data for SCP file
+Would block waiting for response
+Invalid SCP ACK response
+C0%o %lld %s
+Would block send core file data for SCP file
+Unable to send core file data for SCP file
+failed to get memory
+failed to send file
+Unable to allocate memory for local banner
+API timeout expired
+Timed out waiting on socket
+Error waiting on socket
+No method negotiated
+Packet too small
+Invalid descriptor passed to libssh2_poll()
+Bad socket provided
+Failed changing socket's blocking state to non-blocking
+Failed sending banner
+Failed getting banner
+SSH-
+Unable to exchange encryption keys
+ssh-userauth
+Unable to ask for ssh-userauth service
+Failed to get response to ssh-userauth request
+Invalid response received from server
+Error allocating space for remote banner
+too long description
+too long language string
+session not authenticated yet
+sftp_init
+sftp.c
+!session->sftpInit_sftp
+sftp
+Would block to request SFTP subsystem
+Unable to request SFTP subsystem
+Unable to allocate a new SFTP structure
+Would block sending SSH_FXP_INIT
+Unable to send SSH_FXP_INIT
+Would block receiving SSH_FXP_VERSION
+Invalid SSH_FXP_VERSION response
+Timeout waiting for response from SFTP subsystem
+Data too short when extracting extname
+Data too short when extracting extdata
+channel read
+SFTP packet too large
+Invalid SFTP packet size
+Unable to allocate SFTP packet
+Error waiting for SFTP packet
+Out of sync with the world
+Unable to allocate datablock for SFTP packet
+Unable to allocate memory for FXP_OPEN or FXP_OPENDIR packet
+Would block sending FXP_OPEN or FXP_OPENDIR command
+Unable to send FXP_OPEN*
+Would block waiting for status message
+Response too small
+Timeout waiting for status message
+Too small FXP_STATUS
+Too small FXP_HANDLE
+Failed opening remote file
+Unable to allocate new SFTP handle structure
+sftp_read
+rc != LIBSSH2_ERROR_EAGAIN || !filep->data_left
+rc != LIBSSH2_ERROR_EAGAIN || !filep->eof
+malloc fail for FXP_WRITE
+sftp_read() internal error
+SFTP READ error
+Read Packet At Unexpected Offset
+SFTP Protocol badness
+FXP_READ response too big
+SFTP Protocol badness: unrecognised read request response
+Unable to allocate memory for FXP_READDIR packet
+_libssh2_channel_write() failed
+Status message too short
+SFTP Protocol Error
+FXP write packet too short
+FXP write failed
+Unable to allocate memory for FXP_EXTENDED packet
+fsync@openssh.com
+SFTP fsync packet too short
+Error waiting for FXP EXTENDED REPLY
+fsync failed
+Unable to allocate memory for FSTAT/FSETSTAT packet
+Unable to send FXP_FSETSTAT
+Unable to send FXP_FSTAT command
+SFTP fstat packet too short
+Attributes too short in SFTP fstat
+malloc fail for zombie request  ID
+Unable to allocate memory for FXP_CLOSE packet
+Unable to send FXP_CLOSE command
+Packet too short in FXP_CLOSE command
+Error waiting for status message
+sftp_close_handle
+Unable to allocate memory for FXP_REMOVE packet
+Unable to send FXP_REMOVE command
+SFTP unlink packet too short
+Error waiting for FXP STATUS
+Server does not support RENAME
+Unable to allocate memory for FXP_RENAME packet
+Unable to send FXP_RENAME command
+SFTP rename packet too short
+File already exists and SSH_FXP_RENAME_OVERWRITE not specified
+Operation Not Supported
+fstatvfs@openssh.com
+SFTP Protocol Error: short response
+statvfs@openssh.com
+Unable to allocate memory for FXP_MKDIR packet
+SFTP mkdir packet too short
+Unable to allocate memory for FXP_RMDIR packet
+Unable to send FXP_RMDIR command
+SFTP rmdir packet too short
+Unable to allocate memory for FXP_*STAT packet
+Unable to send STAT/LSTAT/SETSTAT command
+SFTP stat packet too short
+Server does not support SYMLINK or READLINK
+Unable to allocate memory for SYMLINK/READLINK/REALPATH packet
+Unable to send SYMLINK/READLINK command
+SFTP symlink packet too short
+Invalid READLINK/REALPATH response, no name entries
+_libssh2_transport_read
+transport.c
+remainbuf >= 0
+numdecrypt >= 0
+Unable to get random bytes for packet padding
+_libssh2_transport_send
+(size_t)total_length <= packet_length + session->local.crypt->blocksize
+decrypt
+(len % blocksize) == 0
+Missing userauth banner
+sk-ecdsa-sha2-nistp256-cert-v01@openssh.com
+sk-ssh-ed25519-cert-v01@openssh.com
+Invalid public key, too short
+Invalid public key
+Unable to allocate memory for public key data
+Out of memory
+ssh-connection
+Unable to send userauth-publickey request
+Waiting for USERAUTH response
+Username/PublicKey combination invalid
+Unable to allocate memory for userauth-publickey signed data
+Callback returned error
+Failed allocating additional space for userauth-publickey packet
+Would block requesting userauth list
+Waiting for publickey USERAUTH response
+Invalid signature for supplied public key, or bad username/public key combination
+Unable to extract public key from private key.
+Invalid data in public and private key.
+Unable to allocate memory for userauth_list
+Unable to send userauth-none request
+Failed getting response
+Unexpected userauth banner size
+Unable to allocate memory for userauth_banner
+No error
+Unexpected userauth list size
+Unable to allocate memory for userauth-password request
+Would block writing password request
+Unable to send userauth-password request
+Waiting for password response
+Authentication failed (username/password)
+Password expired, and callback failed
+Unable to allocate memory for userauth password change request
+Would block waiting
+Unable to send userauth password-change request
+Authentication failed
+hostbased
+Failed allocating additional space for userauth-hostbased packet
+Unable to send userauth-hostbased request
+Auth failed
+Unable to open public key file
+Invalid data in public key file
+Unable to read public key from file
+Missing public key data
+Invalid public key data
+Invalid key data, not base64 encoded
+No handler for specified private key
+Unable to initialize private key from file
+Unable to allocate filtered algs
+No signing signature matched
+Unable to initialize private key from memory
+Unable to allocate memory for keyboard-interactive authentication
+keyboard-interactive
+Unable to send keyboard-interactive request
+Waiting for keyboard USERAUTH response
+Authentication failed (keyboard-interactive)
+Unable to allocate memory for keyboard-interactive response packet
+Unable to send userauth-keyboard-interactive request
+userauth keyboard data buffer too small to get length
+Unable to decode keyboard-interactive 'name' request field
+Unable to decode keyboard-interactive 'instruction' request field
+Unable to decode keyboard-interactive 'language tag' request field
+Unable to decode keyboard-interactive number of keyboard prompts
+Too many replies for keyboard-interactive prompts
+Unable to allocate memory for keyboard-interactive prompts array
+Unable to allocate memory for keyboard-interactive responses array
+Unable to decode keyboard-interactive prompt message
+Unable to decode user auth keyboard prompt echo
+1.11.0
+_BIO_ctrl
+_BIO_free
+_BIO_new_file
+_BIO_new_mem_buf
+_BN_CTX_free
+_BN_CTX_new
+_BN_bin2bn
+_BN_bn2bin
+_BN_clear_free
+_BN_div
+_BN_mod_exp
+_BN_new
+_BN_num_bits
+_BN_rand
+_BN_set_word
+_BN_sub
+_BN_value_one
+_DSA_SIG_free
+_DSA_SIG_get0
+_DSA_SIG_new
+_DSA_SIG_set0
+_DSA_do_sign
+_DSA_do_verify
+_DSA_free
+_DSA_get0_key
+_DSA_get0_pqg
+_DSA_new
+_DSA_set0_key
+_DSA_set0_pqg
+_ECDH_compute_key
+_ECDSA_SIG_free
+_ECDSA_SIG_get0
+_ECDSA_SIG_new
+_ECDSA_SIG_set0
+_ECDSA_do_sign
+_ECDSA_do_verify
+_EC_GROUP_get_curve_name
+_EC_GROUP_get_degree
+_EC_KEY_free
+_EC_KEY_generate_key
+_EC_KEY_get0_group
+_EC_KEY_get0_public_key
+_EC_KEY_new_by_curve_name
+_EC_KEY_set_private_key
+_EC_KEY_set_public_key
+_EC_POINT_free
+_EC_POINT_new
+_EC_POINT_oct2point
+_EC_POINT_point2oct
+_ENGINE_load_builtin_engines
+_ENGINE_register_all_complete
+_ERR_get_error
+_EVP_CIPHER_CTX_ctrl
+_EVP_CIPHER_CTX_free
+_EVP_CIPHER_CTX_new
+_EVP_Cipher
+_EVP_CipherInit
+_EVP_DigestFinal
+_EVP_DigestInit
+_EVP_DigestSign
+_EVP_DigestSignInit
+_EVP_DigestUpdate
+_EVP_DigestVerify
+_EVP_DigestVerifyInit
+_EVP_MD_CTX_free
+_EVP_MD_CTX_new
+_EVP_PKEY_CTX_free
+_EVP_PKEY_CTX_new
+_EVP_PKEY_CTX_new_id
+_EVP_PKEY_derive
+_EVP_PKEY_derive_init
+_EVP_PKEY_derive_set_peer
+_EVP_PKEY_free
+_EVP_PKEY_get1_DSA
+_EVP_PKEY_get1_EC_KEY
+_EVP_PKEY_get1_RSA
+_EVP_PKEY_get_id
+_EVP_PKEY_get_raw_private_key
+_EVP_PKEY_get_raw_public_key
+_EVP_PKEY_keygen
+_EVP_PKEY_keygen_init
+_EVP_PKEY_new
+_EVP_PKEY_new_raw_private_key
+_EVP_PKEY_new_raw_public_key
+_EVP_PKEY_set1_DSA
+_EVP_PKEY_set1_EC_KEY
+_EVP_PKEY_set1_RSA
+_EVP_aes_128_gcm
+_EVP_aes_256_gcm
+_EVP_get_digestbyname
+_EVP_md5
+_EVP_ripemd160
+_EVP_sha1
+_EVP_sha256
+_EVP_sha512
+_HMAC_CTX_free
+_HMAC_CTX_new
+_HMAC_Final
+_HMAC_Init_ex
+_HMAC_Update
+_PEM_read_bio_DSAPrivateKey
+_PEM_read_bio_ECPrivateKey
+_PEM_read_bio_PrivateKey
+_PEM_read_bio_RSAPrivateKey
+_RAND_bytes
+_RSA_free
+_RSA_get0_factors
+_RSA_get0_key
+_RSA_new
+_RSA_set0_crt_params
+_RSA_set0_factors
+_RSA_set0_key
+_RSA_sign
+_RSA_size
+_RSA_verify
+__DefaultRuneLocale
+___assert_rtn
+___chkstk_darwin
+___darwin_check_fd_set_overflow
+___error
+___maskrune
+___memcpy_chk
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+_bzero
+_calloc
+_close
+_connect
+_deflate
+_deflateEnd
+_deflateInit_
+_difftime
+_fclose
+_fcntl
+_feof
+_fgets
+_fopen
+_fprintf
+_fread
+_free
+_fwrite
+_getenv
+_gettimeofday
+_inflate
+_inflateEnd
+_inflateInit_
+_malloc
+_memchr
+_memcmp
+_memcpy
+_memmove
+_memset_s
+_realloc
+_recv
+_rewind
+_select
+_send
+_snprintf
+_socket
+_strchr
+_strcmp
+_strlen
+_strncmp
+_strncpy
+_strrchr
+_strtol
+_strtoll
+_time
+_EVP_aes_256_ctr
+_EVP_aes_192_ctr
+_EVP_aes_128_ctr
+_EVP_aes_256_cbc
+_EVP_aes_192_cbc
+_EVP_aes_128_cbc
+_EVP_bf_cbc
+_EVP_rc4
+_EVP_cast5_cbc
+_EVP_des_ede3_cbc
+_libssh2_
+connect
+disconnect
+gfree
+mget_identity
+sinit
+list_identities
+userauth
+_path
+et_identity_path
+agent_
+exit
+free
+hostkey_
+init
+trace
+userauth_
+nner_set
+se64_decode
+close
+direct_
+get_exit_s
+handle_extended_data
+open_ex
+process_startup
+x11_req_ex
+streamlocal_ex
+tcpip_ex
+lush_ex
+orward_
+accept
+cancel
+listen_ex
+ignal
+tatus
+ad_ex
+ceive_window_adjust
+quest_
+auth_agent
+pty_
+size_ex
+nd_eof
+_blocking
+env_ex
+ignal_ex
+closed
+ait_
+indow_
+rite_ex
+read_ex
+write_ex
+hannel_
+rypt
+_methods
+o_engine
+hash
+methods
+config
+send
+eepalive_
+nownhost_
+check
+read
+write
+file
+line
+_channel_read
+ublickey_
+add_ex
+list_f
+remove_ex
+shutdown
+etch
+recv
+ession_
+ftp_
+ign_sk
+abstract
+callback_set
+disconnect_ex
+get_
+init_ex
+last_err
+method
+anner_
+lock_directions
+blocking
+read_timeout
+timeout
+andshake
+ostkey
+_pref
+last_error
+tartup
+upported_algs
+close_handle
+dtor
+get_channel
+mkdir_ex
+tell
+unlink_ex
+dir_ex
+name_ex
+mdir_ex
+hutdown
+ymlink_ex
+_sethandler
+authenticated
+banner
+hostbased_fromfile_ex
+keyboard_interactive_ex
+list
+assword_ex
+ublickey
+file_ex
+memory
+from
+h`````
+$p((DX
+4D,H@ H@hl
+_libssh2_agent_connect
+_libssh2_agent_disconnect
+_libssh2_agent_free
+_libssh2_agent_get_identity
+_libssh2_agent_get_identity_path
+_libssh2_agent_init
+_libssh2_agent_list_identities
+_libssh2_agent_set_identity_path
+_libssh2_agent_sign
+_libssh2_agent_userauth
+_libssh2_banner_set
+_libssh2_base64_decode
+_libssh2_channel_close
+_libssh2_channel_direct_streamlocal_ex
+_libssh2_channel_direct_tcpip_ex
+_libssh2_channel_eof
+_libssh2_channel_flush_ex
+_libssh2_channel_forward_accept
+_libssh2_channel_forward_cancel
+_libssh2_channel_forward_listen_ex
+_libssh2_channel_get_exit_signal
+_libssh2_channel_get_exit_status
+_libssh2_channel_handle_extended_data
+_libssh2_channel_handle_extended_data2
+_libssh2_channel_open_ex
+_libssh2_channel_process_startup
+_libssh2_channel_read_ex
+_libssh2_channel_receive_window_adjust
+_libssh2_channel_receive_window_adjust2
+_libssh2_channel_request_auth_agent
+_libssh2_channel_request_pty_ex
+_libssh2_channel_request_pty_size_ex
+_libssh2_channel_send_eof
+_libssh2_channel_set_blocking
+_libssh2_channel_setenv_ex
+_libssh2_channel_signal_ex
+_libssh2_channel_wait_closed
+_libssh2_channel_wait_eof
+_libssh2_channel_window_read_ex
+_libssh2_channel_window_write_ex
+_libssh2_channel_write_ex
+_libssh2_channel_x11_req_ex
+_libssh2_crypt_methods
+_libssh2_crypto_engine
+_libssh2_exit
+_libssh2_free
+_libssh2_hostkey_hash
+_libssh2_hostkey_methods
+_libssh2_init
+_libssh2_keepalive_config
+_libssh2_keepalive_send
+_libssh2_knownhost_add
+_libssh2_knownhost_addc
+_libssh2_knownhost_check
+_libssh2_knownhost_checkp
+_libssh2_knownhost_del
+_libssh2_knownhost_free
+_libssh2_knownhost_get
+_libssh2_knownhost_init
+_libssh2_knownhost_readfile
+_libssh2_knownhost_readline
+_libssh2_knownhost_writefile
+_libssh2_knownhost_writeline
+_libssh2_poll
+_libssh2_poll_channel_read
+_libssh2_publickey_add_ex
+_libssh2_publickey_init
+_libssh2_publickey_list_fetch
+_libssh2_publickey_list_free
+_libssh2_publickey_remove_ex
+_libssh2_publickey_shutdown
+_libssh2_scp_recv
+_libssh2_scp_recv2
+_libssh2_scp_send64
+_libssh2_scp_send_ex
+_libssh2_session_abstract
+_libssh2_session_banner_get
+_libssh2_session_banner_set
+_libssh2_session_block_directions
+_libssh2_session_callback_set
+_libssh2_session_disconnect_ex
+_libssh2_session_flag
+_libssh2_session_free
+_libssh2_session_get_blocking
+_libssh2_session_get_read_timeout
+_libssh2_session_get_timeout
+_libssh2_session_handshake
+_libssh2_session_hostkey
+_libssh2_session_init_ex
+_libssh2_session_last_errno
+_libssh2_session_last_error
+_libssh2_session_method_pref
+_libssh2_session_methods
+_libssh2_session_set_blocking
+_libssh2_session_set_last_error
+_libssh2_session_set_read_timeout
+_libssh2_session_set_timeout
+_libssh2_session_startup
+_libssh2_session_supported_algs
+_libssh2_sftp_close_handle
+_libssh2_sftp_dtor
+_libssh2_sftp_fstat_ex
+_libssh2_sftp_fstatvfs
+_libssh2_sftp_fsync
+_libssh2_sftp_get_channel
+_libssh2_sftp_init
+_libssh2_sftp_last_error
+_libssh2_sftp_mkdir_ex
+_libssh2_sftp_open_ex
+_libssh2_sftp_open_ex_r
+_libssh2_sftp_read
+_libssh2_sftp_readdir_ex
+_libssh2_sftp_rename_ex
+_libssh2_sftp_rmdir_ex
+_libssh2_sftp_seek
+_libssh2_sftp_seek64
+_libssh2_sftp_shutdown
+_libssh2_sftp_stat_ex
+_libssh2_sftp_statvfs
+_libssh2_sftp_symlink_ex
+_libssh2_sftp_tell
+_libssh2_sftp_tell64
+_libssh2_sftp_unlink_ex
+_libssh2_sftp_write
+_libssh2_sign_sk
+_libssh2_trace
+_libssh2_trace_sethandler
+_libssh2_userauth_authenticated
+_libssh2_userauth_banner
+_libssh2_userauth_hostbased_fromfile_ex
+_libssh2_userauth_keyboard_interactive_ex
+_libssh2_userauth_list
+_libssh2_userauth_password_ex
+_libssh2_userauth_publickey
+_libssh2_userauth_publickey_fromfile_ex
+_libssh2_userauth_publickey_frommemory
+_libssh2_userauth_publickey_sk
+_libssh2_version
+radr://5614542
+libssh2.1.dylib
+^<k-
+G(|$
+;Go.80
+1jypN
+>m)S>
+lcNu
+7*I\
+>oiL
+(qv*1
+b7E;
+^$3v
+y?4f8
+3{qBG
+.8/a
+jW?8
+jT. 
+T"Dq
+P&3%
+1X,&
+vtz'
+A;>~
+subject.CN

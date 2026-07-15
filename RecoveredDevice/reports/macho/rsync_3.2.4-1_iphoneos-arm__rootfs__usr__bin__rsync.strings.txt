@@ -1,0 +1,4079 @@
+__PAGEZERO
+__TEXT
+__text
+__stubs
+__const
+__cstring
+__unwind_info
+__eh_frame
+__DATA_CONST
+__got
+__DATA
+__data
+__common
+__bss
+__LINKEDIT
+/usr/lib/dyld
+@rpath/libiosexec.1.dylib
+/usr/lib/libz.1.dylib
+/usr/lib/libpopt.0.dylib
+/usr/lib/libiconv.2.dylib
+/usr/lib/liblz4.1.dylib
+/usr/lib/libzstd.1.dylib
+/usr/lib/libxxhash.0.dylib
+/usr/lib/libcrypto.3.dylib
+/usr/lib/libSystem.B.dylib
+/usr/lib/libcharset.1.dylib
+/usr/lib
+?)@q
+Th:1
+A(1X
+?k88v
+!@q8
+o@y?
+?!@q
+k@y)
+?!@qa
+T)/@y*
+**J}@
+k@y(+
+T(/@y
+4)+@y)
+)/@y*1
+U\$0
+)*)}@
+R#>$P
+-@yl1L
+A8$0
+i~$0
+j~$P
+`{,Xc%$P
+7U40
++1H)j
+Z@9H
+.@y*1L
+b*X)
+ka@9k
+T<}@
+*@yH
+)@y)
+-@yI
+.@yJy
+Ra$$
+Th:@
+ka@9
+*@yJ
+**?}
++*?}
+7y>@
+T+}@
+)a@9
++*X)
+-@yK1L
+e@9M
++*k}@
+G)i2@
+.@y?
+*@y(
+.@yj
+H~/X
+Iki8?
+hks8
+QJKj8_
+RJk)8
+RIk(8_k48V
+-@8?
+RIk(8_
+Hkh8
+0Xb~@
+RAb#0
+r)}*
+#D#P
+h.@y
+!'#P
+AF#0
+c #P
+45s#
+4ur#p
+)o#0
+*o#P
+`*@y
+4h*@y
+R6`+
+R*i(8
+?i(8
+h*@y
+Lii8k
+RIT/
+RIO/
+RiN/
+i.@y_y
+1@q`
+j^@9H
+)-#P
+*-#0
+4:!#
+h9+_/
+iv8_
+)eC9
+i.@yi
+(1/X
+!@q!
+TH5/
+i.@y*1L
+*Xci"P
+(_A8
+b{"p
+QhHz8
+QhJh8
+H(@y
+THX@9
+J48{
+Rhj:8
+ak"p
+ak"P
+4@J"
+4hB@
+CC9X
+?K68
+R!A"0
+?k(8
+q*e"P
++e"0
++@qA
+?1@q`
+@7?u
+*iw.P
+)@qA
+!@q9
+!@q(
+(f.XH
+7H/@y
+TJ/@yK
+4k[.
+@yJ/@yI
+].XI
+\.XI
+1@q@
+@7J/@yI
+TJN.
+)ac9?
+TI/@y)
+TH/@y
+4I/@y)
+Jac9_
+I/@y
+(*I/@y*1
+4w~@
+K)}@
+j68>
+J/@yK1L
+I/@y*1
++-@yl1
+!Z!0
+H+@y
+jih8)
+Tav!
+ae!0
+3jf-
+Th:D
+aG!P
+!F!P
+aX!0
+AC!P
+Ao!P
+a3!0
+a !P
+Ja@9J
+Ja@9j
+Ka@9
+i*@y)
+(`@9
+((@y
+T0d@9
+Thh81
+T(d@9H
+Q'X)
+6u*@y
+(8+0
+Th2@
+6'X)
+R7e,
+~,X_
+TK1@
+Hx,X
+!@qa
+(v,XH
+In,X 
+5(@yB
+ThN@
+.@yh
+)@q 
+AQ P
+BN 0
+?)@q!
+4i.C
+^@9(
+4iJ@
+R@9_
+^@9)
+4hN@
+4hV@
+_!@q
+j.@y
+*{U,
+@yi*@y(
+jR@9_
+4i^@9
+4c*@yh
+c*@y
+i.@y
+ 8sb
+h*@yi
+(*i.@y*1
+i.@y*1
+h[@9
+Ag,X
+R+1@
+ a+X$
+ (@y
+A8**
+.@y;
+v%X)
+.@yi
+l%X)
+.@y*1
+s+XH9
+.@y(
+'7h2
+*@yh
+Z@9(
+4(=+
+TH)+
+TH#+
+4H[@9
+C+@y
+hB*Xh
+b@9m
+.@yo
+4(+@y
+T(/@yh
+h>*X
+7hNC
+-@y)
+*l}+
+q$)Az
+07H_
+R([)
+%G)Z
+b@9I
+(+@)
+TK}@
+4"}@
+K"}@
+I`*X
+q4>)
+ThW*
+.@yH
+Z@9UF)
+b@9(
+Z@9h
+R@9[
+6K.*
+*@yb?
+)V#X)
+*@y)
+p<#X
+h=#X
+!H))
+h#%X
+jyhx)
+jii8
+ e)X
+/@y)
+)!]9?
+k.(X
+2]9(
+,@yh
+'Pi:}
+T_#@
++yhxJ
+*Qv9j
+R*Q69
+()!0
+TiH(
+h.@yh
+7(3(
+RXs'
+h+@y
+Th/@y
+h/@yj
+hI'Xi
+Th/@yh
+qZP'
+h/@y
+Rij(8
+QjJj8_
+TjJi8_
+RhJ 8
+RMyi
+(X<yt
+I7!X)
+(*#X
+4)SWJ
+ii8J
+7JK&
+k(F&
+B@9i
+ij8)
+J'J*
+iy X)
+Ji8T
+Ji8_
+="XC
+('@)
+jj8K
+" X)
+Ts=%
+?K:8
++ih8
+Rhj78
+6h'B)`
+Ii88
+H_A8
+"$9S
+j38s
+JIi8
+R*i68
+-kl8
+hk8c=
+Mik8
+T_!@q
+T_A@qA
+h@ X
+RHi;8)qD
+?i!8
+HI48
+%@)?
+1 X?
+Qv9i
+k8l}
+*ihx
+K*i(x
++#Xa
+4Ur!
+f$Xh
+y(~#
+9X{<
+"X~T
+Ti*#
+Q?I(8
+ThN#
+J(8V
+4tU"
+6(Q"
+4Hf 
+qJO)
+H9"X
+QTO(
+qUO6
+5H/"
+(-"X
+Th{z
+4I_"
++ih8J
+*JA+
+`l"XA
+7j"X
+Wh"X
+?A@q!
+)K"X5Yh
+)Q@9
++@))
+`$!X
+1@q 
+QjJi8_
+y9t8 
+T3[ 
+Rhj x
+H-@y
+!@qA&
+-@y*1
+C9a:
+))@y)
+5*(@yJ
+KQv9k
+RKQ69
+RjJ(8`
+4*}@
+7)s@
+R(w@
+T`B(
+R({@
++@ya
++@y(
+T+i(x
+6 i(|+<
+`n i
+!@9(
+*{hx)
+@9h|
+{hx)
+zhx)
+(%@)
+5@kF
+T@kF
+6hsA
+ThsA
+4@kF
+TjsA
+7hsA
+ %@)@
+%@8?
+QiJi8?
+Rij 8
+j 8(
+5H{G
+y@s@
+,ij8k
+4(iD
+4h~@
+(#@9
+y{x)
+7i"@
+*hi)
+*ii(
+5j:@
+*-@yj
+ytx)
+kh8i
+Q6}@
+4({x
+*({8
+!Aj)
+AAjh
+JIh8
+Sk!A*
+TKih8
+4b~@
+I(8?!@q
+i+8k
+#@9H
+K-@yk
+Y@9H
+Ht8H
+8i*8I
+cv9h
+av9H
+Kik8
+kY@9
+-@y)y
+m-@y
+Tm/@y
+i/@y
+,@yj
+.@yK1
+i/@y*1
+.@yl1
+,@y*1
+*-@y
+,@y+1
+*-@yK 
+M-@y
+j88h
+`jx8(
+j;8h
+`j{8(
+T*A@
+[zl$
+T(}H
+jh8)
+kh8)
+()@)
+Jkh8)
+@)I!
+)@z!
+hjv8
+hi8)
+2@y(
+*+xi
+R+A(
+?I*8j
+@9_5
+SH[h
+i*@y?
+(@yx
+w"A)
+JJ+ih8J
+1@)i
+@9)!
+@9)A
+@9)a
+@9J!
+@9JA
+@9Ja
+%@9k!
+)@9kA
+-@9ka
+mia8
+-@)j
+T)@"
+T`.@
+iN@8
+S@9*
+,@@9l
+T.4A)
+=`N@
+=`R@
+@yh|
+"@9hJ
+9(H@9
+S*D@9?
+hB@9
+iF@9
+iJ@9
+iN@9
+aB@9
+6aF@9
+6aJ@9
+6aN@9
+J@9k
+D@9?
+J@9?
+@@9)@@9
+D@9)D@9
+H@9)H@9
+L@9)L@9
+4uV@
+ho@8
+Xwb@
+ *)}
+T*#@
+4*!@
+T7'@
+G)*a
+[@y_
+rJ}+
+y))@
+rn}.
+68iz
+T(K5
+48)_
+:8)^
+5hJt8
+Lii8
+j48[
+@9h'
+5HC@
+!@qT
+*mIm8mj)8)
+I88!
+6HK<
+@8H*
+.@8J
+@9*'
+)kb!Jz
+hF]9h
+F]9H
+KJ}@
+X(-@)
+,)A)
+4A)%
+k!@9l
+Th"@
+pppp
+(p6p( 
+*3<<AJ<<<S<<\<en
+>Qdks
+&,2Ze.
+2=Gh
+.7@IR
+6'42<0:8)c31/E6
+K?=;8
+QUIT
+UNKNOWN
+"'--) 
+UNDETERMINED
+FILE_STRUCT_LEN=%d, EXTRA_LEN=%d
+flist.c
+change_dir %s failed
+skipping overly long name: %s
+symlink has no referent: %s
+file has vanished: %s
+readlink_stat(%s) failed
+skipping file with bogus (zero) st_mode: %s
+skipping directory %s
+[%s] skipping mount-point dir %s
+[%s] make_file(%s,*,%d)
+make_file
+failed to get device size via seek: %s
+failed to seek device back to start: %s
+send_extra_file_list
+[%s] flist_eof=1
+building file list
+sending incremental file list
+send_file_list
+found ".." dir in relative path: %s
+link_stat %s failed
+send_file_list done
+receiving file list
+receiving incremental file list
+recv_file_list
+Invalid flist flag: %x
+ABORTING due to invalid path from sender: %s/%s
+recv_file_name(%s)
+<NULL>
+received %d names
+recv_file_list done
+[%s] Invalid dir index: %d (%d - %d)
+[%s] receiving flist for dir %d
+get_dirlist
+copying unsafe symlink "%s" -> "%s"
+/rsyncd-munged/
+%s has vanished: %s
+directory
+FATAL I/O ERROR: dying to avoid a --delete-%s issue with a pre-3.0.7 receiver.
+delay
+during
+%s ... 
+[%s] expand file_list pointer array to %s bytes, did%s move
+ not
+skipping symlink with 0-length value: %s
+[%s] cannot convert filename: %s (%s)
+[%s] cannot convert symlink data for: %s (%s)
+[%s] #%d hard-links #%d (%sabbrev)
+[%s] dev:inode for #%d is %s:%s
+send_implied_dirs
+start == fname
+relnamecache *
+opendir %s failed
+filename overflows max-path len by %u: %s/%s
+cannot send file with empty name in %s
+readdir(%s)
+%d file%sto consider
+done
+overflow: xflags=0x%x l1=%d l2=%d lastname=%s [%s]
+recv_file_entry
+ABORTING due to unsafe pathname from sender: %s
+hard-link reference out of range: %d (%d)
+overflow: linkname_len=%d
+Offset underflow: file-length is negative
+ %d files...
+removing duplicate name %s from file list (%d)
+[%s] flist start=%d, used=%d, low=%d, high=%d
+ uid=%u
+ gid=%s%u%s
+[%s] i=%d %s %s%s%s%s mode=0%o len=%s%s%s flags=%x
+msg checking via isprint() (iconv_open("%s", "%s") errno: %d)
+msg checking charset: %s
+UTF-8
+iconv_open("%s", "%s") failed
+rsync.c
+[%s] charset: %s
+[LOCALE]
+unexpected error from iconv()
+rsync
+protected args:
+Invalid file index: %d (%d - %d) [%s]
+Invalid dir index: %d (%d - %d) [%s]
+read_ndx_and_attrs
+received request to transfer non-regular file: %d [%s]
+stat %s failed
+set uid of %s from %u to %u
+set gid of %s from %u to %u
+%s %s failed
+chown
+chgrp
+uid 4294967295 (-1) is impossible to set on %s
+gid 4294967295 (-1) is impossible to set on %s
+failed to set times on %s
+failed to set permissions on %s
+%s is uptodate
+finishing %s
+renaming %s to %s
+%s %s -> "%s"
+copy
+rename
+rename %s -> "%s"
+File-list index %d not in %d - %d (%s) [%s]
+server
+client
+sender
+generator
+receiver
+Receiver
+./ifuncs.h
+symlink %s -> "%s" failed
+mknod %s failed
+rename %s -> "%s" failed
+check_for_finished_files.1
+check_for_finished_files
+generator.c
+file->flags & FLAG_HLINKED
+check_for_finished_files.2
+generator starting pid=%d
+delta-transmission %s
+disabled for local transfer or --whole-file
+enabled
+generate_files phase=%d
+Deletions stopped due to --max-delete limit (%d skipped)
+generate_files finished
+recv_generator(%s,%d)
+ERROR: daemon refused to receive %s "%s"
+file
+WARNING: parent dir is absent in the file list: %s
+recv_generator: mkdir %s failed
+not creating new %s "%s"
+ (type change)
+ (sum change)
+ (file change)
+ (attr change)
+ (uptodate)
+%s exists%s
+*** Skipping any contents from this failed directory ***
+failed to modify permissions on %s
+ignoring unsafe symlink "%s" -> "%s"
+%s -> %s
+mknod(%s, 0%o, [%ld,%ld])
+skipping non-regular file "%s"
+%s is over max-size
+%s is under min-size
+%s is newer
+fuzzy basis selected for %s: %s
+recv_generator: failed to stat %s
+failed to open %s, continuing
+unlink %s
+open %s
+gen mapped %s of size %s
+generating and sending sums for %d
+WARNING: file is too large for checksum sending: %s
+backed up %s to %s
+%-*s %s
+*missing
+ -> 
+%s %*s %s%*s%*s %s%s%s
+internal: try_dests_non() called with invalid mode (%o)
+failed to hard-link %s with %s
+%s%s is uptodate
+%s%s
+ is uptodate
+copy_file %s => %s
+fuzzy size/modtime match for %s
+fuzzy distance for %s = %d.%05d
+chunk[%s] offset=%s len=%ld sum1=%08lx
+count=%s rem=%ld blength=%ld s2length=%d flength=%s
+touch_up_dirs: %s (%d)
+deleting in %s
+                    
+delete_in_dir(%s)
+IO error encountered -- skipping file deletion
+cannot delete mount point: %s
+%x %s%c
+flush of delete-delay buffer
+deldelay
+NOTE: Unable to create delete-delay temp file%s.
+ -- switching to --delete-after
+ERROR: unexpected EOF in delete-delay file.
+reading delete-delay file
+ERROR: invalid data in delete-delay file.
+ERROR: filename too long in delete-delay file.
+temporary filename too long: %s
+mkstemp %s failed
+recv_files(%d) starting
+recv_files phase=%d
+recv_files(%s)
+attempt to hack rsync failed.
+receiver.c
+got transfer request in phase 2 [%s]
+(Skipping batched update for%s "%s")
+ resend of
+invalid basis_dir index: %d.
+fstat %s failed
+recv_files: %s is a directory
+open %s failed
+close failed on %s
+Unable to create partial-dir for %s -- discarding %s.
+completed file
+partial file
+discarded
+put into partial-dir
+retained
+ERROR
+WARNING
+ (may try again)
+ (will try again)
+%s: %s failed verification -- update %s%s.
+recv_files finished
+no_batched_update
+(No batched update for%s "%s")
+rename failed for %s (from %s)
+recv mapped %s of size %s
+lseek of %s returned %s, not %s
+data recv %d at %s
+chunk[%d] of size %ld at %s offset=%s%s
+ (seek)
+write failed on %s
+ftruncate failed on %s
+fsync failed on %s
+got file_sum
+[%s] _exit_cleanup(code=%d, file=%s, line=%d): entered
+[%s] _exit_cleanup(code=%d, file=%s, line=%d): about to call exit(%d)%s
+ (DRY RUN)
+[%s] sending MSG_ERROR_EXIT with exit_code %d
+successful_send
+re-lstat
+ERROR: Skipping sender remove for changed file: %s
+remove
+sender file already removed: %s
+sender failed to %s %s
+sender removed %s
+send_files starting
+send_files phase=%d
+send_files(%d, %s%s%s)
+sender.c
+send_files failed to open %s
+fstat failed
+attempt to copy device contents without --copy-devices
+skipped diminished file: %s
+send_files mapped %s%s%s of size %s
+calling match_sums %s%s%s
+read errors mapping %s
+sender finished %s%s%s
+send files finished
+count=%s n=%ld rem=%ld
+chunk[%d] len=%d offset=%s sum1=%08x
+ [global CVS]
+ [daemon]
+[%s] pushing local filters for %s
+exclude.c
+[%s] pushing mergelist #%d%s
+cannot add local filter rules in long-named directory: %s
+[%s] popping local filters
+[%s] popping mergelist #%d%s
+[%s] freeing parent_dirscan filters of mergelist #%d%s
+change_local_filter_dir
+dir_depth < MAXPATHLEN/2+1
+discarding over-long filter: %.*s
+[%s] clearing filter list%s
+.cvsignore
+[%s] parse_filter_file(%s,%x,%x)%s
+ [not found]
+failed to open %sclude file %s
+discarding over-long filter: %s...
+recv_rules
+[%s] performing parent_dirscan for mergelist #%d%s
+[%s] completed parent_dirscan for mergelist #%d%s
+show
+risk
+protect
+xattr
+[%s] %sing %s %s because of pattern %s%s%s
+clear
+dir-merge
+exclude
+hide
+include
+merge
+Unknown filter rule: `%s'
+invalid modifier '%c' at position %d in filter rule: %s
+specified-side merge file contains specified-side filter: %s
+'!' rule has trailing characters: %s
+unexpected end of filter rule: %s
+[%s] deactivating mergelist #%d%s
+ -- CAUTION: trailing whitespace!
+[%s] add_rule(%s%.*s%s)%s%s
+/***
+ [per-dir %s]
+add_rule
+[%s] activating mergelist #%d%s
+merge-file name overflows: %s
+HOME
+CVSIGNORE
+filter rules are too modern for remote rsync.
+abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789,.-_=+@/
+"%s" 
+ (%d args)
+set modtime, atime of %s to (%ld) %s, (%ld) %s
+write %s
+read %s
+.rsync
+%03d
+renaming %s to %s because of text busy
+util1.c
+ %s/
+glob_expand_module
+getcwd()
+[%s] change_dir(%s)
+ (in 
+"%s%s%s"%s%s%s
+full_fname
+%4d/%02d/%02d %02d:%02d:%02d
+timestring
+len > 0
+orig
+expand_item_list
+[%s] expand %s to %s bytes, did%s move
+[%s] exceeded --max-alloc=%s setting (file=%s, line=%d)
+util2.c
+my_alloc caller
+sum_as_hex
+sum_len*2 < (int)sizeof buf
+[%s] out of memory: %s (file=%s, line=%d)
+[%s] buffer overflow: %s (file=%s, line=%d)
+RSYNC_SHELL
+main.c
+file list sent
+client_run waiting on %d
+client_run2 waiting on %d
+DISPLAY
+main
+server_sender starting pid=%d
+ERROR: module is write only
+ERROR: --remove-%s-files cannot be used with a read-only module
+source
+sent
+ERROR: do_server_sender called without args
+change_dir#3 %s failed
+server_recv(%d) starting pid=%d
+ERROR: module is read only
+change_dir#4 %s failed
+server_recv: recv_file_list error
+Your options have been rejected by the server.
+[%s] copy_as=%s
+Invalid copy-as user: %s
+Invalid copy-as group: %s
+getpwuid failed
+setgid failed
+setgroups failed
+initgroups failed
+setuid failed
+Invalid packet at end of run (%d) [%s]
+waitpid
+Number of files
+Number of created files
+Number of deleted files
+Number of regular files transferred: %s
+Total file size: %s bytes
+Total transferred file size: %s bytes
+Literal data: %s bytes
+Matched data: %s bytes
+File list size: %s
+File list generation time: %s seconds
+File list transfer time: %s seconds
+Total bytes sent: %s
+Total bytes received: %s
+sent %s bytes  received %s bytes  %s bytes/sec
+total size is %s  speedup is %s%s
+ (BATCH ONLY)
+link
+special
+%s%s: %s
+%s: %s%s
+get_local_name count=%d %s
+ERROR: daemon has excluded destination "%s"
+created %d director%s for %s
+change_dir#1 %s failed
+ERROR: destination must be a directory when copying more than 1 file
+ERROR: cannot overwrite non-directory with a directory
+ERROR: cannot stat destination %s
+ERROR: destination path is not a directory
+mkdir %s failed
+created directory %s
+change_dir#2 %s failed
+%s arg does not exist: %s
+%s arg is not a dir: %s
+pipe failed in do_recv
+The backup-dir is not a directory: %s
+Failed to stat %s: %s
+(new) backup_dir is %s
+backup_dir is %s
+The temp-dir is not a directory: %s
+The temp-dir does not exist: %s
+Failed to stat temp-dir %s: %s
+fork failed in do_recv
+Invalid packet at end of run [%s]
+The source and destination cannot both be remote.
+--files-from hostname is not the same as the transfer hostname
+--files-from cannot be remote when the transfer is local
+remote destination is not allowed with --read-batch
+Empty source arg specified.
+Unexpected remote arg: %s
+Unexpected local arg: %s
+If arg is a remote file/dir, prefix it with a colon (:).
+All source args must come from the same machine.
+All source args must use the same hostspec format.
+All source args must use the same port number.
+The --password-file option may only be used when accessing an rsync daemon.
+The --contimeout option may only be used when connecting to an rsync daemon.
+cmd=%s machine=%s user=%s path=%s
+RSYNC_PORT
+RSYNC_RSH
+Missing trailing-%c in remote-shell command.
+remsh
+--server
+--daemon
+internal: args[] overflowed in do_cmd()
+cmd[%d]=%s 
+pipe
+checksum
+xxh128
+xxh3
+xxh64
+xxhash
+none
+auto
+unknown checksum name: %s
+checksum.c
+%s%s checksum: %s
+Server
+Client
+ negotiated
+file_checksum
+Invalid checksum-choice for --checksum: %s (%d)
+sum_init
+built hash table
+done hash search
+sending file_sum
+false_alarms=%d hash_hits=%d matches=%d
+total: matches=%d  hash_hits=%d  false_alarms=%d data=%s
+match.c
+hash search b=%ld len=%s
+sum=%.8x k=%ld
+hash search s->blength=%ld len=%s count=%s
+offset=%s sum=%04x%04x
+potential match at %s i=%ld sum=%08x
+match at %s last_match=%s j=%d len=%ld n=%ld
+syntax or usage error
+protocol incompatibility
+errors selecting input/output files, dirs
+requested action not supported
+error starting client-server protocol
+error in socket IO
+error in file IO
+error in rsync protocol data stream
+errors with program diagnostics
+error in IPC code
+sibling process crashed
+sibling process terminated abnormally
+received SIGUSR1
+received SIGINT, SIGTERM, or SIGHUP
+waitpid() failed
+error allocating core memory buffers
+some files/attrs were not transferred (see previous errors)
+some files vanished before they could be transferred
+the --max-delete limit stopped deletions
+timeout in data send/receive
+timeout waiting for daemon connection
+remote shell failed
+remote shell killed
+remote command could not be run
+remote command not found
+log_init
+log.c
+logfile_name
+rwrite
+!is_utf8
+Bad logcode in rwrite(): %d [%s]
+\#%03o
+[...]
+rsync: [%s] 
+: %s (%d)
+send
+recv
+deleting %n
+del.
+sent %s bytes  received %s bytes  total size %s
+unexplained error
+rsync warning: %s (code %d) at %s(%d) [%s=%s]
+rsync error: %s (code %d) at %s(%d) [%s=%s]
+failed to open log-file %s
+Ignoring "log file" setting.
+%s [%d] %s
+log-format string is WAY too long!
+DEFAULT
+ => 
+    
+*deleting  
+buffer overflow expanding %%%c -- exiting
+backup filename too long
+make_backup: DEVICE %s successful.
+not backing up unsafe symlink "%s" -> "%s"
+link %s -> "%s"
+make_backup: SYMLINK %s successful.
+make_bak: skipping non-regular file %s
+keep_backup failed: %s -> "%s"
+make_backup: COPY %s successful.
+backup mkdir %s failed
+backup stat %s failed
+backup lstat %s failed
+make_backup: HLINK %s successful.
+make_backup: RENAME %s successful.
+delete_item(%s) mode=%o flags=%d
+rmdir
+make_backup
+unlink
+cannot delete non-empty directory: %s
+delete_file: %s(%s) failed
+regular file
+symlink
+device file
+special file
+delete.c
+could not make way for %s %s: %s
+backup
+delete_dir_contents(%s) flags=%d
+mount point, %s, pins parent directory
+Error parsing options: option may be supported on client but not on server?
+rsync: %s
+--compare-dest
+--copy-dest
+--link-dest
+%s in %s at line %d
+Unknown alt_dest_opt type
+options.c
+argc is zero!
+RSYNC_ICONV
+Attempt to hack rsync thwarted!
+--dparam value is missing an '=': %s
+char *
+rsync: %s: %s (in daemon mode)
+the --temp-dir path is WAY too long.
+Daemon option(s) used without --daemon.
+(Type "rsync --daemon --help" for assistance with daemon mode.)
+: /.rsync-filter
+- .rsync-filter
+zlib
+zlibx
+Remote option must start with a dash: %s
+ARG0
+block-size
+max-size
+min-size
+bwlimit
+ERROR: the %s option conflicts with the %s option
+ERROR: at most %d %s args may be specified
+Invalid argument passed to --chmod (%s)
+--usermap conflicts with prior --chown.
+You can only specify --usermap once.
+--groupmap conflicts with prior --chown.
+You can only specify --groupmap once.
+--chown conflicts with prior --usermap.
+You can only specify a user-affecting --chown once.
+*:%.*s
+parse_arguments
+--chown conflicts with prior --groupmap.
+You can only specify a group-affecting --chown once.
+*:%s
+invalid --stop-after value: %s
+invalid --stop-at format: %s
+--stop-at time is not in the future: %s
+errors
+--stderr mode "%s" is not one of errors, all, or client
+on remote machine: 
+RSYNC_MAX_ALLOC
+max-alloc
+RSYNC_OLD_ARGS
+--protect-args conflicts with --old-args.
+RSYNC_PROTECT_ARGS
+auto,auto
+Invalid --outbuf setting -- specify N, L, or B.
+stats3
+stats2
+--fake-super conflicts with -XX
+--write-batch and --read-batch can not be used together
+ignoring --%s-batch option sent to server
+write
+read
+--read-batch cannot be used with --files-from
+--read-batch cannot be used with --remove-%s-files
+the batch-file name must be %d characters or less.
+- /*/*
+You may not combine multiple --delete-WHEN options.
+--delete does not work without --recursive (-r) or --dirs (-d).
+Symlink munging is unsafe when a %s directory exists.
+--suffix cannot contain slashes: %s
+the --backup-dir path is WAY too long.
+--suffix cannot be empty %s
+when --backup-dir is the same as the dest dir
+without a --backup-dir
+P *%s
+%i %n%L
+name
+flist2,progress
+%n%L
+--append cannot be used with --whole-file
+--%s cannot be used with --%s
+append
+inplace
+delay-updates
+partial-dir
+RSYNC_PARTIAL_DIR
+The --files-from sent to the server cannot specify a host.
+Invalid --files-from remote filename
+failed to open files-from file %s: %s
+!#$&;|<>(){}"' 
+*?[]!#$&;|<>(){}"' 
+--sender
+--iconv
+--list-only
+--no-r
+--compress-level=%d
+--no-specials
+--specials
+--log-format=%i%I
+--log-format=%i
+--log-format=%o
+--log-format=X
+--msgs2stderr
+--no-msgs2stderr
+-B%u
+--timeout=%d
+--bwlimit=%d
+--backup-dir
+--suffix
+--checksum-choice
+--new-compress
+--old-compress
+--compress-choice
+--max-delete=%d
+--max-delete=-1
+--min-size
+--max-size
+--delete-before
+--delete-delay
+--delete-during
+--delete-after
+--delete
+--delete-excluded
+--force
+--only-write-batch=X
+--super
+--size-only
+--stats
+--skip-compress
+--max-alloc
+--delete-missing-args
+--ignore-missing-args
+-@%d
+--modify-window=%d
+--checksum-seed=%d
+--partial-dir
+--delay-updates
+--partial
+--ignore-errors
+--copy-unsafe-links
+--safe-links
+--numeric-ids
+--use-qsort
+--usermap
+--groupmap
+--ignore-existing
+--existing
+--temp-dir
+--fsync
+--append
+--inplace
+--no-W
+--files-from
+--from0
+--files-from=-
+--no-relative
+--no-implied-dirs
+--write-devices
+--remove-source-files
+--remove-sent-files
+--copy-devices
+--preallocate
+--open-noatime
+--mkpath
+argc overflow in server_options().
+too many remote options specified.
+server_options
+overflow in add_e_flags().
+rsync://
+help
+Unknown %s item: "%.*s"
+%-10s %s
+Use OPT or OPT1 for level 1 output, OPT2 for level 2, etc.; OPT0 silences.
+Set all %s options (e.g. all%d)
+Silence all %s options (same as all0)
+NONE
+HELP
+Output this help message
+Options added at each level of verbosity:
+%d) %s
+BACKUP
+Mention files backed up
+COPY
+Mention files copied locally on the receiving side
+Mention deletions on the receiving side
+FLIST
+Mention file-list receiving/sending (levels 1-2)
+MISC
+Mention miscellaneous information (levels 1-2)
+MOUNT
+Mention mounts that were found or skipped
+NAME
+Mention 1) updated file/dir names, 2) unchanged names
+NONREG
+Mention skipped non-regular files (default 1, 0 disables)
+PROGRESS
+Mention 1) per-file progress or 2) total transfer progress
+REMOVE
+Mention files removed on the sending side
+SKIP
+Mention files skipped due to transfer overrides (levels 1-2)
+STATS
+Mention statistics at end of run (levels 1-3)
+SYMSAFE
+Mention symlinks that are unsafe
+--info
+COPY,DEL,FLIST,MISC,NAME,STATS,SYMSAFE
+BACKUP,MISC2,MOUNT,NAME2,REMOVE,SKIP
+Debug extra ACL info
+Debug backup actions (levels 1-2)
+BIND
+Debug socket bind actions
+CHDIR
+Debug when the current directory changes
+CONNECT
+Debug connection events (levels 1-2)
+Debug commands+options that are issued (levels 1-2)
+Debug delete actions (levels 1-3)
+DELTASUM
+Debug delta-transfer checksumming (levels 1-4)
+Debug weeding of duplicate names
+EXIT
+Debug exit events (levels 1-3)
+FILTER
+Debug filter actions (levels 1-2)
+Debug file-list operations (levels 1-4)
+FUZZY
+Debug fuzzy scoring (levels 1-2)
+GENR
+Debug generator functions
+HASH
+Debug hashtable code
+HLINK
+Debug hard-link actions (levels 1-3)
+ICONV
+Debug iconv character conversions (levels 1-2)
+Debug I/O routines (levels 1-4)
+NSTR
+Debug negotiation strings
+Debug ownership changes in users & groups (levels 1-2)
+PROTO
+Debug protocol information
+RECV
+Debug receiver functions
+SEND
+Debug sender functions
+TIME
+Debug setting of modified times (levels 1-2)
+--debug
+BIND,CMD,CONNECT,DEL,DELTASUM,DUP,FILTER,FLIST,ICONV
+ACL,BACKUP,CONNECT2,DELTASUM2,DEL2,EXIT,FILTER2,FLIST2,FUZZY,GENR,OWN,RECV,SEND,TIME
+CMD2,DELTASUM3,DEL3,EXIT2,FLIST3,ICONV2,OWN2,PROTO,TIME2
+CHDIR,DELTASUM4,FLIST4,FUZZY2,HASH,HLINK
+iconv
+no-iconv
+checksum-seed
+copy-devices
+write-devices
+log-format
+log-file*
+delete
+delete-before
+delete-during
+partial
+progress
+archive
+[ardlptgoD]
+No match for refuse-options string "%s"
+version
+verbose
+no-verbose
+no-v
+info
+debug
+stderr
+msgs2stderr
+no-msgs2stderr
+quiet
+motd
+no-motd
+stats
+human-readable
+no-human-readable
+no-h
+dry-run
+recursive
+no-recursive
+no-r
+inc-recursive
+no-inc-recursive
+no-i-r
+dirs
+no-dirs
+no-d
+old-dirs
+old-d
+perms
+no-perms
+no-p
+executability
+acls
+no-acls
+no-A
+xattrs
+no-xattrs
+no-X
+times
+no-times
+no-t
+atimes
+no-atimes
+no-U
+open-noatime
+no-open-noatime
+crtimes
+no-crtimes
+no-N
+omit-dir-times
+no-omit-dir-times
+no-O
+omit-link-times
+no-omit-link-times
+no-J
+modify-window
+super
+no-super
+fake-super
+owner
+no-owner
+no-o
+group
+no-group
+no-g
+no-D
+devices
+no-devices
+no-write-devices
+specials
+no-specials
+links
+no-links
+no-l
+copy-links
+copy-unsafe-links
+safe-links
+munge-links
+no-munge-links
+copy-dirlinks
+keep-dirlinks
+hard-links
+no-hard-links
+no-H
+relative
+no-relative
+no-R
+implied-dirs
+no-implied-dirs
+no-i-d
+chmod
+ignore-times
+size-only
+one-file-system
+no-one-file-system
+no-x
+update
+existing
+ignore-non-existing
+ignore-existing
+sparse
+no-sparse
+no-S
+preallocate
+no-inplace
+append-verify
+no-append
+delete-delay
+delete-after
+delete-excluded
+delete-missing-args
+ignore-missing-args
+remove-sent-files
+remove-source-files
+force
+no-force
+ignore-errors
+no-ignore-errors
+max-delete
+filter
+exclude-from
+include-from
+cvs-exclude
+whole-file
+no-whole-file
+no-W
+no-checksum
+no-c
+checksum-choice
+compare-dest
+copy-dest
+link-dest
+fuzzy
+no-fuzzy
+no-y
+compress
+old-compress
+new-compress
+no-compress
+no-z
+compress-choice
+skip-compress
+compress-level
+no-progress
+no-partial
+no-delay-updates
+prune-empty-dirs
+no-prune-empty-dirs
+no-m
+log-file
+log-file-format
+out-format
+itemize-changes
+no-itemize-changes
+no-i
+no-bwlimit
+no-backup
+backup-dir
+suffix
+list-only
+read-batch
+write-batch
+only-write-batch
+files-from
+from0
+no-from0
+old-args
+no-old-args
+protect-args
+no-protect-args
+no-s
+numeric-ids
+no-numeric-ids
+usermap
+groupmap
+timeout
+no-timeout
+contimeout
+no-contimeout
+fsync
+stop-after
+time-limit
+stop-at
+rsync-path
+temp-dir
+ipv4
+ipv6
+8-bit-output
+no-8-bit-output
+no-8
+mkpath
+no-mkpath
+qsort
+copy-as
+address
+port
+sockopts
+password-file
+early-input
+blocking-io
+no-blocking-io
+outbuf
+remote-option
+protocol
+config
+daemon
+dparam
+detach
+no-detach
+The server is configured to refuse
+The server does not support
+This rsync does not support
+%s --%s
+ (-%c)
+invalid
+too large
+too small
+--%s=%s is %s
+ (%s: %s%s)
+ or 0 for unlimited
+--info=
+--debug=
+rsync: internal error on %s%s: %d != %d
+INFO_
+DEBUG_
+make_output_option
+levels[j] <= MAX_OUT_LEVEL
+rsync: internal error: %s is wrong! (%d != %d)
+COUNT_INFO
+COUNT_DEBUG
+%sNONE
+%sALL
+%sALL%d
+iobuf.out
+iobuf.msg
+[%s] reduced size of %s (-%d)
+[%s] restored size of %s (+%d)
+[%s] send_msg(%d, %zd)
+overflowed iobuf.msg buffer in send_msg
+io.c
+[%s] converted msg len=%zd
+[%s] send_msg_int(%d, %d)
+rsyncd
+[%s] io_start_buffering_out(%d)
+io_start_buffering_out
+f_out == iobuf.out_fd
+[%s] io_start_buffering_in(%d)
+io_start_buffering_in
+f_in == iobuf.in_fd
+[%s] io_end_buffering_in(IOBUF_%s_BUFS)
+FREE
+KEEP
+[%s] io_end_buffering_out(IOBUF_%s_BUFS)
+Overflow in read_varint()
+Overflow in read_varlong()
+over-long vstring received (%d > %d)
+Invalid checksum count %ld [%s]
+Invalid block length %ld [%s]
+Invalid checksum length %d [%s]
+Invalid remainder length %ld [%s]
+attempting to send over-long vstring (%d > %d)
+read_line_old
+fd != iobuf.in_fd
+io_printf() was too long for the buffer.
+[%s] io_start_multiplex_out(%d)
+[%s] io_start_multiplex_in(%d)
+[%s] io_end_multiplex_in(mode=%d)
+io_end_multiplex_in
+iobuf.raw_input_ends_before == 0
+[%s] io_end_multiplex_out(mode=%d)
+need to read %zd bytes, iobuf.in.buf is only %zd bytes.
+[%s] perform_io(%zd, %sinput)
+consume&
+need to write %zd bytes, iobuf.out.buf is only %zd bytes.
+[%s] perform_io(%zd, outroom) needs to flush %zd
+need to write %zd bytes, iobuf.msg.buf is only %zd bytes.
+[%s] perform_io(%zd, msgroom) needs to flush %zd
+[%s] perform_io(%zd, %d)
+error in perform_io: no fd for input.
+error in perform_io: no fd for output.
+read error
+[%s] recv=%zd
+stopping at requested limit
+write error
+[%s] %s sent=%zd
+[%s] io timeout after %d seconds -- exiting
+[%s] files-from read=%zd
+safe_read
+safe_read select failed
+[%s] safe_read(%d)=%zd
+safe_read failed to read %zd bytes
+[%s] got msg=%d, len=%zd
+read_a_msg
+Setting --timeout=%d to match server
+invalid multi-message %d:%lu [%s%s]
+/inc
+multiplexing overflow %d:%lu [%s%s]
+[%s] got MSG_ERROR_EXIT with %zd bytes
+[%s] sending MSG_ERROR_EXIT (len 0)
+unexpected tag %d [%s%s]
+iobuf.in_multiplexed > 0
+got_flist_entry_status
+rsync: on remote machine: -
+: unknown option
+*** Try using "--old-d" if remote rsync is <= 2.6.3 ***
+rsync: connection unexpectedly closed (%s bytes received so far) [%s]
+safe_write
+fd != iobuf.out_fd
+safe_write failed to write %zd bytes to %s
+safe_write select failed on %s
+socket
+message fd
+batch file
+fd %d
+zstd
+compat.c
+unknown compress name: %s
+%s%s compress: %s (level %d)
+Your --%s-choice value (%s) was refused by the server.
+setup_protocol
+file_extra_cnt == 0
+The protocol version in the batch file is too new (%d > %d).
+(%s) Protocol versions: remote=%d, negotiated=%d
+protocol version mismatch -- is your shell clean?
+(see the rsync manpage for an explanation)
+%s is very old version of rsync, upgrade recommended.
+--protocol must be at least %d on the %s.
+--protocol must be no more than %d on the %s.
+preallocation is not supported on this %s
+--acls requires protocol 30 or higher (negotiated %d).
+--xattrs requires protocol 30 or higher (negotiated %d).
+--fuzzy requires protocol 29 or higher (negotiated %d).
+%s with --inplace requires protocol 29 or higher (negotiated %d).
+Using more than one %s option requires protocol 29 or higher (negotiated %d).
+--prune-empty-dirs requires protocol 29 or higher (negotiated %d).
+Both rsync versions must be at least 3.2.0 for --crtimes.
+Incompatible options specified for inc-recursive %s.
+connection
+RSYNC_COMPRESS_LIST
+RSYNC_CHECKSUM_LIST
+INVALID
+Server %s list (on server): %s
+Client %s list (on client): %s
+Client %s list (on server): %s
+Server %s list (on client): %s
+Failed to negotiate a %s choice.
+%s list: %s
+ INVALID
+%s list:%s
+[%s] created hashtable for dev %s
+hlink.c
+hlink for %d (%s,%d): virtual first
+hlink for %d (%s,%d): waiting for %d
+hlink for %d (%s,%d): looking for a leader
+hard_link_check
+flist != NULL
+hlink for %d (%s,%d): found flist match (alt %d)
+hlink for %d (%s,%d): leader is %d (%s)
+link %s => %s failed
+finish_hard_link
+Unable to find a hlink node for %d (%s)
+Hlink node data for %d is NULL (%s)
+Hlink node data for %d already has path=%s (%s)
+match_gnums
+gnum >= hlink_flist->ndx_start
+check_prior
+node->data != NULL
+%s => %s
+Unknown do_compression value
+token.c
+1.2.11
+compression init failed
+deflate returned %d
+deflate on token returned %d (%d bytes left)
+ZSTD_compressStream returned %d
+compress returned %d
+inflate init failed
+inflate flush returned %d (%d bytes)
+decompressor lost sync!
+inflate returned %d (%d bytes)
+ZSTD_createDStream failed
+ZSTD decomp returned %d (%d bytes)
+uncompress failed: %d
+inflate (token) returned %d
+uidlist.c
+0123456789
+No colon found in --%smap: %s
+user
+No name found after colon --%smap: %s
+0123456789-
+Invalid number in --%smap: %s
+Unknown --usermap name on receiver: %s
+Unknown --groupmap name on receiver: %s
+root
+gid_t
+getgrouplist failed
+Invalid ID number: %s
+%sid %u(%s) maps to %u
+process has %d gid%s: 
+rsync: getaddrinfo %s: %s
+RSYNC_PROXY
+invalid proxy specification: should be USER:PASS@HOST:PORT
+invalid proxy specification: should be HOST:PORT
+connection via http proxy %s port %s
+rsync: getaddrinfo: %s %s: %s
+socket.c
+*getnameinfo failure: %s*
+Connected to %s (%s)
+failed to connect to %s (%s)
+RSYNC_CONNECT_PROG
+%sopening tcp connection to %s port %d
+Using RSYNC_CONNECT_PROG instead of 
+listen() on socket failed
+Try using --ipv4 or --ipv6 to avoid this listen() error.
+could not create child server process
+SO_KEEPALIVE
+SO_REUSEADDR
+SO_BROADCAST
+TCP_NODELAY
+IPTOS_LOWDELAY
+IPTOS_THROUGHPUT
+SO_SNDBUF
+SO_RCVBUF
+SO_SNDLOWAT
+SO_RCVLOWAT
+SO_SNDTIMEO
+SO_RCVTIMEO
+Unknown socket option %s
+syntax error -- %s does not take a value
+failed to set socket option %s
+authentication information is too long
+Proxy-Authorization: Basic 
+CONNECT %s:%d HTTP/1.0%s%s
+establish_proxy_connection
+len > 0 && len < (int)sizeof buffer
+failed to write to proxy
+failed to read from proxy
+HTTP/
+bad response from proxy -- %s
+rsync: getaddrinfo: bind address %s: %s
+socket(%d,%d,%d) failed: %s
+open_socket_in
+bind() failed: %s (address-family %d)
+unable to bind any inbound sockets on port %d
+socketpair_tcp failed
+Running socket program: "%s"
+fork
+Failed to run "%s"
+hashtable.c
+req: %d, 
+[%s] created hashtable %lx (%ssize: %d, keys: %d-bit)
+[%s] destroyed hashtable %lx (size: %d, keys: %d-bit)
+Internal hashtable error: illegal key supplied!
+[%s] growing hashtable %lx (size: %d, keys: %d-bit)
+%s  version %s  protocol version %d%s
+Copyright (C) 1996-2022 by Andrew Tridgell, Wayne Davison, and others.
+Web site: https://rsync.samba.org/
+Checksum list:
+    %s
+Compress list:
+rsync comes with ABSOLUTELY NO WARRANTY.  This is free software, and you
+are welcome to redistribute it under certain conditions.  See the GNU
+General Public Licence for details.
+rsync is a file transfer program capable of efficient remote update
+via a fast differencing algorithm.
+Usage: rsync [OPTION]... SRC [SRC]... DEST
+  or   rsync [OPTION]... SRC [SRC]... [USER@]HOST:DEST
+  or   rsync [OPTION]... SRC [SRC]... [USER@]HOST::DEST
+  or   rsync [OPTION]... SRC [SRC]... rsync://[USER@]HOST[:PORT]/DEST
+  or   rsync [OPTION]... [USER@]HOST:SRC [DEST]
+  or   rsync [OPTION]... [USER@]HOST::SRC [DEST]
+  or   rsync [OPTION]... rsync://[USER@]HOST[:PORT]/SRC [DEST]
+The ':' usages connect via remote shell, while '::' & 'rsync://' usages connect
+to an rsync daemon, and require SRC or DEST to start with a module name.
+Options
+--verbose, -v            increase verbosity
+--info=FLAGS             fine-grained informational verbosity
+--debug=FLAGS            fine-grained debug verbosity
+--stderr=e|a|c           change stderr output mode (default: errors)
+--quiet, -q              suppress non-error messages
+--no-motd                suppress daemon-mode MOTD
+--checksum, -c           skip based on checksum, not mod-time & size
+--archive, -a            archive mode is -rlptgoD (no -A,-X,-U,-N,-H)
+--no-OPTION              turn off an implied OPTION (e.g. --no-D)
+--recursive, -r          recurse into directories
+--relative, -R           use relative path names
+--no-implied-dirs        don't send implied dirs with --relative
+--backup, -b             make backups (see --suffix & --backup-dir)
+--backup-dir=DIR         make backups into hierarchy based in DIR
+--suffix=SUFFIX          backup suffix (default ~ w/o --backup-dir)
+--update, -u             skip files that are newer on the receiver
+--inplace                update destination files in-place
+--append                 append data onto shorter files
+--append-verify          --append w/old data in file checksum
+--dirs, -d               transfer directories without recursing
+--old-dirs, --old-d      works like --dirs when talking to old rsync
+--mkpath                 create the destination's path component
+--links, -l              copy symlinks as symlinks
+--copy-links, -L         transform symlink into referent file/dir
+--copy-unsafe-links      only "unsafe" symlinks are transformed
+--safe-links             ignore symlinks that point outside the tree
+--munge-links            munge symlinks to make them safe & unusable
+--copy-dirlinks, -k      transform symlink to dir into referent dir
+--keep-dirlinks, -K      treat symlinked dir on receiver as dir
+--hard-links, -H         preserve hard links
+--perms, -p              preserve permissions
+--executability, -E      preserve executability
+--chmod=CHMOD            affect file and/or directory permissions
+--acls, -A               preserve ACLs (implies --perms)
+--xattrs, -X             preserve extended attributes
+--owner, -o              preserve owner (super-user only)
+--group, -g              preserve group
+--devices                preserve device files (super-user only)
+--copy-devices           copy device contents as a regular file
+--write-devices          write to devices as files (implies --inplace)
+--specials               preserve special files
+-D                       same as --devices --specials
+--times, -t              preserve modification times
+--atimes, -U             preserve access (use) times
+--open-noatime           avoid changing the atime on opened files
+--crtimes, -N            preserve create times (newness)
+--omit-dir-times, -O     omit directories from --times
+--omit-link-times, -J    omit symlinks from --times
+--super                  receiver attempts super-user activities
+--fake-super             store/recover privileged attrs using xattrs
+--sparse, -S             turn sequences of nulls into sparse blocks
+--preallocate            allocate dest files before writing them
+--dry-run, -n            perform a trial run with no changes made
+--whole-file, -W         copy files whole (w/o delta-xfer algorithm)
+--checksum-choice=STR    choose the checksum algorithm (aka --cc)
+--one-file-system, -x    don't cross filesystem boundaries
+--block-size=SIZE, -B    force a fixed checksum block-size
+--rsh=COMMAND, -e        specify the remote shell to use
+--rsync-path=PROGRAM     specify the rsync to run on remote machine
+--existing               skip creating new files on receiver
+--ignore-existing        skip updating files that exist on receiver
+--remove-source-files    sender removes synchronized files (non-dir)
+--del                    an alias for --delete-during
+--delete                 delete extraneous files from dest dirs
+--delete-before          receiver deletes before xfer, not during
+--delete-during          receiver deletes during the transfer
+--delete-delay           find deletions during, delete after
+--delete-after           receiver deletes after transfer, not during
+--delete-excluded        also delete excluded files from dest dirs
+--ignore-missing-args    ignore missing source args without error
+--delete-missing-args    delete missing source args from destination
+--ignore-errors          delete even if there are I/O errors
+--force                  force deletion of dirs even if not empty
+--max-delete=NUM         don't delete more than NUM files
+--max-size=SIZE          don't transfer any file larger than SIZE
+--min-size=SIZE          don't transfer any file smaller than SIZE
+--max-alloc=SIZE         change a limit relating to memory alloc
+--partial                keep partially transferred files
+--partial-dir=DIR        put a partially transferred file into DIR
+--delay-updates          put all updated files into place at end
+--prune-empty-dirs, -m   prune empty directory chains from file-list
+--numeric-ids            don't map uid/gid values by user/group name
+--usermap=STRING         custom username mapping
+--groupmap=STRING        custom groupname mapping
+--chown=USER:GROUP       simple username/groupname mapping
+--timeout=SECONDS        set I/O timeout in seconds
+--contimeout=SECONDS     set daemon connection timeout in seconds
+--ignore-times, -I       don't skip files that match size and time
+--size-only              skip files that match in size
+--modify-window=NUM, -@  set the accuracy for mod-time comparisons
+--temp-dir=DIR, -T       create temporary files in directory DIR
+--fuzzy, -y              find similar file for basis if no dest file
+--compare-dest=DIR       also compare destination files relative to DIR
+--copy-dest=DIR          ... and include copies of unchanged files
+--link-dest=DIR          hardlink to files in DIR when unchanged
+--compress, -z           compress file data during the transfer
+--compress-choice=STR    choose the compression algorithm (aka --zc)
+--compress-level=NUM     explicitly set compression level (aka --zl)
+--skip-compress=LIST     skip compressing files with suffix in LIST
+--cvs-exclude, -C        auto-ignore files in the same way CVS does
+--filter=RULE, -f        add a file-filtering RULE
+-F                       same as --filter='dir-merge /.rsync-filter'
+                         repeated: --filter='- .rsync-filter'
+--exclude=PATTERN        exclude files matching PATTERN
+--exclude-from=FILE      read exclude patterns from FILE
+--include=PATTERN        don't exclude files matching PATTERN
+--include-from=FILE      read include patterns from FILE
+--files-from=FILE        read list of source-file names from FILE
+--from0, -0              all *-from/filter files are delimited by 0s
+--old-args               disable the modern arg-protection idiom
+--protect-args, -s       no space-splitting; wildcard chars only
+--copy-as=USER[:GROUP]   specify user & optional group for the copy
+--address=ADDRESS        bind address for outgoing socket to daemon
+--port=PORT              specify double-colon alternate port number
+--sockopts=OPTIONS       specify custom TCP options
+--blocking-io            use blocking I/O for the remote shell
+--outbuf=N|L|B           set out buffering to None, Line, or Block
+--stats                  give some file-transfer stats
+--8-bit-output, -8       leave high-bit chars unescaped in output
+--human-readable, -h     output numbers in a human-readable format
+--progress               show progress during transfer
+-P                       same as --partial --progress
+--itemize-changes, -i    output a change-summary for all updates
+--remote-option=OPT, -M  send OPTION to the remote side only
+--out-format=FORMAT      output updates using the specified FORMAT
+--log-file=FILE          log what we're doing to the specified FILE
+--log-file-format=FMT    log updates using the specified FMT
+--password-file=FILE     read daemon-access password from FILE
+--early-input=FILE       use FILE for daemon's early exec input
+--list-only              list the files instead of copying them
+--bwlimit=RATE           limit socket I/O bandwidth
+--stop-after=MINS        Stop rsync after MINS minutes have elapsed
+--stop-at=y-m-dTh:m      Stop rsync at the specified point in time
+--fsync                  fsync every written file
+--write-batch=FILE       write a batched update to FILE
+--only-write-batch=FILE  like --write-batch but w/o updating dest
+--read-batch=FILE        read a batched update from FILE
+--protocol=NUM           force an older protocol version to be used
+--iconv=CONVERT_SPEC     request charset conversion of filenames
+--checksum-seed=NUM      set block/file checksum seed (advanced)
+--ipv4, -4               prefer IPv4
+--ipv6, -6               prefer IPv6
+--version, -V            print the version + other info and exit
+--help, -h (*)           show this help (* -h is help only on its own)
+Use "rsync --daemon --help" to see the daemon-mode command-line options.
+Please see the rsync(1) and rsyncd.conf(5) manpages for full documentation.
+See https://rsync.samba.org/ for updates, bug reports, and answers
+Usage: rsync --daemon [OPTION]...
+--daemon                 run as an rsync daemon
+--address=ADDRESS        bind to the specified address
+--config=FILE            specify alternate rsyncd.conf file
+--dparam=OVERRIDE, -M    override global daemon config parameter
+--no-detach              do not detach from the parent
+--port=PORT              listen on alternate port number
+--log-file=FILE          override the "log file" setting
+--log-file-format=FMT    override the "log format" setting
+--help, -h               show this help (when used with --daemon)
+If you were not trying to invoke rsync as a daemon, avoid using any of the
+daemon-specific rsync options.  See also the rsyncd.conf(5) manpage.
+3.2.4
+RCS SCCS CVS CVS.adm RCSLOG cvslog.* tags TAGS .make.state .nse_depinfo *~ #* .#* ,* _$* *$ *.old *.bak *.BAK *.orig *.rej .del-* *.a *.olb *.o *.obj *.so *.exe *.Z *.elc *.ln core .svn/ .git/ .hg/ .bzr/
+*Capabilities
+%d-bit files
+%d-bit inums
+%d-bit timestamps
+%d-bit long ints
+no socketpairs
+symlinks
+symtimes
+hardlinks
+no hardlink-specials
+no hardlink-symlinks
+IPv6
+batchfiles
+ACLs
+optional protect-args
+no prealloc
+*Optimizations
+no SIMD-roll
+no asm-roll
+openssl-crypto
+no asm-MD5
+   %s
+ %s%s
+istring
+usage.c
+fileio.c
+lseek returned %s, not %s
+invalid len passed to map_ptr: %ld
+invalid read_size of %ld in map_ptr
+%s specify the --iconv option to use this batch file.
+Please
+Do not
+batch.c
+%sing the %s option to match the batchfile.
+Sett
+Clear
+Batch file %s open error
+--filter
+--exclude-from
+--include
+--exclude
+--write-batch
+--only-write-batch
+--read-batch
+${1:-
+Batch file %s.sh write error
+--recurse (-r)
+--owner (-o)
+--group (-g)
+--links (-l)
+--devices (-D)
+--hard-links (-H)
+--checksum (-c)
+--dirs (-d)
+--compress (-z)
+--acls (-A)
+--xattrs (-X)
+--append-verify
+ "'&;|[]()$#!*?^\
+ <<'#E#'
+0.0.0.0
+REMOTE_HOST
+SSH_CONNECTION
+SSH_CLIENT
+SSH2_CLIENT
+malformed address %s: %s
+Unknown ai_family value
+clientname.c
+name lookup failed for %s: %s
+PROXY
+TCP4
+TCP6
+getpeername on fd%d failed
+forward name lookup for %s failed: %s
+no known address for "%s": spoofed address?
+%s is not a known address for "%s": spoofed address?
+compare_addrinfo_sockaddr
+%s: response family %d != %d
+%s: too short sockaddr_in6; length=%d
+chmod.c
+default_perms_for_dir: sys_acl_get_file(%s, %s): %s, falling back on umask
+default_perms_for_dir: unpack_smb_acl failed, falling back on umask
+got ACL-based default perms %o for directory %s
+acls.c
+get_acl: sys_acl_get_file(%s, %s)
+rsync_acl
+recv_acl_index: %s ACL index %d > %d
+acl_duo
+recv_acl_access: value out of range: %x
+set_acl: sys_acl_delete_def_file(%s)
+set_acl: sys_acl_set_file(%s, %s)
+pack_smb_acl: sys_acl_init()
+sys_acl_create_entry
+sys_acl_set_info
+pack_smb_acl %s()
+ACL_TYPE_EXTENDED
+ACL_TYPE_DEFAULT
+unknown ACL type!
+sys_acl_get_entry
+sys_acl_get_info
+unpack_smb_acl: warning: entry with unrecognized tag type ignored
+id_access
+unpack_smb_acl: %s()
+xattrs.c
+copy_xattrs: lsetxattr(%s,"%s") failed
+rsync.
+user.
+send_xattr_request
+f_out >= 0
+failed to re-read xattr %s for %s
+recv_xattr_request: internal data error!
+[%s] could not find xattr #%d for %s
+[%s] internal abbrev error on %s (%s, len=%ld)!
+recv_xattr_request
+receive_xattr: xa index %d out of range for %s
+rsync_xa
+receive_xattr
+Invalid xattr name received (missing trailing \0).
+rsync.%aacl
+rsync.%dacl
+set_xattr_acl: lsetxattr(%s,"%s") failed
+rsync.%stat
+failed to read xattr %s for %s
+%o %d,%d %d:%d
+Corrupt %s xattr attached to %s: "%s"
+failed to write xattr %s for %s
+failed to re-stat %s
+delete of stat xattr failed for %s
+%o %u,%u %u:%u
+stat
+aacl
+dacl
+get_xattr_names: llistxattr(%s,%s) failed
+get_xattr_data: lgetxattr(%s,"%s",0) failed
+get_xattr_data
+get_xattr_data: lgetxattr(%s,"%s",%ld) failed
+get_xattr_data: lgetxattr(%s,"%s",%ld) returned %ld
+rsync_xa_list
+rsync_xal_h hashtable_create()
+Missing abbreviated xattr value, %s, for %s
+rsync_xal_set: lsetxattr(%s,"%s") failed
+rsync_xal_set: lremovexattr(%s,"%s") failed
+ (xfr#%d, %s-chk=%d/%d)
+GB/s
+MB/s
+kB/s
+  ??:??:??
+%4u:%02u:%02u
+%15s %3d%% %7.2f%s %s%s
+opening connection using:
+pipe.c
+Failed to dup/close
+Failed to exec %s
+Failed to close
+local_child
+am_sender
+params.c:pm_process() -
+params.c
+%s Failed.  Error returned from params.c:parse().
+params.c:OpenConfFile() -
+%s No config filename specified.
+unable to open config file "%s"
+params.c:Section() -
+%s Empty section name in config file.
+%s Badly formed line in config file: %s
+%s Unexpected EOF in the config file: %s
+params.c:Parameter() -
+%s Invalid parameter name in config file.
+%s Ignoring badly formed line in config file: %s
+%s Unexpected end-of-file at: %s
+&include
+&merge
+Unknown directive: %s.
+*.conf
+*.inc
+unable to stat config file "%s"
+]push
+]pop
+unable to open config dir "%s"
+]reset
+Unknown parameter "%s"
+loadparm.c
+Overflowed buf in expand_vars() trying to expand: %s
+expand_vars
+*.3g2 *.3gp *.7z *.aac *.ace *.apk *.avi *.bz2 *.deb *.dmg *.ear *.f4v *.flac *.flv *.gpg *.gz *.iso *.jar *.jpeg *.jpg *.lrz *.lz *.lz4 *.lzma *.lzo *.m1a *.m1v *.m2a *.m2ts *.m2v *.m4a *.m4b *.m4p *.m4r *.m4v *.mka *.mkv *.mov *.mp1 *.mp2 *.mp3 *.mp4 *.mpa *.mpeg *.mpg *.mpv *.mts *.odb *.odf *.odg *.odi *.odm *.odp *.ods *.odt *.oga *.ogg *.ogm *.ogv *.ogx *.opus *.otg *.oth *.otp *.ots *.ott *.oxt *.png *.qt *.rar *.rpm *.rz *.rzip *.spx *.squashfs *.sxc *.sxd *.sxg *.sxm *.sxw *.sz *.tbz *.tbz2 *.tgz *.tlz *.ts *.txz *.tzo *.vob *.war *.webm *.webp *.xz *.z *.zip *.zst
+/var/run/rsyncd.lock
+%o %h [%a] %m (%u) %f %l
+push
+all_vars
+reset
+global
+Warning: invalid section name in configuration file: %s
+Failed to add a new module
+local_vars
+IGNORING unknown parameter "%s"
+Global parameter %s found in module section!
+daemon chroot
+daemon gid
+daemon uid
+motd file
+pid file
+socket options
+listen backlog
+proxy protocol
+auth users
+charset
+comment
+dont compress
+early exec
+exclude from
+hosts allow
+hosts deny
+include from
+incoming chmod
+lock file
+log file
+log format
+name converter
+outgoing chmod
+post-xfer exec
+pre-xfer exec
+refuse options
+secrets file
+syslog tag
+path
+temp dir
+max connections
+max verbosity
+syslog facility
+fake super
+forward lookup
+ignore errors
+ignore nonreadable
+list
+read only
+reverse lookup
+strict modes
+transfer logging
+use chroot
+write only
+munge symlinks
+numeric ids
+open noatime
+auth
+authpriv
+cron
+kern
+mail
+news
+security
+syslog
+uucp
+local0
+local1
+local2
+local3
+local4
+local5
+local6
+local7
+true
+false
+unset
+Badly formed boolean in configuration file: "%s".
+Unknown Parameter encountered: "%s"
+ERROR: The remote path must start with a module name not a /
+clientserver.c
+start_inband_exchange
+argc > 0 && *argv != NULL
+ERROR: The remote path must start with a module name
+USER
+LOGNAME
+failed to open %s
+%s is > %d bytes.
+#early_input=%d
+Early EOF in %s
+ %.*s/
+sending daemon args:
+%.*s
+rsync: didn't get server startup line
+@RSYNCD: AUTHREQD 
+@RSYNCD: OK
+@RSYNCD: EXIT
+@ERROR
+set_env_str
+%s %s
+%s %ld
+namecvt_call() request was too large.
+Connection to name-converter failed.
+daemon chroot %s failed
+Invalid daemon gid: %s
+Unable to set group to daemon gid %ld
+Invalid daemon uid: %s
+Unable to set user to daemon uid %ld
+connect from %s (%s)
+#early_input=
+@ERROR: invalid early_input length
+#list
+module-list request from %s (%s)
+@ERROR: Unknown command '%s'
+unknown module '%s' tried from %s (%s)
+@ERROR: Unknown module '%s'
+/dev/null
+Failed to parse config file: %s
+rsyncd version %s starting, listening on port %d
+@RSYNCD: %d.%d
+rsync: did not see server greeting
+rsync: server sent "%s" rather than greeting
+@ERROR: protocol startup error
+rsync: server is speaking an incompatible beta of protocol 30
+@ERROR: your client is speaking an incompatible beta of protocol 30
+rsyncd.conf
+/etc/rsyncd.conf
+%-15s
+RSYNC_MODULE_NAME
+RSYNC_HOST_NAME
+RSYNC_HOST_ADDR
+rsync denied on module %s from %s (%s)
+@ERROR: access denied to %s from %s (%s)
+rsync allowed access on module %s from %s (%s)
+failed to open lock file %s
+@ERROR: failed to open lock file
+max connections (%d) reached
+@ERROR: max connections (%d) reached -- try again later
+@ERROR: auth failed on module %s
+RSYNC_USER_NAME
+nobody
+Invalid uid %s
+@ERROR: invalid uid %s
+No path specified for module %s
+@ERROR: no path setting.
+RSYNC_MODULE_PATH
+RSYNC_NO_XFER_EXEC
+RSYNC_PID
+fork failed
+@ERROR: fork failed
+RSYNC_RAW_STATUS
+RSYNC_EXIT_STATUS
+early exec preparation failed
+@ERROR: early exec preparation failed
+early exec failed
+@ERROR: early exec failed
+pre-xfer exec preparation failed
+@ERROR: pre-xfer exec preparation failed
+name-converter exec preparation failed
+@ERROR: name-converter exec preparation failed
+chroot %s failed
+@ERROR: chroot failed
+@ERROR: daemon security issue -- contact admin
+setgid %ld failed
+@ERROR: setgid failed
+@ERROR: setgroups failed
+setuid %ld failed
+@ERROR: setuid failed
+the 'temp dir' value for %s is WAY too long -- ignoring.
+rsync %s %s from %s@%s (%s)
+rsync %s %s from %s (%s)
+Invalid "%sing chmod" directive: %s
+outgo
+incom
+@ERROR: %s
+Invalid gid %s
+@ERROR: invalid gid %s
+chdir %s failed
+normalize_path(%s) failed
+@ERROR: chdir failed
+RSYNC_REQUEST
+RSYNC_ARG
+%s%d
+(NONE)
+%s returned failure (%d)%s%s%s
+out_of_memory in finish_pre_exec
+open
+create
+lock
+fstat opened
+find small
+lstat
+avoid file overwrite race for
+verify stat info for
+truncate
+failed to %s pid file %s: %s
+failed to fork: %s
+access.c
+.0123456789
+:/*?[
+error matching address %s: %s
+unknown family %u
+malformed mask in %s
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
+auth failed on module %s from %s (%s): invalid challenge response
+authenticate.c
+no matching rule
+denied by rule
+auth failed on module %s from %s (%s) for %s: %s
+RSYNC_PASSWORD
+Password: 
+no secrets file
+fstat(%s)
+secrets file must not be other-accessible (see strict modes option)
+secrets file must be owned by root when running as root (see strict modes)
+ignoring secrets file
+invalid username
+secret not found
+password mismatch
+could not open password file %s
+stat(%s)
+ERROR: password file must not be other-accessible
+ERROR: password file must be owned by root when running as root
+ERROR: failed to read a password from %s
+alnum
+alpha
+blank
+cntrl
+digit
+graph
+lower
+print
+punct
+space
+upper
+xdigit
+%.2f%c
+%.*f
+rwxrwxrwx
+----------
+lib/pool_alloc.c
+.~tmp~
+BCDHIKLPRSTWabceghlnopqrtuvxz
+_LZ4_compressBound
+_LZ4_compress_default
+_LZ4_decompress_safe
+_MD4_Final
+_MD4_Init
+_MD4_Update
+_MD5_Final
+_MD5_Init
+_MD5_Update
+_XXH3_128bits_digest
+_XXH3_128bits_reset
+_XXH3_128bits_update
+_XXH3_128bits_withSeed
+_XXH3_64bits_digest
+_XXH3_64bits_reset
+_XXH3_64bits_update
+_XXH3_64bits_withSeed
+_XXH3_createState
+_XXH64
+_XXH64_createState
+_XXH64_digest
+_XXH64_reset
+_XXH64_update
+_ZSTD_CCtx_setParameter
+_ZSTD_DStreamOutSize
+_ZSTD_compressStream2
+_ZSTD_createCCtx
+_ZSTD_createDCtx
+_ZSTD_decompressStream
+_ZSTD_isError
+_ZSTD_maxCLevel
+_ZSTD_minCLevel
+__DefaultRuneLocale
+___assert_rtn
+___chkstk_darwin
+___darwin_check_fd_set_overflow
+___error
+___maskrune
+___memcpy_chk
+___memmove_chk
+___memset_chk
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+___stdinp
+___stdoutp
+___strlcat_chk
+___strlcpy_chk
+___strncpy_chk
+___tolower
+___toupper
+__exit
+_accept
+_access
+_acl_add_flag_np
+_acl_add_perm
+_acl_clear_flags_np
+_acl_clear_perms
+_acl_create_entry
+_acl_delete_def_file
+_acl_free
+_acl_get_entry
+_acl_get_file
+_acl_get_flag_np
+_acl_get_flagset_np
+_acl_get_perm_np
+_acl_get_permset
+_acl_get_qualifier
+_acl_get_tag_type
+_acl_init
+_acl_set_file
+_acl_set_flagset_np
+_acl_set_permset
+_acl_set_qualifier
+_acl_set_tag_type
+_alarm
+_asprintf
+_atof
+_atoi
+_atol
+_bind
+_bzero
+_calloc
+_chdir
+_chmod
+_chroot
+_clearerr
+_close
+_closedir
+_closelog
+_connect
+_deflate
+_deflateInit2_
+_deflateReset
+_dup2
+_exit
+_fclose
+_fcntl
+_feof
+_ferror
+_fflush
+_fgets
+_fgetxattr
+_fileno
+_fopen
+_fork
+_fprintf
+_fputc
+_fputs
+_fread
+_free
+_freeaddrinfo
+_fstat
+_fsync
+_ftruncate
+_fwrite
+_gai_strerror
+_getaddrinfo
+_getattrlist
+_getc
+_getcwd
+_getegid
+_getenv
+_geteuid
+_getgrgid
+_getgrnam
+_getgrouplist
+_getgroups
+_gethostbyname
+_getnameinfo
+_getpass
+_getpeername
+_getpgrp
+_getpid
+_getpwnam
+_getpwuid
+_getsockname
+_getsockopt
+_gettimeofday
+_getxattr
+_iconv
+_iconv_close
+_iconv_open
+_ie_execlp
+_ie_execvp
+_inet_ntoa
+_inet_ntop
+_inet_pton
+_inflate
+_inflateInit2_
+_inflateReset
+_inflateSyncPoint
+_initgroups
+_innetgr
+_kill
+_lchmod
+_lchown
+_linkat
+_listen
+_listxattr
+_locale_charset
+_localtime
+_lseek
+_lstat
+_lutimes
+_malloc
+_mbr_gid_to_uuid
+_mbr_uid_to_uuid
+_mbr_uuid_to_id
+_memcmp
+_memcpy
+_memmove
+_memset
+_mkdir
+_mkfifo
+_mknod
+_mktemp
+_mktime
+_nanosleep
+_open
+_opendir
+_openlog
+_pipe
+_poptAddAlias
+_poptBadOption
+_poptDupArgv
+_poptFreeContext
+_poptGetArgs
+_poptGetContext
+_poptGetNextOpt
+_poptGetOptArg
+_poptReadDefaultConfig
+_poptStrerror
+_qsort
+_read
+_readdir
+_readlink
+_realloc
+_removexattr
+_rename
+_rmdir
+_select
+_setattrlist
+_setenv
+_seteuid
+_setgid
+_setgroups
+_setlocale
+_setsid
+_setsockopt
+_setuid
+_setvbuf
+_setxattr
+_sigaction
+_sigprocmask
+_sleep
+_snprintf
+_socket
+_sscanf
+_stat
+_strcasecmp
+_strchr
+_strcmp
+_strcspn
+_strerror
+_strlcat
+_strlcpy
+_strlen
+_strncasecmp
+_strncmp
+_strpbrk
+_strrchr
+_strspn
+_strstr
+_strtok
+_strtol
+_symlink
+_syslog
+_system
+_tcgetpgrp
+_time
+_umask
+_unlink
+_unsetenv
+_utimensat
+_utimes
+_vsnprintf
+_waitpid
+_write
+"valid
+mh_execute_header
+exit_cleanup
+temize
+2dev_
+9s_a_socket
+=wildmatch
+Nmplied_dirs
+Sgnore_
+3stant_progress
+Cplace
+efo_levels
+flist
+hard_links
+9compression_level
+rc_file
+$kip
+:parse_
+>ys_
+Nock
+ell_
+%utting_down
+flist_stats
+nk_stat
+mit_output_verbosity
+0tmatch_array
+Nst_only
+sum_len
+(vs_exclude
+grtimes_ndx
+ange_
+mod_modes
+pathname
+local_filter_dir
+$y_alloc
+$dfour_
+Xunge_symlinks
+_kpath_dest_arg
+'tch_
+*ybe_
+lob_expand
+;roup
+<ot_
+nerate_files
+allgroups
+tmpname
+(backup_name
+/hlink_num
+8acl
+@xattr
+Astat_xattr
+irlist
+vice_size
+l_for_flag
+0fault_nno_list
+9cimal_point
+;pdat
+!determined_hostname
+ke_file
+p_file
+rver_options
+1e_token
+extra_file_list
+protected_args
+2token
+;id_lists
+<acl
+ter_list
+_list
+ule_template
+obust_
+.printf
+.flush
+.aw_arg
+'set_
+0duce_iobuf_size
+1rr_names
+Rlative_paths
+eive
+@urse
+additional_file_list
+token
+;user_name
+<group_name
+<id_list
+<xattr_request
+_name
+ree_
+d_pair
+ist_
+ush_
+ndx_p
+Yeof
+Yreceiving_enabled
+or_ndx
+has_prefix
+ignore_dirness
+%rite_
+%ildmatch
+_am_i
+le_file
+bufs
+_opt
+del_stats
+4args
+4int
+6proxy_protocol_header
+@only
+_and_attrs
+sums
+aemon_
+>param_list
+bry_run
+eir_flist
+st_mode
+/fault_
+>bug_levels
+ipth_ndx
+nonblocking
+blocking
+io_timeout
+<xattr
+Bdparams
+Lenv_num
+e_attrs
+ter_dir
+g_int
+ze_only
+)rst_flist
+ish_
+d_filename_suffix
+transfer
+hard_link
+hanged_attrs
+ache_tmp_
+ck_check_ok
+1dd_
+<uth_
+Vppend_mode
+acls_ndx
+omic_create
+imes_ndx
+sum_
+batch_flags
+ilter
+finished_files
+hostspec
+Tld_style_args
+Vrig_umask
+Zne_file_system
+]mit_
+tion_error
+tmpfile
+socket_out_wrapped
+=batch_files
+?noatime
+ose_all
+ient_
+'aim_connection
+_fname
+disable
+child_pid
+Sgot_literal
+_pid
+ccessful_send
+ush_local_filters
+Cm_process
+Cermstring
+ ssword_file
+tial_dir
+filter_
+'arguments
+1name_map
+p_local_filters
+0umeric_ids
+_is_excluded
+cvt_
+ule_prefix
+edo_num
+int_
+\une_empty_dirs
+child_argv
+rsync_version
+imestring
+rim_trailing_slashes
+,weak_mode
+@mpdir
+dotal_data_
+zzy_
+fname
+module_path
+ unt_dir_elements
+`oked_arg
+cunsafe_links
+clinks
+uman_readable
+ndle_partial_dir
+rd_link_
++open
+,punch_hole
+-big_
+Oxfers
+ill_all
+eep_
+]luge_around_eof
+k_range
+_module
+nitize_path
+me_time
+!fe_
+&op_
+5dout_format
+ingjoin
+ nect_timeout
+ ig_file
+join
+ name_ndx
+rmalize_path
+!op_io_until_death
+Qn_perishable_cnt
+afe_symlink
+!ort_ndx
+distance
+!basis
+Mlock
+Vwlimit
+tbag_
+"nd_address
+"set_bit
+"next_bit
+#nd_progress
+Carly_input_file
+_ol_nulls
+pand_item_list
+#tra_flist_sending_enabled
+#ward_flist_data
+memzero
+$delete
+leep
+ut_of_memory
+$verflow_exit
+as_hex
+$init
+)update
+)end
+%nt_
+process
+%for_receiver
+exec
+%cmd
+%int
+7longint
+7ndx
+8file
+l_stats
+&vices
+3write_batch
+8accept_loop
+=inband_exchange
+Mdaemon
+erver
+&ocket_client
+'addr
+?name
+ember_
+children
+'initial_stats
+sum_name
+(ompress_choice
+ecksum_choice
+(mod
+_for_type
+(gth
+nonical_checksum
+(che_tmp_
+@lled_from_signal_handler
+hecksum
+)reate_time
+)ter_list
+)total
+Yold_total
+Yextra_cnt
+*report
+*hard_links
+:uid
+<gid
+<acl_ids
+nlink
+*time
+ymlink
++tat
+,etattrlist_
++chown
+,utimes
++dir
+,stemp
+hmod
++alloc
+Sompression
+mdir
+,ename
+,eek
+,ync
+,crtime
+nsat
+-file_
+-format_has
+.delete
+/exit
+/before_transfer
+-tem
+close
+.reopen
+.name
+bformat
+serr
+.nc_
+log_item
+/add_e_option
+1flush_socket
+5send_keepalive
+5ATTRS_REPORT
+ete_
+/_def_xattr_acl
+Bay_updates
+item
+0before
+`after
+`during
+aexcluded
+amode
+output_levels
+0daemon_vars
+gate_output_levels
+1ed_
+t_dest_
+1low
+Mways_checksum
+1type
+1symlinks
+2yte
+4atch
+_int
+2s_to_gen
+3flush
+5printf
+8timeout
+et_sock_fds
+3tart_
+rement_active_files
+3_recurse
+ilesfrom_forwarding
+3list_forward
+3rror
+multiplex_
+4buffering_
+4ongint
+_old
+buffering_
+4multiplex_
+5out
+flist_forward
+5write_batch
+8at_utime
+hortint
+6buf
+6um_head
+7tream_flags
+6string
+6long
+6igbuf
+7yte
+8atch
+um_head
+7hortint
+7buf
+7string
+7long
+llow_inc_recurse
+ni_by_n
+9umber_separator
+ate_choice_vs_env
+find
+9destroy
+check
+:one
+:ped_deletes
+:matched
+?compress
+ompression
+;urrent_file_index
+to_user
+;ndx
+to_group
+;age
+_to_uid
+;map
+_to_gid
+<map
+ocket_options
+=tat_xattr
+table_
+=little
+=destroy
+=find
+usage
+>main
+Mfilter_list
+cvsignore
+>perms_for_dir
+Aaf_hint
+>files
+write_file
+?ok_after_signal
+?ptr
+_shell_file
+@r_symlink_times
+@xattrs
+_acl
+_request
+attr
+Bfer
+Umit_id0_names
+_diff
+As_ndx
+Bstat
+gress_init
+Wper_seed_order
+ped_child
+child
+Cserver
+bind_address
+Fauth_users
+Ggid
+Hhosts_
+Jwrite_only
+Dont_compress
+chroot
+Egid
+Euid
+otd_file
+Eax_
+Kunge_symlinks
+id_file
+Fostxfer_exec
+Iath
+Fecrets_file
+Jyslog_
+Jtrict_modes
+en_backlog
+sync_port
+oxy_protocol
+Gexfer_exec
+harset
+Gomment
+arly_exec
+Gxclude
+_from
+Hake_super
+Korward_lookup
+allow
+Hdeny
+Hgnore_
+lude
+Homing_chmod
+ck_file
+Ig_f
+Iormat
+_converter
+utgoing_chmod
+Ipen_noatime
+fuse_options
+Jad_only
+Lverse_lookup
+Jfacility
+Jse_chroot
+emp_dir
+Kimeout
+Kransfer_logging
+connections
+Kverbosity
+Knonreadable
+eric_ids
+L_modules
+Lber
+call
+Mpid
+Med_lull
+access
+Minc_recurse
+T8bit_chars
+Ntch_
+Sckup_
+e64_encode
+Nis_dir
+Nclient
+Nuser
+_array
+gettimeofday
+Oacl_
+Rfgetxattr
+Odnum
+begin
+Oupdate
+Oresult
+Pdestroy
+Palloc
+Pfree_old
+Pboundary
+get_
+Qinit
+Qcreate_entry
+Qset_
+Qdelete_def_file
+Qfree_acl
+entry
+Qfile
+Qinfo
+acl_syscall_error
+Rdetach
+getxattr
+Rsetxattr
+Rremovexattr
+Rlistxattr
+Srecv
+Schck
+gen_fd
+Xname
+hecksums
+Sompressions
+Tsize
+Talloc
+n_size
+Tssing_args
+tput_
+Tneeds_newline
+from_
+U_from
+aystem_dev
+Uhost
+cconvert
+Usum_type
+Uflags_as_varint
+s2stderr
+Udone_cnt
+Vort
+ing_io
+V_size
+Zgenerator
+[daemon
+tarting_up
+_level
+ocol_version
+Wect_args
+Wet_options
+Xopts
+kill_signal
+Xxfer_error
+h_fd
+Xtream_flags
+file_fd
+Xstat_table
+ule_
+Xify_window
+Ydir
+Ysum_len
+xattr_filter
+Ystderr_opt
+keeps_checksum
+Zsymlink_iconv
+gfile_sum
+onnection
+Zhmod_modes
+eceiver
+Zoot
+type
+[choice
+`seed
+perishable
+[times
+^non_existing
+evices
+\irlinks
+serve_
+\allocate
+]devices
+]specials
+`crtimes
+`uid
+`gid
+`hard_links
+cmtimes
+eperms
+eexecutability
+exattrs
+e_only
+]ing_basis_file
+^dirlinks
+xisting
+^rrors
+^dir
+_len
+_ve_source_files
+option
+_protocol
+_cnt
+`safe_inc_flist
+ress_choice
+`at_flags
+`cls
+_files
+ad_len
+unsorted_flist
+amessages_from_generator
+_writemax
+_has_
+bo_or_i
+o_or_i
+dbuf
+iremainder
+rver
+dnder
+dir_times
+elink_times
+_partial
+fwritten
+xattr_optim
+fprogress_now
+_flist
+gr_dir
+depth
+hlen
+huid
+",<<
+``t`
+LLLLLL
+<<<<<<<<<<<<<<<<<<
+__exit_cleanup
+__mh_execute_header
+__out_of_memory
+__overflow_exit
+_acls_ndx
+_add_gid
+_add_uid
+_allow_8bit_chars
+_allow_access
+_allow_inc_recurse
+_allowed_lull
+_alt_dest_opt
+_alt_dest_type
+_always_checksum
+_am_daemon
+_am_generator
+_am_receiver
+_am_root
+_am_sender
+_am_server
+_am_starting_up
+_append_mode
+_atimes_ndx
+_atomic_create
+_auth_client
+_auth_server
+_auth_user
+_backup_dir
+_backup_dir_buf
+_backup_dir_len
+_backup_dir_remainder
+_backup_suffix
+_backup_suffix_len
+_base64_encode
+_basis_dir
+_basis_dir_cnt
+_batch_fd
+_batch_gen_fd
+_batch_name
+_batch_sh_fd
+_batch_stream_flags
+_bind_address
+_bitbag_create
+_bitbag_next_bit
+_bitbag_set_bit
+_block_size
+_blocking_io
+_bwlimit
+_bwlimit_writemax
+_cache_tmp_acl
+_cache_tmp_xattr
+_called_from_signal_handler
+_canonical_checksum
+_change_dir
+_change_local_filter_dir
+_change_pathname
+_check_batch_flags
+_check_filter
+_check_for_finished_files
+_check_for_hostspec
+_checksum_choice
+_checksum_seed
+_checksum_type
+_chmod_modes
+_claim_connection
+_clean_fname
+_cleanup_child_pid
+_cleanup_disable
+_cleanup_got_literal
+_cleanup_set
+_cleanup_set_pid
+_client_addr
+_client_name
+_client_run
+_close_all
+_compat_flags
+_compress_choice
+_conf_strtok
+_config_file
+_connect_timeout
+_cooked_argc
+_cooked_argv
+_copy_as
+_copy_devices
+_copy_dirlinks
+_copy_file
+_copy_links
+_copy_unsafe_links
+_copy_xattrs
+_count_dir_elements
+_crtimes_ndx
+_csum_len_for_type
+_csum_length
+_cur_flist
+_curr_dir
+_curr_dir_depth
+_curr_dir_len
+_cvs_exclude
+_daemon_chmod_modes
+_daemon_connection
+_daemon_filter_list
+_daemon_main
+_daemon_usage
+_debug_levels
+_default_af_hint
+_default_cvsignore
+_default_perms_for_dir
+_del_def_xattr_acl
+_delay_updates
+_delete_after
+_delete_before
+_delete_during
+_delete_excluded
+_delete_item
+_delete_mode
+_depth_ndx
+_dest_mode
+_dir_flist
+_do_big_dnum
+_do_big_num
+_do_calloc
+_do_chmod
+_do_compression
+_do_compression_level
+_do_fork
+_do_fstat
+_do_fsync
+_do_ftruncate
+_do_lchown
+_do_link
+_do_lseek
+_do_lstat
+_do_lutimes
+_do_mkdir
+_do_mknod
+_do_mkstemp
+_do_open
+_do_punch_hole
+_do_rename
+_do_rmdir
+_do_setattrlist_crtime
+_do_setattrlist_times
+_do_stat
+_do_symlink
+_do_unlink
+_do_utimensat
+_do_utimes
+_do_xfers
+_dparam_list
+_dry_run
+_early_input_file
+_end_progress
+_eol_nulls
+_expand_item_list
+_extra_flist_sending_enabled
+_f_name
+_f_name_buf
+_f_name_cmp
+_f_name_has_prefix
+_fd_pair
+_file_checksum
+_file_extra_cnt
+_file_old_total
+_file_total
+_files_from
+_filesfrom_convert
+_filesfrom_fd
+_filesfrom_host
+_filesystem_dev
+_filter_list
+_find_filename_suffix
+_finish_hard_link
+_finish_transfer
+_first_flist
+_flist_cnt
+_flist_csum_len
+_flist_eof
+_flist_find
+_flist_find_ignore_dirness
+_flist_find_name
+_flist_for_ndx
+_flist_free
+_flist_ndx_pop
+_flist_ndx_push
+_flist_receiving_enabled
+_flush_ok_after_signal
+_flush_write_file
+_force_delete
+_force_memzero
+_forward_flist_data
+_free_acl
+_free_sums
+_free_xattr
+_full_fname
+_full_module_path
+_full_write
+_fuzzy_basis
+_fuzzy_distance
+_generate_files
+_get_acl
+_get_backup_name
+_get_checksum1
+_get_checksum2
+_get_create_time
+_get_decimal_point
+_get_default_nno_list
+_get_del_for_flag
+_get_device_size
+_get_dirlist
+_get_hlink_num
+_get_nni_by_name
+_get_nni_by_num
+_get_number_separator
+_get_redo_num
+_get_rule_prefix
+_get_stat_xattr
+_get_tmpname
+_get_xattr
+_get_xattr_acl
+_getallgroups
+_gid_ndx
+_gid_to_group
+_glob_expand
+_glob_expand_module
+_got_kill_signal
+_got_xfer_error
+_group_to_gid
+_groupmap
+_handle_partial_dir
+_hard_link_check
+_hard_link_one
+_hashlittle
+_hashtable_create
+_hashtable_destroy
+_hashtable_find
+_human_readable
+_ic_chck
+_ic_recv
+_ic_send
+_iconv_opt
+_iconvbufs
+_idev_destroy
+_idev_find
+_ignore_errors
+_ignore_existing
+_ignore_non_existing
+_ignore_perishable
+_ignore_times
+_implied_dirs
+_inc_recurse
+_increment_active_files
+_info_levels
+_init_compression_level
+_init_flist
+_init_hard_links
+_inplace
+_inplace_partial
+_instant_progress
+_io_end_buffering_in
+_io_end_buffering_out
+_io_end_multiplex_in
+_io_end_multiplex_out
+_io_error
+_io_flush
+_io_printf
+_io_set_sock_fds
+_io_start_buffering_in
+_io_start_buffering_out
+_io_start_multiplex_in
+_io_start_multiplex_out
+_io_timeout
+_is_a_socket
+_itemize
+_iwildmatch
+_keep_dirlinks
+_keep_partial
+_kill_all
+_kluge_around_eof
+_limit_output_verbosity
+_link_stat
+_list_only
+_litmatch_array
+_local_child
+_local_server
+_lock_range
+_log_before_transfer
+_log_delete
+_log_exit
+_log_format_has
+_log_init
+_log_item
+_logfile_close
+_logfile_format
+_logfile_format_has_i
+_logfile_format_has_o_or_i
+_logfile_name
+_logfile_reopen
+_lp_auth_users
+_lp_bind_address
+_lp_charset
+_lp_comment
+_lp_daemon_chroot
+_lp_daemon_gid
+_lp_daemon_uid
+_lp_dont_compress
+_lp_early_exec
+_lp_exclude
+_lp_exclude_from
+_lp_fake_super
+_lp_filter
+_lp_forward_lookup
+_lp_gid
+_lp_hosts_allow
+_lp_hosts_deny
+_lp_ignore_errors
+_lp_ignore_nonreadable
+_lp_include
+_lp_include_from
+_lp_incoming_chmod
+_lp_list
+_lp_listen_backlog
+_lp_load
+_lp_lock_file
+_lp_log_file
+_lp_log_format
+_lp_max_connections
+_lp_max_verbosity
+_lp_motd_file
+_lp_munge_symlinks
+_lp_name
+_lp_name_converter
+_lp_num_modules
+_lp_number
+_lp_numeric_ids
+_lp_open_noatime
+_lp_outgoing_chmod
+_lp_path
+_lp_pid_file
+_lp_postxfer_exec
+_lp_prexfer_exec
+_lp_proxy_protocol
+_lp_read_only
+_lp_refuse_options
+_lp_reverse_lookup
+_lp_rsync_port
+_lp_secrets_file
+_lp_socket_options
+_lp_strict_modes
+_lp_syslog_facility
+_lp_syslog_tag
+_lp_temp_dir
+_lp_timeout
+_lp_transfer_logging
+_lp_uid
+_lp_use_chroot
+_lp_write_only
+_main
+_make_backup
+_make_backups
+_make_file
+_make_path
+_map_file
+_map_ptr
+_match_acl_ids
+_match_gid
+_match_hard_links
+_match_report
+_match_sums
+_match_uid
+_max_alloc
+_max_delete
+_max_size
+_maybe_ATTRS_REPORT
+_maybe_add_e_option
+_maybe_flush_socket
+_maybe_log_item
+_maybe_send_keepalive
+_mdfour_begin
+_mdfour_result
+_mdfour_update
+_min_size
+_missing_args
+_mkpath_dest_arg
+_modify_window
+_module_dir
+_module_dirlen
+_module_id
+_msgdone_cnt
+_msgs2stderr
+_msleep
+_munge_symlinks
+_my_alloc
+_name_is_excluded
+_namecvt_call
+_namecvt_pid
+_need_messages_from_generator
+_need_unsorted_flist
+_negate_output_levels
+_no_acl_syscall_error
+_no_detach
+_non_perishable_cnt
+_noop_io_until_death
+_normalize_path
+_numeric_ids
+_old_style_args
+_omit_dir_times
+_omit_link_times
+_one_file_system
+_open_batch_files
+_open_noatime
+_open_socket_out_wrapped
+_open_tmpfile
+_option_error
+_orig_umask
+_our_gid
+_our_uid
+_output_motd
+_output_needs_newline
+_parse_arguments
+_parse_checksum_choice
+_parse_chmod
+_parse_compress_choice
+_parse_csum_name
+_parse_filter_file
+_parse_filter_str
+_parse_name_map
+_partial_dir
+_partial_dir_fname
+_password_file
+_pathjoin
+_pathname_ndx
+_permstring
+_pid_file_fd
+_pid_stat_table
+_piped_child
+_pm_process
+_pool_alloc
+_pool_boundary
+_pool_create
+_pool_destroy
+_pool_free_old
+_pop_local_filters
+_preallocate_files
+_preallocated_len
+_preserve_acls
+_preserve_atimes
+_preserve_crtimes
+_preserve_devices
+_preserve_executability
+_preserve_gid
+_preserve_hard_links
+_preserve_links
+_preserve_mtimes
+_preserve_perms
+_preserve_specials
+_preserve_uid
+_preserve_xattrs
+_print_child_argv
+_print_rsync_version
+_progress_init
+_proper_seed_order
+_protect_args
+_protocol_version
+_prune_empty_dirs
+_push_local_filters
+_quick_check_ok
+_quiet
+_raw_argc
+_raw_argv
+_read_args
+_read_batch
+_read_buf_
+_read_byte
+_read_del_stats
+_read_int
+_read_line
+_read_line_old
+_read_longint
+_read_ndx
+_read_ndx_and_attrs
+_read_only
+_read_proxy_protocol_header
+_read_sbuf
+_read_shortint
+_read_stream_flags
+_read_sum_head
+_read_varint
+_read_varlong
+_read_vstring
+_receive_acl
+_receive_xattr
+_receiver_symlink_times
+_recurse
+_recv_additional_file_list
+_recv_file_list
+_recv_files
+_recv_filter_list
+_recv_group_name
+_recv_id_list
+_recv_token
+_recv_user_name
+_recv_xattr_request
+_reduce_iobuf_size
+_relative_paths
+_remember_children
+_remember_initial_stats
+_remote_option_cnt
+_remote_options
+_remote_protocol
+_remove_source_files
+_rerr_names
+_reset_daemon_vars
+_reset_output_levels
+_rflush
+_robust_rename
+_robust_unlink
+_rprintf
+_rsync_path
+_rsync_port
+_rsync_version
+_rsyserr
+_rule_template
+_rwrite
+_safe_arg
+_safe_symlinks
+_same_time
+_sanitize_path
+_sanitize_paths
+_saw_stderr_opt
+_saw_xattr_filter
+_see_token
+_send_acl
+_send_extra_file_list
+_send_file_list
+_send_files
+_send_filter_list
+_send_id_lists
+_send_msg
+_send_msg_int
+_send_msgs_to_gen
+_send_protected_args
+_send_token
+_send_xattr
+_send_xattr_request
+_sender_file_sum
+_sender_keeps_checksum
+_sender_symlink_iconv
+_server_options
+_set_acl
+_set_allow_inc_recurse
+_set_blocking
+_set_compression
+_set_current_file_index
+_set_dparams
+_set_env_num
+_set_file_attrs
+_set_filter_dir
+_set_io_timeout
+_set_nonblocking
+_set_socket_options
+_set_stat_xattr
+_set_times
+_set_xattr
+_set_xattr_acl
+_setup_iconv
+_setup_protocol
+_shell_cmd
+_shell_exec
+_show_flist_stats
+_show_progress
+_shutting_down
+_sig_int
+_size_only
+_skip_compress
+_skip_hard_link
+_skip_matched
+_skipped_deletes
+_sock_f_in
+_sock_f_out
+_socket_options
+_sockopts
+_sparse_end
+_sparse_files
+_src_file
+_start_accept_loop
+_start_daemon
+_start_filesfrom_forwarding
+_start_flist_forward
+_start_inband_exchange
+_start_server
+_start_socket_client
+_start_write_batch
+_stats
+_stdout_format
+_stdout_format_has_i
+_stdout_format_has_o_or_i
+_stop_at_utime
+_stop_flist_forward
+_stop_write_batch
+_stringjoin
+_strlower
+_successful_send
+_sum_as_hex
+_sum_end
+_sum_init
+_sum_update
+_sys_acl_create_entry
+_sys_acl_delete_def_file
+_sys_acl_free_acl
+_sys_acl_get_entry
+_sys_acl_get_file
+_sys_acl_get_info
+_sys_acl_init
+_sys_acl_set_file
+_sys_acl_set_info
+_sys_fgetxattr
+_sys_gettimeofday
+_sys_lgetxattr
+_sys_llistxattr
+_sys_lremovexattr
+_sys_lsetxattr
+_timestring
+_tmpdir
+_total_data_read
+_total_data_written
+_trim_trailing_slashes
+_tweak_mode
+_uid_ndx
+_uid_to_user
+_uncache_tmp_acls
+_uncache_tmp_xattrs
+_unchanged_attrs
+_undetermined_hostname
+_unmake_file
+_unmap_file
+_unsafe_symlink
+_unsort_ndx
+_update_only
+_updating_basis_file
+_usage
+_use_qsort
+_use_safe_inc_flist
+_user_to_uid
+_usermap
+_valid_checksums
+_valid_compressions
+_validate_choice_vs_env
+_wait_for_receiver
+_wait_process
+_want_progress_now
+_want_xattr_optim
+_who_am_i
+_whole_file
+_wildmatch
+_wildmatch_array
+_write_batch
+_write_batch_shell_file
+_write_bigbuf
+_write_buf
+_write_byte
+_write_del_stats
+_write_devices
+_write_file
+_write_int
+_write_longint
+_write_ndx
+_write_sbuf
+_write_shortint
+_write_stream_flags
+_write_sum_head
+_write_varint
+_write_varlong
+_write_vstring
+_x_lstat
+_x_stat
+_xattr_diff
+_xattrs_ndx
+_xfer_dirs
+_xfer_flags_as_varint
+_xfersum_type
+_xmit_id0_names
+radr://5614542
+3jRg
+A"@F
+Z04{
+:^+}|
+ )t2&
+T:7"
+ywyO
+hNng
+A*,M
+~4yp
++YW[
+X <^
+\%SP`
+*NQZ
+;rB-
+[p8T
+<EX]
+V|p!]
+dL:%
+qTO"
+?-oArC
+$A>j
+h_sk
+"_Tr4={>DMM
+>~j$
+kA7MW
+,"1K
+rlB^
+G8a|
+8"?M
+=GOp@g
+7rpFeJW
+UrlkE-
+MZ_S
+Mg4\Ch!
+1u)E|K/.
+A1YF
+a8S?
+85V:
+ .yX
+subject.CN
+j<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>platform-application</key>
+<true/>
+<key>com.apple.private.security.no-container</key>
+<key>com.apple.private.skip-library-validation</key>
+</dict>
+</plist>
+platform-application
+'com.apple.private.security.no-container
+)com.apple.private.skip-library-validation

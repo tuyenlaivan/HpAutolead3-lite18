@@ -1,0 +1,282 @@
+__TEXT
+__text
+__stubs
+__init_offsets
+__objc_methlist
+__const
+__cstring
+__unwind_info
+__objc_classname__TEXT
+__objc_methname
+__objc_methtype
+__objc_stubs
+__DATA_CONST
+__got
+__cfstring
+__objc_classlist__DATA_CONST
+__objc_catlist
+__objc_imageinfo__DATA_CONST
+__objc_const
+__DATA
+__objc_selrefs
+__objc_classrefs__DATA
+__objc_superrefs__DATA
+__objc_ivar
+__objc_data
+__bss
+__LINKEDIT
+/usr/lib/libprefs.dylib
+/usr/lib/libobjc.A.dylib
+/System/Library/Frameworks/Foundation.framework/Foundation
+/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+/System/Library/Frameworks/UIKit.framework/UIKit
+/Library/Frameworks/CydiaSubstrate.framework/CydiaSubstrate
+/System/Library/PrivateFrameworks/Preferences.framework/Preferences
+/usr/lib/libc++.1.dylib
+/usr/lib/libSystem.B.dylib
+/var/jb/usr/lib
+/usr/lib
+7@7A
+7V7A
+@pl_filter
+libprefs! %s:%d: %@
+prefs.xm
+loading specifiers for a custom bundle.
+There appears to have been an error restoring these preferences!
+pl_alt_plist_name
+There appears to be an error with these preferences!
+cellType
+detailControllerClass
+pl_bundle
+Localizing specifiers for a localized bundle.
+headerDetailText
+placeholder
+staticTextMessage
+Error
+Generating error specifiers for a failed bundle %@ :(
+There was an error loading the preference bundle for %@: %@
+errorText
+errorDetailText
+Hide Details
+ERROR_DETAIL_TEXT
+PSTitleValueCell
+UIPasteboard
+Show Details
+Checking filter %@
+CoreFoundationVersion
+%@ <= CF Version (%f) < %@
+Filter matched
+Filter did not match
+items
+bundle
+Preferences
+bundlePath
+/Library/PreferenceBundles/%@.bundle
+/System/Library/PreferenceBundles/%@.bundle
+Discarding specifier for missing isBundle bundle %@.
+is a bundle: %@!
+is NOT a bundle, so we're giving it %@!
+loading specifiers!
+_bundleControllers
+loaded specifiers!
+It's confirmed! There are Specifiers here, Captain!
+isController
+libprefs loaded!
+PSListController
+NSBundle
+PrefsRootController
+PSFooterTextGroupKey
+PSStaticTextGroupKey
+PSButtonCell
+-[<PSListController: %p> controllerForSpecifier:%@]
+_specifier
+/System/Library/PreferenceBundles
+/Library/PreferenceBundles
+In pl_lazyLoadBundleCore for %@ (%s), specifier %@
+%%orig is %p.
+error loading %@: %@
+lazyLoadBundle:%@ (bundle path %@) failed.
+Failed to load PreferenceBundle at %@: %@
+NSDebugDescription
+Loading specifiers from plist %@.
+Loading specifiers from PSListController's specifier's properties.
+bundleControllers is %p.
+PLCustomListController
+PLLocalizedListController
+PLFailedBundleListController
+libprefs
+defaultManager
+dictionaryWithObjectsAndKeys:
+setObject:forKey:
+localizedStringForKey:value:table:
+countByEnumeratingWithState:objects:count:
+numberWithBool:
+fileExistsAtPath:
+stringWithFormat:
+loadAndReturnError:
+addObject:
+cellTypeFromString:
+description
+isLoaded
+rootController
+initWithArray:
+preferenceSpecifierNamed:target:set:get:detail:cell:edit:
+bounds
+userInfo
+generalPasteboard
+shortTitleDictionary
+setString:
+objectForKey:
+specifier
+removeObjectsInArray:
+performSelectorOnMainThread:withObject:waitUntilDone:
+view
+isSubclassOfClass:
+setRootController:
+mutableCopy
+isEqualToString:
+emptyGroupSpecifier
+rangeOfString:options:
+init
+titleDictionary
+addSpecifiersFromArray:animated:
+copy
+floatValue
+objectAtIndex:
+boolValue
+setIdentifier:
+arrayWithObjects:
+setTitleDictionary:
+setSpecifierID:
+lastPathComponent
+dictionary
+setShortTitleDictionary:
+properties
+setParentController:
+stringByReplacingCharactersInRange:withString:
+name
+count
+removePropertyForKey:
+propertyForKey:
+array
+localizedDescription
+setName:
+removeContiguousSpecifiers:animated:
+setProperty:forKey:
+specifiers
+setTitle:
+navigationTitle
+hideErrorDetails:
+reloadSpecifier:
+showErrorDetails:
+errorSpecifiers
+setErrorSpecifiers:
+_errorSpecifiers
+T@"NSArray",&,V_errorSpecifiers
+preferenceLoaderBundle
+environmentPassesPreferenceLoaderFilter:
+T@"NSBundle",R,&,N
+specifiersFromEntry:sourcePreferenceLoaderBundlePath:title:
+controllerForSpecifier:
+bundleWithPath:
+lazyLoadBundle:
+loadSpecifiersFromPlistName:target:
+initForContentSize:
+setSpecifier:
+@16@0:8
+v24@0:8@16
+@"NSArray"
+B24@0:8@16
+@40@0:8@16@24@32
+_MSHookMessageEx
+_NSClassFromString
+_NSLog
+_OBJC_IVAR_$_PSListController._specifiers
+_OBJC_IVAR_$_PSSpecifier.action
+_PSActionKey
+_PSBundleIsControllerKey
+_PSBundlePathKey
+_PSLazilyLoadedBundleKey
+_PSTitleKey
+_SpecifiersFromPlist
+___stack_chk_fail
+___stack_chk_guard
+_class_addMethod
+_class_getInstanceVariable
+_dlclose
+_dlopen
+_dlsym
+_ivar_getOffset
+_kCFCoreFoundationVersionNumber
+_objc_alloc
+_objc_autorelease
+_objc_enumerationMutation
+_objc_getClass
+_objc_getProperty
+_objc_msgSend
+_objc_msgSendSuper2
+_objc_opt_class
+_objc_opt_isKindOfClass
+_objc_opt_respondsToSelector
+_objc_release
+_objc_retain
+_objc_setProperty_atomic
+_object_getClass
+_sel_getName
+___CFConstantStringClassReference
+_OBJC_CLASS_$_PSSpecifier
+_OBJC_CLASS_$_PSListController
+_OBJC_CLASS_$_NSString
+_OBJC_CLASS_$_NSMutableArray
+_OBJC_CLASS_$_NSMutableDictionary
+_OBJC_CLASS_$_NSNumber
+_OBJC_CLASS_$_PSTableCell
+_OBJC_CLASS_$_NSDictionary
+_OBJC_CLASS_$_NSArray
+_OBJC_CLASS_$_NSFileManager
+_OBJC_CLASS_$_NSBundle
+_OBJC_CLASS_$_PSViewController
+__objc_empty_cache
+_OBJC_METACLASS_$_PSListController
+_OBJC_METACLASS_$_NSObject
+CustomListController
+FailedBundleListController
+YLocalizedListController
+CLASS_$_PL
+METACLASS_$_PL
+LocalizedListController
+OBJC_
+ePLFilterKey
+T04x8
+(44((
+5dT 
+,Dd,
+8t4 
+,Dd0
+                                                                   
+_OBJC_CLASS_$_PLCustomListController
+_OBJC_CLASS_$_PLFailedBundleListController
+_OBJC_CLASS_$_PLLocalizedListController
+_OBJC_METACLASS_$_PLCustomListController
+_OBJC_METACLASS_$_PLFailedBundleListController
+_OBJC_METACLASS_$_PLLocalizedListController
+_PLFilterKey
+radr://5614542
+libprefs.dylib.2592c12e.unsigned
+Ap*O(
+m;Cq
+rpoK
+Do`D
+7Yjw'F
+ libprefs.dylib.2592c12e.unsigned
+subject.CN
+__auth_stubs
+__AUTH_CONST
+__auth_got
+__OBJC_CONST
+__objc_class_ro
+__AUTH
+h"L9
+)<<,0
+6dT 
+Hujp+

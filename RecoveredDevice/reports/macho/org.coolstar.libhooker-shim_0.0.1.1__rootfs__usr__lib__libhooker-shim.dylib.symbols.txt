@@ -1,0 +1,10 @@
+radr://5614542
+_LHCloseImage
+_LHFindSymbols
+_LHHookFunctions
+_LHOpenImage
+_LHStrError
+_MSFindSymbol
+_MSGetImageByName
+_MSHookFunction
+dyld_stub_binder

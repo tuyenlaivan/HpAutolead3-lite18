@@ -1,0 +1,85 @@
+<Project Sdk="Microsoft.NET.Sdk.WindowsDesktop">
+  <PropertyGroup>
+    <AssemblyName>HpAutolead</AssemblyName>
+    <GenerateAssemblyInfo>False</GenerateAssemblyInfo>
+    <OutputType>WinExe</OutputType>
+    <UseWindowsForms>True</UseWindowsForms>
+    <TargetFramework>net472</TargetFramework>
+    <PlatformTarget>x86</PlatformTarget>
+    <GenerateResourceUsePreserializedResources>true</GenerateResourceUsePreserializedResources>
+  </PropertyGroup>
+  <PropertyGroup>
+    <LangVersion>preview</LangVersion>
+    <AllowUnsafeBlocks>True</AllowUnsafeBlocks>
+    <CheckForOverflowUnderflow>False</CheckForOverflowUnderflow>
+    <!--
+      Chuẩn hóa build output cho mã khôi phục (decompiled) mà KHÔNG sửa logic, để bảo toàn hành vi giống tool gốc.
+      Các cảnh báo dưới đây đều lành tính và có chủ đích:
+        CS0219 - local decompiler gán hằng rồi không dùng (dead literal), không side-effect.
+        CS0414 - field 'Form1Reg.timenext' gán nhưng chưa dùng; giữ nguyên theo bản gốc.
+        CS0618 - API lỗi thời được dùng CÓ CHỦ ĐÍCH: Thread.Suspend/Resume (ThreadManager),
+                 SessionOptions.GiveUpSecurityAndAcceptAnySshHostKey (WinSCP). Sửa sẽ đổi hành vi.
+        CS0649 - field WinForms designer 'MyVncControl.components' luôn null theo thiết kế.
+      Nếu cần soi lại, bỏ dòng NoWarn để thấy đầy đủ 16 cảnh báo như build.log.
+    -->
+    <NoWarn>CS0219;CS0414;CS0618;CS0649</NoWarn>
+  </PropertyGroup>
+  <PropertyGroup>
+    <ApplicationIcon>app.ico</ApplicationIcon>
+    <RootNamespace />
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="System.Resources.Extensions" Version="4.7.1" />
+    <PackageReference Include="System.Memory" Version="4.5.5" />
+    <PackageReference Include="System.Runtime.CompilerServices.Unsafe" Version="6.0.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <Reference Include="IPAddressControlLib">
+      <HintPath>..\IPAddressControlLib.dll</HintPath>
+    </Reference>
+    <Reference Include="jLib">
+      <HintPath>..\jLib.dll</HintPath>
+    </Reference>
+    <Reference Include="WinSCPnet">
+      <HintPath>..\WinSCPnet.dll</HintPath>
+    </Reference>
+    <Reference Include="RemoteViewing">
+      <HintPath>..\RemoteViewing.dll</HintPath>
+    </Reference>
+    <Reference Include="Newtonsoft.Json">
+      <HintPath>..\Newtonsoft.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="Renci.SshNet">
+      <HintPath>..\Renci.SshNet.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Core" />
+    <Reference Include="plist-cil">
+      <HintPath>..\plist-cil.dll</HintPath>
+    </Reference>
+    <Reference Include="INIFileParser">
+      <HintPath>..\INIFileParser.dll</HintPath>
+    </Reference>
+    <Reference Include="DotNetZip">
+      <HintPath>..\DotNetZip.dll</HintPath>
+    </Reference>
+    <Reference Include="RemoteViewing.Windows.Forms">
+      <HintPath>..\RemoteViewing.Windows.Forms.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Text.Json">
+      <HintPath>..\System.Text.Json.dll</HintPath>
+    </Reference>
+    <Reference Include="RestSharp">
+      <HintPath>..\RestSharp.dll</HintPath>
+    </Reference>
+    <Reference Include="Routrek.Granados">
+      <HintPath>..\Routrek.Granados.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Runtime.Serialization" />
+    <Reference Include="NodaTime">
+      <HintPath>..\NodaTime.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="Microsoft.VisualBasic" />
+  </ItemGroup>
+</Project>

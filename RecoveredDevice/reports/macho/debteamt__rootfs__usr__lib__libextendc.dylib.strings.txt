@@ -1,0 +1,504 @@
+__TEXT
+__text
+__stubs
+__init_offsets
+__cstring
+__const
+__unwind_info
+__DATA_CONST
+__got
+__cfstring
+__objc_imageinfo__DATA_CONST
+__DATA
+__data
+__bss
+__common
+__LINKEDIT
+/usr/lib/libextendc.dylib
+AL.2
+/usr/lib/libobjc.A.dylib
+/System/Library/Frameworks/Foundation.framework/Foundation
+/System/Library/Frameworks/CoreFoundation.framework/CoreFoundation
+/usr/lib/libc++.1.dylib
+/usr/lib/libSystem.B.dylib
+/System/Library/Frameworks/CFNetwork.framework/CFNetwork
+s]8H
+?@9J
+)@yj
+")@y
+#69(
+'v9H
+'v9h
+)@yF
+)Q@9
+)ij8
+(i,8
+[Kids] PXChains: resolve: '%@'
+Failed to resolve hostname: %s
+[Kids] PXChains: resolve: '%s' - %@
+Failed to resolve valid address for hostname: %s
+[Kids] PXChains: %s
+[Kids] PXChains: %s %d
+[Kids] PXChains: %s %s
+DEBUG:pid[%d]:%s()
+index_from_internal_ip
+string_from_internal_ip
+at_get_ip_for_host
+srcMac/allocator_thread.c
+msg.h.msgtype == ATM_GETIP
+at_get_host_for_ip
+msg.h.msgtype == ATM_GETNAME
+at_init
+at_close
+sendmessage
+msg->h.datalen <= MSG_LEN_MAX
+getmessage
+wait_data
+pipe
+threadfunc
+l+1 < MSG_LEN_MAX
+DEBUG:pid[%d]:got cached ip for %s
+DEBUG:pid[%d]:realloc
+DEBUG:pid[%d]:out of mem
+DEBUG:pid[%d]:creating new entry %d for ip of %s
+DEBUG:pid[%d]:return err
+http
+socks4
+socks5
+dynamic_chain
+strict_chain
+random_chain
+round_robin_chain
+play
+down
+blocked
+busy
+kPROXY_CONF_FILE
+/private/etc/redirections.conf
+connect_proxy_chain
+Dynamic chain
+Round Robin chain
+Strict chain
+Random chain
+ ...  OK
+|DNS-request| %s 
+can't fork
+|DNS-response| %s is %s
+|DNS-response|: %s lookup error
+proxy_gethostbyname
+proxy_freeaddrinfo
+oo1_proxy_getaddrinfo
+srcMac/core.c
+(size_t)p == (size_t) space
+[Kids] %s  ...  %s:%d 
+ ...  timeout
+timed_connect
+true_connect
+chain_step
+<--ip conversion error!
+ ...  %s:%d 
+<--denied
+<--socket error or timeout!
+tunnel_to
+[Kids] error: maximum size of 255 for user/pass or domain name!
+[Kids] error: ip address conversion failed
+%s:%s
+CONNECT %s:%d HTTP/1.0
+Host: %s:%d
+%s%s%s
+Proxy-Authorization: Basic 
+error: SOCKS4 doesn't support ipv6 addresses
+mygetservbyname_r
+DEBUG:pid[%d]:[%s] %s %s:%d
+ [u=%s,p=%s]
+/etc/hosts
+gcc_init
+Calling close_range, but this platform does not provide this system call. 
+connect
+circular reference detected, aborting!
+resolveHostname2 DNSLF_FORKEXEC
+gethostbyname resolveHostname
+getnameinfo
+%%%u
+sendto
+DEBUG:pid[%d]:%s called from %s
+init_lib_wrapper
+PROXYCHAINS_QUIET_MODE
+gethostbyname
+getaddrinfo
+freeaddrinfo
+gethostbyaddr
+close
+close_range
+Cannot load symbol '%s' %s
+Cannot load symbol
+get_chain_data
+couldnt read configuration file
+%s %s %d %s %s
+error: invalid item in proxylist section: %s
+[ProxyList]
+tcp_read_time_out
+%s %d
+tcp_connect_time_out
+remote_dns_subnet
+%s %u
+localnet
+%s %53[^/]/%15s%c
+localnet format error
+%15[^:]%c%5hu%c
+[%45[^][]%1[]]%c%5hu%c
+%45[^][]%c
+localnet address or port error
+localnet address error
+%hu%c
+localnet netmask error
+# of localnet exceed %d.
+chain_len
+error: missing equals sign '=' in chain_len directive.
+quiet_mode
+proxy_dns_old
+proxy_dns
+proxy_dns_daemon
+%s %15[^:]:%5s
+proxy_dns_daemon format error
+bogus proxy_dns_daemon address
+dnat
+%s %21[^ ] %21s
+dnat format error
+%15[^:]:%5s
+dnat original destination address error
+dnat effective destination address error
+DEBUG:pid[%d]:added dnat: orig-dst=%s orig-port=%d new-dst=%s new-port=%d
+# of dnat exceed %d.
+error: no valid proxy found in config
+ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789+/
+thread
+daemon
+4.1.7
+_CFArrayGetValueAtIndex
+_CFDataGetBytePtr
+_CFHostCreateWithName
+_CFHostGetAddressing
+_CFHostStartInfoResolution
+_CFStringCreateWithCString
+_NSLog
+___assert_rtn
+___chkstk_darwin
+___darwin_check_fd_set_overflow
+___error
+___memcpy_chk
+___memset_chk
+___snprintf_chk
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+___strcpy_chk
+_abort
+_access
+_atoi
+_bzero
+_calloc
+_dlerror
+_dlsym
+_dprintf
+_dup2
+_exit
+_fclose
+_fcntl
+_fgets
+_fopen
+_fork
+_fprintf
+_free
+_getenv
+_gethostent
+_gethostname
+_getpid
+_getservbyname
+_getsockopt
+_gettimeofday
+_inet_addr
+_inet_aton
+_inet_ntoa
+_inet_ntop
+_inet_pton
+_isspace
+_kCFAllocatorDefault
+_malloc
+_memcmp
+_memset
+_mmap
+_perror
+_pipe
+_poll
+_pthread_attr_destroy
+_pthread_attr_init
+_pthread_attr_setstacksize
+_pthread_create
+_pthread_join
+_pthread_mutex_destroy
+_pthread_mutex_init
+_pthread_mutex_lock
+_pthread_mutex_unlock
+_pthread_once
+_rand
+_read
+_realloc
+_recvfrom
+_select
+_send
+_socket
+_srand
+_sscanf
+_strchr
+_strcmp
+_strlen
+_strncmp
+_strrchr
+_time
+_usleep
+_waitpid
+_write
+___CFConstantStringClassReference
+make_internal_ip
+hostsreader_
+num_
+localnet_addr
+dns_
+mote_dns_subnet
+q_pipefd
+olveHostname
+p_pipefd
+dex_from_internal_ip
+it_once
+tring_from_internal_ip
+endto
+get_
+init
+ip_for_host
+host_for_ip
+roxy
+isnumericipv4
+stringfromipv4
+_config_path
+hostby
+addrinfo
+nameinfo
+chains_
+write_log
+max_chain
+resolver
+lose
+hain_type_strmap
+nnect
+_proxy_chain
+initialize
+unload
+type_strmap
+state_strmap
+hostbyname
+_old
+ump_proxy_chain
+alias_hash
+nats
+open
+ip_for_name
+numeric_ip_for_name
+_range
+name
+addr
+daemon_get_host_for_ip
+resolver_string
+set_daemon
+et_version
+ot_chain_data
+roxy_
+count
+offset
+dnats
+rue_
+connect_time_out
+read_time_out
+onnect
+HL`\
+A8d$(($
+P0\l@P(
+Tl 4 ,h
+Tl 4 ,
+$xX(
+$(p$
+_at_close
+_at_get_host_for_ip
+_at_get_ip_for_host
+_at_init
+_chain_type_strmap
+_close
+_close_range
+_connect
+_connect_proxy_chain
+_core_initialize
+_core_unload
+_dalias_hash
+_dnats
+_dump_proxy_chain
+_freeaddrinfo
+_get_config_path
+_getaddrinfo
+_gethostbyaddr
+_gethostbyname
+_getnameinfo
+_hostsreader_close
+_hostsreader_get
+_hostsreader_get_ip_for_name
+_hostsreader_get_numeric_ip_for_name
+_hostsreader_open
+_index_from_internal_ip
+_init_once
+_inlog1
+_inlog2
+_inlog3
+_localnet_addr
+_make_internal_ip
+_num_dnats
+_num_localnet_addr
+_oo1_proxy_getaddrinfo
+_pc_isnumericipv4
+_pc_stringfromipv4
+_proxy_freeaddrinfo
+_proxy_getaddrinfo
+_proxy_gethostbyname
+_proxy_gethostbyname_old
+_proxy_state_strmap
+_proxy_type_strmap
+_proxychains_ct
+_proxychains_get_version
+_proxychains_got_chain_data
+_proxychains_max_chain
+_proxychains_pd
+_proxychains_proxy_count
+_proxychains_proxy_offset
+_proxychains_quiet_mode
+_proxychains_resolver
+_proxychains_write_log
+_rdns_daemon_get_host_for_ip
+_rdns_get_host_for_ip
+_rdns_get_ip_for_host
+_rdns_init
+_rdns_resolver_string
+_rdns_set_daemon
+_remote_dns_subnet
+_req_pipefd
+_resolveHostname2
+_resolveHostname3
+_resp_pipefd
+_sendto
+_string_from_internal_ip
+_tcp_connect_time_out
+_tcp_read_time_out
+_true_close
+_true_close_range
+_true_connect
+_true_freeaddrinfo
+_true_getaddrinfo
+_true_gethostbyaddr
+_true_gethostbyname
+_true_getnameinfo
+_true_sendto
+_sendmessage
+_getmessage
+_initpipe
+_threadfunc
+_trywrite
+_wait_data
+_readmsg
+_tryread
+_ip_from_internal_list
+_dumpstring
+_check_path
+_calc_alive
+_select_proxy
+_start_chain
+_chain_step
+_release_all
+_gethostbyname_data_setstring
+_my_inet_aton
+_mygetservbyname_r
+__OSSwapInt16
+_release_busy
+_timed_connect
+_poll_retry
+_tunnel_to
+_encode_base_64
+_read_n_bytes
+_write_n_bytes
+_looks_like_numeric_ipv6
+_gcc_init
+_init_lib_wrapper
+_intsort
+_is_v4inv6
+__OSSwapInt32
+_do_init
+_get_rand_seed
+_setup_hooks
+_get_chain_data
+_load_sym
+_proxy_from_string
+_rdns_daemon_get_ip_for_host
+_encode_base_64.base64
+_rdns_resolver_string.tab
+_version
+_sendmessage.destfd
+_getmessage.readfd
+_internal_ips
+_internal_ips_lock
+_allocator_thread
+_servbyname_lock
+_proxy_gethostbyname_old.hostent_space
+_proxy_gethostbyname_old.resolved_addr
+_proxy_gethostbyname_old.resolved_addr_p
+_proxy_gethostbyname_old.addr_name
+_init_l
+_close_fds_cnt
+_close_fds
+_close_range_buffer_cnt
+_close_range_buffer
+_gethostbyaddr.buf
+_gethostbyaddr.ipv4
+_gethostbyaddr.list
+_gethostbyaddr.aliases
+_gethostbyaddr.he
+_rdns_server
+_rdns_init.init_done
+/Users/thekids91/Documents/Project_KidsAuto/Private_Version/Private_KidsPro_v3_KidsDeveloper/sub_ProxyChains/
+resolveHostname.m
+/Users/thekids91/Documents/Project_KidsAuto/Private_Version/Private_KidsPro_v3_KidsDeveloper/.theos/obj/debug/arm64/resolveHostname.m.a5a55d72.o
+/Users/thekids91/Documents/Project_KidsAuto/Private_Version/Private_KidsPro_v3_KidsDeveloper/sub_ProxyChains/srcMac/
+allocator_thread.c
+/Users/thekids91/Documents/Project_KidsAuto/Private_Version/Private_KidsPro_v3_KidsDeveloper/.theos/obj/debug/arm64/srcMac/allocator_thread.c.a5a55d72.o
+common.c
+/Users/thekids91/Documents/Project_KidsAuto/Private_Version/Private_KidsPro_v3_KidsDeveloper/.theos/obj/debug/arm64/srcMac/common.c.a5a55d72.o
+core.c
+/Users/thekids91/Documents/Project_KidsAuto/Private_Version/Private_KidsPro_v3_KidsDeveloper/.theos/obj/debug/arm64/srcMac/core.c.a5a55d72.o
+debug.c
+/Users/thekids91/Documents/Project_KidsAuto/Private_Version/Private_KidsPro_v3_KidsDeveloper/.theos/obj/debug/arm64/srcMac/debug.c.a5a55d72.o
+hash.c
+/Users/thekids91/Documents/Project_KidsAuto/Private_Version/Private_KidsPro_v3_KidsDeveloper/.theos/obj/debug/arm64/srcMac/hash.c.a5a55d72.o
+hostsreader.c
+/Users/thekids91/Documents/Project_KidsAuto/Private_Version/Private_KidsPro_v3_KidsDeveloper/.theos/obj/debug/arm64/srcMac/hostsreader.c.a5a55d72.o
+libproxychains.c
+/Users/thekids91/Documents/Project_KidsAuto/Private_Version/Private_KidsPro_v3_KidsDeveloper/.theos/obj/debug/arm64/srcMac/libproxychains.c.a5a55d72.o
+rdns.c
+/Users/thekids91/Documents/Project_KidsAuto/Private_Version/Private_KidsPro_v3_KidsDeveloper/.theos/obj/debug/arm64/srcMac/rdns.c.a5a55d72.o
+version.c
+/Users/thekids91/Documents/Project_KidsAuto/Private_Version/Private_KidsPro_v3_KidsDeveloper/.theos/obj/debug/arm64/srcMac/version.c.a5a55d72.o
+libextendc.dylib.47ba6b93.unsigned
+no 5^
+#0c0
+E$'b
+1OV7
+w]45
+.Yw`
+m#=R
+Kf{({
+"libextendc.dylib.47ba6b93.unsigned
+subject.CN

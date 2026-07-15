@@ -1,0 +1,22 @@
+{
+  "group": "applications",
+  "requires_explicit_enable": true,
+  "cases": [
+    {
+      "id": "get_front_app",
+      "command": "getapp",
+      "response_name": "getapp-front",
+      "payload": "front",
+      "expect": {"type": "non_empty"},
+      "evidence": "kidsauto_MainController Anna_GetApp:withOutStream_8b8f:"
+    },
+    {
+      "id": "get_app_list",
+      "command": "getapp",
+      "response_name": "Applist",
+      "payload": "install",
+      "expect": {"type": "non_empty"},
+      "evidence": "daemon GetListApp/Applist strings"
+    }
+  ]
+}

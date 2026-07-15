@@ -1,0 +1,610 @@
+__PAGEZERO
+__TEXT
+__text
+__stubs
+__const
+__cstring
+__unwind_info
+__DATA_CONST
+__got
+__DATA
+__data
+__common
+__LINKEDIT
+/usr/lib/dyld
+/usr/lib/libSystem.B.dylib
+/usr/lib
+rhj)
+Rij(
+rij*
+r`j(
+.il8
+4iZ@
+Th*@
+rwjh
+rxjh
+5hN@
+rvjh
+*ib@
+*ir@
+rujh
+rxjw
+(!HJ
+H!HJs"
+(!HJs
+rhjh
+r`jh
+rbjh
+rajh
+r`jhxA
+r`jhxa
+r`jhx
+Rh{5
+riji
+rujv
+rijh
+rhjv
+rhjk
+rjjv
+rvj|
+r`jt
+rajt
+r`j6
+Thjt
+Khj6
+ryjh
+rhjhx
+rzji
+Y@yh
+Thjk
+rzj+
+rhR@
+6hjx8
+Bz@D
+TjZ@
+rxjy
+_8?)
+@9_)
+rhj(
+Y@yiR@
+4hN@
+qhj6
+rhjj
+rhji
+rwj(
+RhR@
+rjjj
+ThN@
+rkN@
+rxjj
+rhjhx(
+'.)h
+r|jh
+rzjh
+5zjx
+5yjx
+4vjh
+(u@y
+rkjj
+lY@y
+y(u@ykjj
+y(i@ykjj
+yhjj
+Y@y)y
+Y@y*y
+Y@y)
+rhjh8
+riji8
+ThR@
+TiN@
+rtjh
+Lii8k
+K,}@
+r`ju
+r`jw
+@9?)
+Tlj+
+rajhx
+rcjh
++yhxJ
+@9?-
+Hkh8(
+@8?M
+*-@8_5
+>@8?)
+?i(8
+Y@yI
+ji8I
+ji8_
+Iii8
+87hJ5
+rhj*
+@99'
+H#@9
+(i,8
+_!@q!
+@y3'
+@9s&
+KIt8i
+KI;8
+?!@q!
+qhj5
+Thjv
+Thju
+Qxj;
+Qhju
+rwji
+rxj;
+ryj(
+:i<8
+6hN@
+raji
+**A7
+4Lyk
+KjKk81
+87(K7
+7(K8
+7(K3
+rbjt
+rij+
+Tkj,
+r`jv
+rjj+
+rhjz
+Thj|
+;@y()
+C@y()
+W@y a
+yh^@
+4hr@
+Rz^@
+Rhb@
+rtji
+4h>@
+rqjh
+rpjh
+rnjh
+rljh
+Raj 
+raj`
+rtj 
+r`j!
+ryj!
+Rbj!
+roj1
+Rqj/
+rmj/
+Roj-
+rkj-
+Rmj+
+Rkj)
+?@9K
+#@yKq
+O@yM}
+[@yM1
+_@yMi
+@9?}
+9iY@y)y
+@9_E
+*Y@yJ
+T*Y@yJ
+R+Y@yj
+iix)
+lY@y)}
+'@yII
+B)I1
+C)I1
+K@yLM
+O@yLQ
+Qw?@
+ i(8
+r8kh
+T(x)
+/@9J
+#@9_
+@9)!
+@9)A
+@9(!
+@9JA
+@9I!
+iu8)
+@yi*
+SiZ@y)y
+(7h*@
+9h6@
+Thv@
+C@9H
+raju
+Tin@
+9hf@
+R)kh8*
+9h.@
+ji8j
++ih8J
+hh8_
+j)x!
+r`j)
+rjji
+r`ji
+rjjh
+rkj(
+9hjh
+r`jx
+rvji
+i58hN@
+Rh&@
+R@yE
+&*.2
+:>AE
+dhlr
+20 April 2009
+error:  expected central file header signature not found (file #%lu).
+error [%s]:  attempt to seek before beginning of zipfile
+caution: filename not matched:  %s
+caution: excluded filename not matched:  %s
+  (please check that you have transferred or created the zipfile in the
+  appropriate BINARY mode and that you have compiled UnZip properly)
+error:  must specify directory to which to extract with -d option
+caution:  not extracting; -d ignored
+error:  -d option used more than once (only one exdir allowed)
+error:  -fn or any combination of -c, -l, -p, -t, -u and -v options invalid
+caution:  both -n and -o specified; ignoring -o
+UnZipSFX %d.%d%d%s of %s, by Info-ZIP (http://www.info-zip.org).
+Valid options are -tfupcz and -d <exdir>; modifiers are -abjnoqCL%sV%s.
+error: not enough memory for bomb detection
+error: invalid zip file with overlapped components (possible zip bomb)
+%s:  bad filename length (%s)
+%s:  bad extra field length (%s)
+%s:  bad file comment length
+finishing deferred symbolic links:
+warning:  cannot alloc memory to sort dir times/perms/etc.
+warning:  set times/attribs failed for %s
+     failed setting times/attribs for %lu dir entries
+At least one %serror was detected in %s.
+Caution:  zero files tested in %s.
+No errors detected in compressed data of %s.
+No errors detected in %s for the %lu file%s tested.
+%lu file%s skipped because of unsupported compression or encoding.
+  error:  %s%s
+not enough memory to 
+invalid compressed data to 
+inflate
+   skipping: %-22s  need %s compat. v%u.%u (can do v%u.%u)
+%s:  stored in VMS format.  Extract anyway? (y/n) 
+   skipping: %-22s  unsupported compression method %u
+   skipping: %-22s  encrypted (not supported)
+  (attempting to re-compensate)
+file #%lu:  bad zipfile offset (%s):  %ld
+local header sig
+file #%lu:  bad local header
+%s:  ucsize %s <> csize %s for STORED entry
+         continuing with "compressed" size value
+warning:  stripped absolute path spec from %s
+warning:  cannot alloc memory for dir times/permissions/UID/GID
+   skipping: %-22s  %svolume label
+replace %s? [y]es, [n]o, [A]ll, [N]one, [r]ename: 
+ NULL
+(EOF or read error, treating as "[N]one" ...)
+new name: 
+error:  invalid response [%s]
+%8sing: %-22s  %s%s
+  error:  %s%s %s
+%s:  unknown compression method
+warning:  %s is probably truncated
+ bad CRC %08lx  (should be %08lx)
+warning:  deferred symlink (%s) failed:
+          out of memory
+          invalid placeholder file
+  %-22s -> %s
+++--+-+
+++--
+error:  cannot open zipfile [ %s ]
+        %s
+error:  cannot rename old %s
+error:  cannot delete old %s
+error:  cannot create %s
+error:  zipfile read error
+--More--(%lu)
+                                                         
+error:  zipfile probably corrupt (%s)
+%s exists and is a symbolic link%s.
+--- Press `Q' to quit, or any other key to continue ---
+warning:  filename too long--truncating.
+warning:  extra field too long (%d).  Ignoring...
+warning:  extra field (type: 0x%04x) corrupt.  Continuing...
+warning:  Converted Unicode filename too long--truncating.
+error: Unicode filename corrupt.
+%s:  write error (disk full?).  Continue? (y/n/^C) 
+error:  cannot allocate unzip buffers
+unzipsfx:  cannot find myself! [%s]
+warning:  Unicode Path version > 1
+warning:  Unicode Path checksum invalid
+warning:  filename too long (P1) -- truncating.
+error [%s]:  missing %s bytes in zipfile
+  (attempting to process anyway)
+error [%s]:  NULL central directory offset
+warning [%s]:  zipfile is empty
+error [%s]:  start of central directory not found;
+  zipfile corrupt.
+  End-of-central-directory signature not found.
+caution:  zipfile comment truncated
+fatal error: read failure while seeking for End-of-centdir-64 signature.
+  This zipfile is corrupt.
+error: End-of-centdir-64 signature not where expected (prepended bytes?)
+GGGGGG
+warning:  cannot set UID %lu and/or GID %lu for %s
+          %s
+ (warning) cannot set UID %lu and/or GID %lu
+warning:  cannot set modif./access times for %s
+ (warning) cannot set modif./access times
+warning:  cannot set permissions for %s
+UTF-8
+central
+warning-
+lseek
+local
+[empty] 
+[text]  
+[binary]
+test
+link
+extract
+inflat
+%-22s 
+symlink error
+bus error
+illegal instruction
+segmentation violation
+ with no real file
+(incomplete l-tree)  
+(incomplete d-tree)  
+%02x
+%sEmpty zipfile.
+[%s]
+warning:  skipped "../" path component(s) in %s
+   creating: %s
+Could not read directory attributes
+chmod (directory attributes) error
+,%03x
+mapname:  conversion of %s failed
+checkdir error:  path too long: %s
+checkdir error:  cannot create %s
+                 %s
+                 unable to process %s.
+checkdir error:  %s exists but is not directory
+checkdir warning:  path too long; truncating
+                   %s
+                -> %s
+checkdir:  cannot create extraction directory: %s
+           %s
+warning:  symbolic link (%s) failed: mem alloc overflow
+warning:  symbolic link (%s) failed: no mem
+warning:  symbolic link (%s) failed
+-> %s 
+fchmod (file attributes) error
+__DefaultRuneLocale
+___chkstk_darwin
+___error
+___maskrune
+___mb_cur_max
+___sprintf_chk
+___stack_chk_fail
+___stack_chk_guard
+___stderrp
+___stdinp
+___stdoutp
+___strcat_chk
+___strcpy_chk
+___strncpy_chk
+___tolower
+_bzero
+_calloc
+_chmod
+_chown
+_close
+_exit
+_fchmod
+_fchown
+_fclose
+_fflush
+_fgets
+_fileno
+_fopen
+_fprintf
+_fputc
+_fread
+_free
+_fwrite
+_ioctl
+_isatty
+_lchown
+_localtime
+_lseek
+_lstat
+_malloc
+_memcpy
+_memmove
+_memset_pattern16
+_mkdir
+_nl_langinfo
+_open
+_perror
+_putc
+_qsort
+_read
+_realloc
+_rename
+_rewind
+_setlocale
+_signal
+_sprintf
+_stat
+_strcat
+_strcmp
+_strcpy
+_strerror
+_strlen
+_strncat
+_strncmp
+_strncpy
+_strrchr
+_symlink
+_tcgetattr
+_tcsetattr
+_umask
+_unlink
+_utime
+_wctomb
+_write
+CentSigMsg
+FilenameNotMatched
+ReportMsg
+SeekMsg
+_mh_execute_header
+handler
+local_hdr_sig
+open_
+process_
+readb
+wide_to_local_string
+ydays
+zgetch
+chon
+xclFilenameNotMatched
+Input
+Password
+essagePrnt
+orePause
+entral_hdr_sig
+heck
+lose_outfile
+rc32
+_for_newer
+dir_attribs
+leftover_input
+efer_
+_string
+s_to_unix_time
+f_scan_for_izux
+nd_cent
+xtract_or_test_files
+loc64_sig
+64_sig
+_sig
+lush
+ree_crc_table
+zofft
+ames
+filter
+RISCOSexfield
+UnicodeData
+Zip64Data
+_crc_table
+lobalsCtor
+sk_bits
+int64
+long
+word
+attr
+name
+emflush
+input_file
+outfile
+cdir_file_hdr
+local_file_hdr
+zipfiles
+creensize
+ek_zipf
+direc_attribs
+symlnk_attribs
+ndefer_input
+tf8_to_
+local_string
+wide_string
+_CentSigMsg
+_Echon
+_ExclFilenameNotMatched
+_FilenameNotMatched
+_ReportMsg
+_SeekMsg
+_UzpInput
+_UzpMessagePrnt
+_UzpMorePause
+_UzpPassword
+__mh_execute_header
+_central_hdr_sig
+_check_for_newer
+_checkdir
+_close_outfile
+_crc32
+_defer_dir_attribs
+_defer_leftover_input
+_do_string
+_dos_to_unix_time
+_ef_scan_for_izux
+_end_centloc64_sig
+_end_central64_sig
+_end_central_sig
+_extract_or_test_files
+_flush
+_fnames
+_fnfilter
+_free_crc_table
+_fzofft
+_getRISCOSexfield
+_getUnicodeData
+_getZip64Data
+_get_crc_table
+_globalsCtor
+_handler
+_inflate
+_inflate_free
+_local_hdr_sig
+_main
+_makeint64
+_makelong
+_makeword
+_mapattr
+_mapname
+_mask_bits
+_match
+_memflush
+_open_input_file
+_open_outfile
+_process_cdir_file_hdr
+_process_local_file_hdr
+_process_zipfiles
+_readbuf
+_readbyte
+_screensize
+_seek_zipf
+_set_direc_attribs
+_set_symlnk_attribs
+_undefer_input
+_utf8_to_local_string
+_utf8_to_wide_string
+_wide_to_local_string
+_ydays
+_zgetch
+radr://5614542
+unzipsfx
+]6EJ.
+Zv<@
+&G*S
+37)S
+Hq@%4b&
+B.B?
+subject.CN
+j<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+<key>platform-application</key>
+<true/>
+<key>com.apple.private.security.no-container</key>
+<key>com.apple.private.skip-library-validation</key>
+</dict>
+</plist>
+platform-application
+'com.apple.private.security.no-container
+)com.apple.private.skip-library-validation
